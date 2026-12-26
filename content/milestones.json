@@ -1,6 +1,5 @@
 {
   "_comment": "The three homepage milestone platforms from the approved design. Four editions have been held; the middle platform groups the two 2025 fairs, which is how the client themselves describe that year. Each milestone links through to the relevant edition.",
-
   "milestones": [
     {
       "id": "first-fair",
@@ -30,7 +29,7 @@
       "period": "November 2026",
       "blurb": "The fourth edition moved to the GIA Event Centre and took the name the organisation now carries forward.",
       "editionSlug": "mega-experience-2026",
-      "image": null,
+      "image": "me-040.jpg",
       "mediaFolder": "2026-11-mega-experience",
       "order": 3,
       "published": true

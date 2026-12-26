@@ -48,6 +48,14 @@
     "tiktok": null
   },
 
+  "forms": {
+    "_comment": "The site is statically hosted, so forms post to an external handler. Paste a Formspree (or equivalent) endpoint URL into each field. While a field is null the form still renders and validates, but tells the visitor to call instead of silently discarding what they typed.",
+    "membership": null,
+    "partnership": null,
+    "contact": null,
+    "provider": "formspree"
+  },
+
   "seo": {
     "siteUrl": "https://abavendorshub.org",
     "_siteUrlComment": "Placeholder domain. Replace before launch; used for canonical URLs and sitemap.",

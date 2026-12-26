@@ -42,3 +42,9 @@ next-env.d.ts
 
 # Client intake archives (originals kept locally, not in the repo)
 _client-intake/
+
+# Camera originals from the client (1.7 GB). Kept locally; the web-ready
+# encodes under public/media/ are what ship. GitHub rejects files over 100 MB.
+/IMG_*.MOV
+/IMG_*.MP4
+/scripts-compress.sh
