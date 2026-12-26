@@ -1,7 +1,7 @@
 import Image from "next/image";
 import CTALink from "@/components/ui/CTALink";
 import SectionHeading from "@/components/ui/SectionHeading";
-import { featuredGalleryItems, itemUrl } from "@/lib/gallery";
+import { featuredGalleryItems, itemUrl, posterUrl } from "@/lib/gallery";
 
 /**
  * An editorial mosaic rather than an even grid: varied spans, so the page
@@ -50,6 +50,7 @@ export default function GalleryPreview() {
               {item.type === "video" ? (
                 <video
                   src={itemUrl(item)}
+                  poster={posterUrl(item)}
                   muted
                   loop
                   playsInline

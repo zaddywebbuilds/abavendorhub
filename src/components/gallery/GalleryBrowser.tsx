@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { itemUrl, type GalleryItem } from "@/lib/gallery";
+import { itemUrl, posterUrl, type GalleryItem } from "@/lib/gallery";
 
 interface EditionOption {
   slug: string;
@@ -177,13 +177,25 @@ export default function GalleryBrowser({
               <span className="relative block aspect-square overflow-hidden rounded-sm bg-[var(--color-ivory-200)]">
                 {item.type === "video" ? (
                   <>
-                    <video
-                      src={itemUrl(item)}
-                      muted
-                      playsInline
-                      preload="metadata"
-                      className="h-full w-full object-cover"
-                    />
+                    {posterUrl(item) ? (
+                      // Just the still. The video is fetched only when opened.
+                      <Image
+                        src={posterUrl(item)!}
+                        alt={item.alt}
+                        fill
+                        loading="lazy"
+                        sizes="(max-width: 640px) 48vw, (max-width: 1024px) 32vw, 24vw"
+                        className="object-cover"
+                      />
+                    ) : (
+                      <video
+                        src={itemUrl(item)}
+                        muted
+                        playsInline
+                        preload="metadata"
+                        className="h-full w-full object-cover"
+                      />
+                    )}
                     <span
                       aria-hidden
                       className="absolute left-3 top-3 flex h-8 w-8 items-center justify-center rounded-full bg-[var(--color-orange)]"
@@ -260,6 +272,7 @@ export default function GalleryBrowser({
               <video
                 key={current.id}
                 src={itemUrl(current)}
+                poster={posterUrl(current)}
                 controls
                 autoPlay
                 playsInline

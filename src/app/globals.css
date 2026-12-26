@@ -77,19 +77,24 @@ body {
   text-rendering: optimizeLegibility;
 }
 
-h1,
-h2,
-h3,
-h4 {
-  font-family: var(--font-display);
-  font-weight: 700;
-  line-height: 1.04;
-  letter-spacing: -0.015em;
-  text-wrap: balance;
-}
+/* These live in @layer base so Tailwind's utilities can override them.
+   Unlayered rules beat layered ones, so leaving an element selector like
+   `h2` outside a layer silently defeats `font-sans` on every heading. */
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
 
-p {
-  text-wrap: pretty;
+  p {
+    text-wrap: pretty;
+  }
 }
 
 /* Visible keyboard focus everywhere — WCAG 2.2 AA. */

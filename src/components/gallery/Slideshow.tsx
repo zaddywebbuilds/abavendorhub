@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { itemUrl, type GalleryItem } from "@/lib/gallery";
+import { itemUrl, posterUrl, type GalleryItem } from "@/lib/gallery";
 
 /**
  * The slide show the client asked for: "You can do the pictures and video I
@@ -61,6 +61,7 @@ export default function Slideshow({
           <video
             key={current.id}
             src={itemUrl(current)}
+            poster={posterUrl(current)}
             controls
             playsInline
             preload="metadata"

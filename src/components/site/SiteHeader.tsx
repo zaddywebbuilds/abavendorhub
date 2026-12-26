@@ -31,6 +31,16 @@ export default function SiteHeader() {
 
   // Close the drawer on navigation, and lock the body while it is open.
   useEffect(() => setOpen(false), [pathname]);
+
+  // Escape closes the drawer, as people expect of an overlay menu.
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
     return () => {

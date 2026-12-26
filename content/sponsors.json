@@ -1,6 +1,5 @@
 {
   "_comment": "Sponsors named by the client as having supported specific editions. Displayed as typeset names only. Logos are NOT sourced from web searches: that risks trademark infringement and gives no guarantee the artwork is current or correct. Request official files from each sponsor and place them in public/brand/sponsors/, then fill in `logo`.",
-
   "sponsors": [
     {
       "id": "donzara",
@@ -9,7 +8,11 @@
       "type": "individual",
       "logo": null,
       "website": null,
-      "editions": ["trade-fair-1-2024", "trade-fair-2-2025", "trade-fair-3-2025"],
+      "editions": [
+        "trade-fair-1-2024",
+        "trade-fair-2-2025",
+        "trade-fair-3-2025"
+      ],
       "published": true
     },
     {
@@ -19,7 +22,11 @@
       "type": "business",
       "logo": null,
       "website": null,
-      "editions": ["trade-fair-1-2024", "trade-fair-2-2025", "trade-fair-3-2025"],
+      "editions": [
+        "trade-fair-1-2024",
+        "trade-fair-2-2025",
+        "trade-fair-3-2025"
+      ],
       "published": true
     },
     {
@@ -29,7 +36,11 @@
       "type": "business",
       "logo": null,
       "website": null,
-      "editions": ["trade-fair-1-2024", "trade-fair-2-2025", "trade-fair-3-2025"],
+      "editions": [
+        "trade-fair-1-2024",
+        "trade-fair-2-2025",
+        "trade-fair-3-2025"
+      ],
       "published": true
     },
     {
@@ -39,7 +50,11 @@
       "type": "business",
       "logo": null,
       "website": null,
-      "editions": ["trade-fair-1-2024", "trade-fair-2-2025", "trade-fair-3-2025"],
+      "editions": [
+        "trade-fair-1-2024",
+        "trade-fair-2-2025",
+        "trade-fair-3-2025"
+      ],
       "published": true
     },
     {
@@ -49,7 +64,11 @@
       "type": "business",
       "logo": null,
       "website": null,
-      "editions": ["trade-fair-1-2024", "trade-fair-2-2025", "trade-fair-3-2025"],
+      "editions": [
+        "trade-fair-1-2024",
+        "trade-fair-2-2025",
+        "trade-fair-3-2025"
+      ],
       "published": true
     },
     {
@@ -59,9 +78,11 @@
       "type": "individual",
       "logo": null,
       "website": null,
-      "editions": ["trade-fair-3-2025"],
+      "editions": [
+        "trade-fair-3-2025"
+      ],
       "published": false,
-      "_publishedComment": "Holder of public office. Held back from publication until the client confirms he is content to be named publicly as a sponsor on the website."
+      "_note": "Withheld pending written consent. See the private intake log."
     },
     {
       "id": "ginger-onwusibe",
@@ -70,11 +91,12 @@
       "type": "individual",
       "logo": null,
       "website": null,
-      "editions": ["trade-fair-3-2025"],
+      "editions": [
+        "trade-fair-3-2025"
+      ],
       "published": false,
-      "_publishedComment": "Serving federal legislator. Held back from publication until the client confirms he is content to be named publicly as a sponsor on the website. Naming a sitting legislator as a sponsor implies an endorsement the brief requires us to verify."
+      "_note": "Withheld pending written consent. See the private intake log."
     }
   ],
-
   "disclaimer": "Sponsors listed supported the editions shown. Listing does not imply an ongoing relationship or endorsement."
 }

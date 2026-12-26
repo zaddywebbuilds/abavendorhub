@@ -48,3 +48,7 @@ _client-intake/
 /IMG_*.MOV
 /IMG_*.MP4
 /scripts-compress.sh
+
+# Internal client correspondence and review notes. This repository is public;
+# these are working notes about named individuals and are not for publication.
+/docs/client-intake-log.md

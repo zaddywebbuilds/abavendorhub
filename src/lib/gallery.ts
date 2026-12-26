@@ -11,6 +11,8 @@ export interface GalleryItem {
   alt: string;
   featured: boolean;
   order: number;
+  /** Generated still, so a video tile never downloads the video to show one. */
+  poster?: string;
 }
 
 export interface Slideshow {
@@ -32,6 +34,12 @@ export const slideshows: Slideshow[] = galleryJson.slideshows as Slideshow[];
 
 export function itemUrl(item: GalleryItem): string {
   return asset(`/media/editions/${item.folder}/${item.file}`);
+}
+
+export function posterUrl(item: GalleryItem): string | undefined {
+  return item.poster
+    ? asset(`/media/editions/${item.folder}/${item.poster}`)
+    : undefined;
 }
 
 export function itemsForEdition(slug: string): GalleryItem[] {

@@ -43,7 +43,8 @@
       "caption": "Activities from the first edition",
       "alt": "Video from the first edition's awareness walk and roadshow through Aba.",
       "featured": true,
-      "order": 4
+      "order": 4,
+      "poster": "roadshow-clip-poster.jpg"
     },
     {
       "id": "e1-sponsor-cartons",
@@ -77,7 +78,8 @@
       "alt": "Video from the Aba Vendors Hub Trade Fair 2.0, April 2025",
       "featured": false,
       "order": 7,
-      "needsCaption": true
+      "needsCaption": true,
+      "poster": "clip-01-poster.jpg"
     },
     {
       "id": "clip-02-2025",
@@ -89,7 +91,8 @@
       "alt": "Video from the Aba Vendors Hub Trade Fair 2.0, April 2025",
       "featured": false,
       "order": 8,
-      "needsCaption": true
+      "needsCaption": true,
+      "poster": "clip-02-poster.jpg"
     },
     {
       "id": "clip-03-2025",
@@ -101,7 +104,8 @@
       "alt": "Video from the Aba Vendors Hub Trade Fair 2.0, April 2025",
       "featured": false,
       "order": 9,
-      "needsCaption": true
+      "needsCaption": true,
+      "poster": "clip-03-poster.jpg"
     },
     {
       "id": "clip-04-2025",
@@ -113,7 +117,8 @@
       "alt": "Video from the Aba Vendors Hub Trade Fair 2.0, April 2025",
       "featured": false,
       "order": 10,
-      "needsCaption": true
+      "needsCaption": true,
+      "poster": "clip-04-poster.jpg"
     },
     {
       "id": "clip-05-2025",
@@ -125,7 +130,8 @@
       "alt": "Video from the Aba Vendors Hub Trade Fair 2.0, April 2025",
       "featured": false,
       "order": 11,
-      "needsCaption": true
+      "needsCaption": true,
+      "poster": "clip-05-poster.jpg"
     },
     {
       "id": "clip-06-2025",
@@ -137,7 +143,8 @@
       "alt": "Video from the Aba Vendors Hub Trade Fair 2.0, April 2025",
       "featured": false,
       "order": 12,
-      "needsCaption": true
+      "needsCaption": true,
+      "poster": "clip-06-poster.jpg"
     },
     {
       "id": "clip-07-2025",
@@ -149,7 +156,8 @@
       "alt": "Video from the Aba Vendors Hub Trade Fair 2.0, April 2025",
       "featured": false,
       "order": 13,
-      "needsCaption": true
+      "needsCaption": true,
+      "poster": "clip-07-poster.jpg"
     },
     {
       "id": "clip-08-2025",
@@ -161,7 +169,8 @@
       "alt": "Video from the Aba Vendors Hub Trade Fair 2.0, April 2025",
       "featured": false,
       "order": 14,
-      "needsCaption": true
+      "needsCaption": true,
+      "poster": "clip-08-poster.jpg"
     },
     {
       "id": "clip-09-2025",
@@ -173,7 +182,8 @@
       "alt": "Video from the Aba Vendors Hub Trade Fair 2.0, April 2025",
       "featured": false,
       "order": 15,
-      "needsCaption": true
+      "needsCaption": true,
+      "poster": "clip-09-poster.jpg"
     },
     {
       "id": "e2-placard",
@@ -1719,7 +1729,8 @@
       "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
       "featured": false,
       "order": 144,
-      "needsCaption": true
+      "needsCaption": true,
+      "poster": "film-01-poster.jpg"
     },
     {
       "id": "film-02-2025",
@@ -1731,7 +1742,164 @@
       "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
       "featured": false,
       "order": 145,
-      "needsCaption": true
+      "needsCaption": true,
+      "poster": "film-02-poster.jpg"
+    },
+    {
+      "id": "film-03-2025",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "film-03.mp4",
+      "type": "video",
+      "caption": "Trade Fair 3.0, December 2025",
+      "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
+      "featured": false,
+      "order": 146,
+      "needsCaption": true,
+      "poster": "film-03-poster.jpg"
+    },
+    {
+      "id": "film-04-2025",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "film-04.mp4",
+      "type": "video",
+      "caption": "Trade Fair 3.0, December 2025",
+      "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
+      "featured": false,
+      "order": 147,
+      "needsCaption": true,
+      "poster": "film-04-poster.jpg"
+    },
+    {
+      "id": "film-05-2025",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "film-05.mp4",
+      "type": "video",
+      "caption": "Trade Fair 3.0, December 2025",
+      "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
+      "featured": false,
+      "order": 148,
+      "needsCaption": true,
+      "poster": "film-05-poster.jpg"
+    },
+    {
+      "id": "film-06-2025",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "film-06.mp4",
+      "type": "video",
+      "caption": "Trade Fair 3.0, December 2025",
+      "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
+      "featured": false,
+      "order": 149,
+      "needsCaption": true,
+      "poster": "film-06-poster.jpg"
+    },
+    {
+      "id": "film-07-2025",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "film-07.mp4",
+      "type": "video",
+      "caption": "Trade Fair 3.0, December 2025",
+      "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
+      "featured": false,
+      "order": 150,
+      "needsCaption": true,
+      "poster": "film-07-poster.jpg"
+    },
+    {
+      "id": "film-08-2025",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "film-08.mp4",
+      "type": "video",
+      "caption": "Trade Fair 3.0, December 2025",
+      "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
+      "featured": false,
+      "order": 151,
+      "needsCaption": true,
+      "poster": "film-08-poster.jpg"
+    },
+    {
+      "id": "film-09-2025",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "film-09.mp4",
+      "type": "video",
+      "caption": "Trade Fair 3.0, December 2025",
+      "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
+      "featured": false,
+      "order": 152,
+      "needsCaption": true,
+      "poster": "film-09-poster.jpg"
+    },
+    {
+      "id": "film-10-2025",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "film-10.mp4",
+      "type": "video",
+      "caption": "Trade Fair 3.0, December 2025",
+      "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
+      "featured": false,
+      "order": 153,
+      "needsCaption": true,
+      "poster": "film-10-poster.jpg"
+    },
+    {
+      "id": "film-11-2025",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "film-11.mp4",
+      "type": "video",
+      "caption": "Trade Fair 3.0, December 2025",
+      "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
+      "featured": false,
+      "order": 154,
+      "needsCaption": true,
+      "poster": "film-11-poster.jpg"
+    },
+    {
+      "id": "film-12-2025",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "film-12.mp4",
+      "type": "video",
+      "caption": "Trade Fair 3.0, December 2025",
+      "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
+      "featured": false,
+      "order": 155,
+      "needsCaption": true,
+      "poster": "film-12-poster.jpg"
+    },
+    {
+      "id": "film-13-2025",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "film-13.mp4",
+      "type": "video",
+      "caption": "Trade Fair 3.0, December 2025",
+      "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
+      "featured": false,
+      "order": 156,
+      "needsCaption": true,
+      "poster": "film-13-poster.jpg"
+    },
+    {
+      "id": "film-14-2025",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "film-14.mp4",
+      "type": "video",
+      "caption": "Trade Fair 3.0, December 2025",
+      "alt": "Video from the Aba Vendors Hub Trade Fair 3.0, December 2025",
+      "featured": false,
+      "order": 157,
+      "needsCaption": true,
+      "poster": "film-14-poster.jpg"
     },
     {
       "id": "e3-team-01",
@@ -1742,7 +1910,7 @@
       "caption": "The team before the third edition",
       "alt": "Around twenty members of the Aba Vendors Hub team standing in a line outdoors in Aba, wearing branded orange polo shirts and caps carrying the elephant roundel logo.",
       "featured": true,
-      "order": 146
+      "order": 158
     },
     {
       "id": "e3-team-02",
@@ -1753,7 +1921,7 @@
       "caption": "Third edition, Aba",
       "alt": "Members of the Aba Vendors Hub team in branded orange shirts gathered outdoors during preparations for the third edition.",
       "featured": true,
-      "order": 147
+      "order": 159
     },
     {
       "id": "e3-team-03",
@@ -1764,7 +1932,7 @@
       "caption": "Third edition, Aba",
       "alt": "The Aba Vendors Hub team in branded orange shirts and caps, photographed outdoors in Aba.",
       "featured": false,
-      "order": 148
+      "order": 160
     },
     {
       "id": "e3-team-04",
@@ -1775,7 +1943,7 @@
       "caption": "Third edition, Aba",
       "alt": "Team members in branded orange shirts holding printed signage in an Aba street.",
       "featured": false,
-      "order": 149
+      "order": 161
     },
     {
       "id": "e3-team-05",
@@ -1786,7 +1954,7 @@
       "caption": "Third edition, Aba",
       "alt": "The Aba Vendors Hub team assembled outdoors ahead of the third edition.",
       "featured": false,
-      "order": 150
+      "order": 162
     },
     {
       "id": "e3-team-06",
@@ -1797,7 +1965,7 @@
       "caption": "Third edition, Aba",
       "alt": "Team members in branded orange shirts photographed together before the third edition.",
       "featured": false,
-      "order": 151
+      "order": 163
     },
     {
       "id": "me-001-2026",
@@ -1808,7 +1976,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 152,
+      "order": 164,
       "needsCaption": true
     },
     {
@@ -1820,7 +1988,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 153,
+      "order": 165,
       "needsCaption": true
     },
     {
@@ -1832,7 +2000,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 154,
+      "order": 166,
       "needsCaption": true
     },
     {
@@ -1844,7 +2012,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 155,
+      "order": 167,
       "needsCaption": true
     },
     {
@@ -1856,7 +2024,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 156,
+      "order": 168,
       "needsCaption": true
     },
     {
@@ -1868,7 +2036,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 157,
+      "order": 169,
       "needsCaption": true
     },
     {
@@ -1880,7 +2048,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 158,
+      "order": 170,
       "needsCaption": true
     },
     {
@@ -1892,7 +2060,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 159,
+      "order": 171,
       "needsCaption": true
     },
     {
@@ -1904,7 +2072,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 160,
+      "order": 172,
       "needsCaption": true
     },
     {
@@ -1916,7 +2084,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 161,
+      "order": 173,
       "needsCaption": true
     },
     {
@@ -1928,7 +2096,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 162,
+      "order": 174,
       "needsCaption": true
     },
     {
@@ -1940,7 +2108,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 163,
+      "order": 175,
       "needsCaption": true
     },
     {
@@ -1952,7 +2120,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 164,
+      "order": 176,
       "needsCaption": true
     },
     {
@@ -1964,7 +2132,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 165,
+      "order": 177,
       "needsCaption": true
     },
     {
@@ -1976,7 +2144,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 166,
+      "order": 178,
       "needsCaption": true
     },
     {
@@ -1988,7 +2156,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 167,
+      "order": 179,
       "needsCaption": true
     },
     {
@@ -2000,7 +2168,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 168,
+      "order": 180,
       "needsCaption": true
     },
     {
@@ -2012,7 +2180,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 169,
+      "order": 181,
       "needsCaption": true
     },
     {
@@ -2024,7 +2192,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 170,
+      "order": 182,
       "needsCaption": true
     },
     {
@@ -2036,7 +2204,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 171,
+      "order": 183,
       "needsCaption": true
     },
     {
@@ -2048,7 +2216,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 172,
+      "order": 184,
       "needsCaption": true
     },
     {
@@ -2060,7 +2228,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 173,
+      "order": 185,
       "needsCaption": true
     },
     {
@@ -2072,7 +2240,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 174,
+      "order": 186,
       "needsCaption": true
     },
     {
@@ -2084,7 +2252,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 175,
+      "order": 187,
       "needsCaption": true
     },
     {
@@ -2096,7 +2264,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 176,
+      "order": 188,
       "needsCaption": true
     },
     {
@@ -2108,7 +2276,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 177,
+      "order": 189,
       "needsCaption": true
     },
     {
@@ -2120,7 +2288,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 178,
+      "order": 190,
       "needsCaption": true
     },
     {
@@ -2132,7 +2300,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 179,
+      "order": 191,
       "needsCaption": true
     },
     {
@@ -2144,7 +2312,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 180,
+      "order": 192,
       "needsCaption": true
     },
     {
@@ -2156,7 +2324,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 181,
+      "order": 193,
       "needsCaption": true
     },
     {
@@ -2168,7 +2336,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 182,
+      "order": 194,
       "needsCaption": true
     },
     {
@@ -2180,7 +2348,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 183,
+      "order": 195,
       "needsCaption": true
     },
     {
@@ -2192,7 +2360,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 184,
+      "order": 196,
       "needsCaption": true
     },
     {
@@ -2204,7 +2372,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 185,
+      "order": 197,
       "needsCaption": true
     },
     {
@@ -2216,7 +2384,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 186,
+      "order": 198,
       "needsCaption": true
     },
     {
@@ -2228,7 +2396,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 187,
+      "order": 199,
       "needsCaption": true
     },
     {
@@ -2240,7 +2408,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 188,
+      "order": 200,
       "needsCaption": true
     },
     {
@@ -2252,7 +2420,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 189,
+      "order": 201,
       "needsCaption": true
     },
     {
@@ -2264,7 +2432,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 190,
+      "order": 202,
       "needsCaption": true
     },
     {
@@ -2276,7 +2444,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": true,
-      "order": 191,
+      "order": 203,
       "needsCaption": true
     },
     {
@@ -2288,7 +2456,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 192,
+      "order": 204,
       "needsCaption": true
     },
     {
@@ -2300,7 +2468,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 193,
+      "order": 205,
       "needsCaption": true
     },
     {
@@ -2312,7 +2480,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 194,
+      "order": 206,
       "needsCaption": true
     },
     {
@@ -2324,7 +2492,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 195,
+      "order": 207,
       "needsCaption": true
     },
     {
@@ -2336,7 +2504,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 196,
+      "order": 208,
       "needsCaption": true
     },
     {
@@ -2348,7 +2516,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 197,
+      "order": 209,
       "needsCaption": true
     },
     {
@@ -2360,7 +2528,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 198,
+      "order": 210,
       "needsCaption": true
     },
     {
@@ -2372,7 +2540,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 199,
+      "order": 211,
       "needsCaption": true
     },
     {
@@ -2384,7 +2552,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 200,
+      "order": 212,
       "needsCaption": true
     },
     {
@@ -2396,7 +2564,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 201,
+      "order": 213,
       "needsCaption": true
     },
     {
@@ -2408,7 +2576,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 202,
+      "order": 214,
       "needsCaption": true
     },
     {
@@ -2420,7 +2588,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 203,
+      "order": 215,
       "needsCaption": true
     },
     {
@@ -2432,7 +2600,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 204,
+      "order": 216,
       "needsCaption": true
     },
     {
@@ -2444,7 +2612,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 205,
+      "order": 217,
       "needsCaption": true
     },
     {
@@ -2456,7 +2624,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 206,
+      "order": 218,
       "needsCaption": true
     },
     {
@@ -2468,7 +2636,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 207,
+      "order": 219,
       "needsCaption": true
     },
     {
@@ -2480,7 +2648,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 208,
+      "order": 220,
       "needsCaption": true
     },
     {
@@ -2492,7 +2660,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 209,
+      "order": 221,
       "needsCaption": true
     },
     {
@@ -2504,7 +2672,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 210,
+      "order": 222,
       "needsCaption": true
     },
     {
@@ -2516,7 +2684,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 211,
+      "order": 223,
       "needsCaption": true
     },
     {
@@ -2528,7 +2696,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 212,
+      "order": 224,
       "needsCaption": true
     },
     {
@@ -2540,7 +2708,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 213,
+      "order": 225,
       "needsCaption": true
     },
     {
@@ -2552,7 +2720,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 214,
+      "order": 226,
       "needsCaption": true
     },
     {
@@ -2564,7 +2732,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 215,
+      "order": 227,
       "needsCaption": true
     },
     {
@@ -2576,7 +2744,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 216,
+      "order": 228,
       "needsCaption": true
     },
     {
@@ -2588,7 +2756,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 217,
+      "order": 229,
       "needsCaption": true
     },
     {
@@ -2600,7 +2768,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 218,
+      "order": 230,
       "needsCaption": true
     },
     {
@@ -2612,7 +2780,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 219,
+      "order": 231,
       "needsCaption": true
     },
     {
@@ -2624,7 +2792,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 220,
+      "order": 232,
       "needsCaption": true
     },
     {
@@ -2636,7 +2804,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 221,
+      "order": 233,
       "needsCaption": true
     },
     {
@@ -2648,7 +2816,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 222,
+      "order": 234,
       "needsCaption": true
     },
     {
@@ -2660,7 +2828,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 223,
+      "order": 235,
       "needsCaption": true
     },
     {
@@ -2672,7 +2840,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 224,
+      "order": 236,
       "needsCaption": true
     },
     {
@@ -2684,7 +2852,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 225,
+      "order": 237,
       "needsCaption": true
     },
     {
@@ -2696,7 +2864,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 226,
+      "order": 238,
       "needsCaption": true
     },
     {
@@ -2708,7 +2876,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 227,
+      "order": 239,
       "needsCaption": true
     },
     {
@@ -2720,7 +2888,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 228,
+      "order": 240,
       "needsCaption": true
     },
     {
@@ -2732,7 +2900,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 229,
+      "order": 241,
       "needsCaption": true
     },
     {
@@ -2744,7 +2912,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 230,
+      "order": 242,
       "needsCaption": true
     },
     {
@@ -2756,7 +2924,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 231,
+      "order": 243,
       "needsCaption": true
     },
     {
@@ -2768,7 +2936,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 232,
+      "order": 244,
       "needsCaption": true
     },
     {
@@ -2780,7 +2948,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 233,
+      "order": 245,
       "needsCaption": true
     },
     {
@@ -2792,7 +2960,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 234,
+      "order": 246,
       "needsCaption": true
     },
     {
@@ -2804,7 +2972,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 235,
+      "order": 247,
       "needsCaption": true
     },
     {
@@ -2816,7 +2984,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 236,
+      "order": 248,
       "needsCaption": true
     },
     {
@@ -2828,7 +2996,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 237,
+      "order": 249,
       "needsCaption": true
     },
     {
@@ -2840,7 +3008,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 238,
+      "order": 250,
       "needsCaption": true
     },
     {
@@ -2852,7 +3020,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": true,
-      "order": 239,
+      "order": 251,
       "needsCaption": true
     },
     {
@@ -2864,7 +3032,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 240,
+      "order": 252,
       "needsCaption": true
     },
     {
@@ -2876,7 +3044,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 241,
+      "order": 253,
       "needsCaption": true
     },
     {
@@ -2888,7 +3056,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 242,
+      "order": 254,
       "needsCaption": true
     },
     {
@@ -2900,7 +3068,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 243,
+      "order": 255,
       "needsCaption": true
     },
     {
@@ -2912,7 +3080,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 244,
+      "order": 256,
       "needsCaption": true
     },
     {
@@ -2924,7 +3092,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 245,
+      "order": 257,
       "needsCaption": true
     },
     {
@@ -2936,7 +3104,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 246,
+      "order": 258,
       "needsCaption": true
     },
     {
@@ -2948,7 +3116,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 247,
+      "order": 259,
       "needsCaption": true
     },
     {
@@ -2960,7 +3128,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 248,
+      "order": 260,
       "needsCaption": true
     },
     {
@@ -2972,7 +3140,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 249,
+      "order": 261,
       "needsCaption": true
     },
     {
@@ -2984,7 +3152,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 250,
+      "order": 262,
       "needsCaption": true
     },
     {
@@ -2996,7 +3164,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 251,
+      "order": 263,
       "needsCaption": true
     },
     {
@@ -3008,7 +3176,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 252,
+      "order": 264,
       "needsCaption": true
     },
     {
@@ -3020,7 +3188,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 253,
+      "order": 265,
       "needsCaption": true
     },
     {
@@ -3032,7 +3200,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 254,
+      "order": 266,
       "needsCaption": true
     },
     {
@@ -3044,7 +3212,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 255,
+      "order": 267,
       "needsCaption": true
     },
     {
@@ -3056,7 +3224,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 256,
+      "order": 268,
       "needsCaption": true
     },
     {
@@ -3068,7 +3236,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 257,
+      "order": 269,
       "needsCaption": true
     },
     {
@@ -3080,7 +3248,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 258,
+      "order": 270,
       "needsCaption": true
     },
     {
@@ -3092,7 +3260,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 259,
+      "order": 271,
       "needsCaption": true
     },
     {
@@ -3104,7 +3272,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 260,
+      "order": 272,
       "needsCaption": true
     },
     {
@@ -3116,7 +3284,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 261,
+      "order": 273,
       "needsCaption": true
     },
     {
@@ -3128,7 +3296,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 262,
+      "order": 274,
       "needsCaption": true
     },
     {
@@ -3140,7 +3308,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 263,
+      "order": 275,
       "needsCaption": true
     },
     {
@@ -3152,7 +3320,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 264,
+      "order": 276,
       "needsCaption": true
     },
     {
@@ -3164,7 +3332,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 265,
+      "order": 277,
       "needsCaption": true
     },
     {
@@ -3176,7 +3344,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 266,
+      "order": 278,
       "needsCaption": true
     },
     {
@@ -3188,7 +3356,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 267,
+      "order": 279,
       "needsCaption": true
     },
     {
@@ -3200,7 +3368,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 268,
+      "order": 280,
       "needsCaption": true
     },
     {
@@ -3212,7 +3380,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 269,
+      "order": 281,
       "needsCaption": true
     },
     {
@@ -3224,7 +3392,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 270,
+      "order": 282,
       "needsCaption": true
     },
     {
@@ -3236,7 +3404,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 271,
+      "order": 283,
       "needsCaption": true
     },
     {
@@ -3248,7 +3416,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 272,
+      "order": 284,
       "needsCaption": true
     },
     {
@@ -3260,7 +3428,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 273,
+      "order": 285,
       "needsCaption": true
     },
     {
@@ -3272,7 +3440,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 274,
+      "order": 286,
       "needsCaption": true
     },
     {
@@ -3284,7 +3452,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 275,
+      "order": 287,
       "needsCaption": true
     },
     {
@@ -3296,7 +3464,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 276,
+      "order": 288,
       "needsCaption": true
     },
     {
@@ -3308,7 +3476,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 277,
+      "order": 289,
       "needsCaption": true
     },
     {
@@ -3320,7 +3488,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 278,
+      "order": 290,
       "needsCaption": true
     },
     {
@@ -3332,7 +3500,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 279,
+      "order": 291,
       "needsCaption": true
     },
     {
@@ -3344,7 +3512,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 280,
+      "order": 292,
       "needsCaption": true
     },
     {
@@ -3356,7 +3524,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 281,
+      "order": 293,
       "needsCaption": true
     },
     {
@@ -3368,7 +3536,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": true,
-      "order": 282,
+      "order": 294,
       "needsCaption": true
     },
     {
@@ -3380,7 +3548,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 283,
+      "order": 295,
       "needsCaption": true
     },
     {
@@ -3392,7 +3560,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 284,
+      "order": 296,
       "needsCaption": true
     },
     {
@@ -3404,7 +3572,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 285,
+      "order": 297,
       "needsCaption": true
     },
     {
@@ -3416,7 +3584,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 286,
+      "order": 298,
       "needsCaption": true
     },
     {
@@ -3428,7 +3596,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 287,
+      "order": 299,
       "needsCaption": true
     },
     {
@@ -3440,7 +3608,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 288,
+      "order": 300,
       "needsCaption": true
     },
     {
@@ -3452,7 +3620,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 289,
+      "order": 301,
       "needsCaption": true
     },
     {
@@ -3464,7 +3632,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 290,
+      "order": 302,
       "needsCaption": true
     },
     {
@@ -3476,7 +3644,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 291,
+      "order": 303,
       "needsCaption": true
     },
     {
@@ -3488,7 +3656,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 292,
+      "order": 304,
       "needsCaption": true
     },
     {
@@ -3500,7 +3668,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 293,
+      "order": 305,
       "needsCaption": true
     },
     {
@@ -3512,7 +3680,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 294,
+      "order": 306,
       "needsCaption": true
     },
     {
@@ -3524,7 +3692,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 295,
+      "order": 307,
       "needsCaption": true
     },
     {
@@ -3536,7 +3704,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 296,
+      "order": 308,
       "needsCaption": true
     },
     {
@@ -3548,7 +3716,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 297,
+      "order": 309,
       "needsCaption": true
     },
     {
@@ -3560,7 +3728,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 298,
+      "order": 310,
       "needsCaption": true
     },
     {
@@ -3572,7 +3740,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 299,
+      "order": 311,
       "needsCaption": true
     },
     {
@@ -3584,7 +3752,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 300,
+      "order": 312,
       "needsCaption": true
     },
     {
@@ -3596,7 +3764,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 301,
+      "order": 313,
       "needsCaption": true
     },
     {
@@ -3608,7 +3776,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 302,
+      "order": 314,
       "needsCaption": true
     },
     {
@@ -3620,7 +3788,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 303,
+      "order": 315,
       "needsCaption": true
     },
     {
@@ -3632,7 +3800,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 304,
+      "order": 316,
       "needsCaption": true
     },
     {
@@ -3644,7 +3812,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 305,
+      "order": 317,
       "needsCaption": true
     },
     {
@@ -3656,7 +3824,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 306,
+      "order": 318,
       "needsCaption": true
     },
     {
@@ -3668,7 +3836,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 307,
+      "order": 319,
       "needsCaption": true
     },
     {
@@ -3680,7 +3848,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 308,
+      "order": 320,
       "needsCaption": true
     },
     {
@@ -3692,7 +3860,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 309,
+      "order": 321,
       "needsCaption": true
     },
     {
@@ -3704,7 +3872,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 310,
+      "order": 322,
       "needsCaption": true
     },
     {
@@ -3716,7 +3884,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 311,
+      "order": 323,
       "needsCaption": true
     },
     {
@@ -3728,7 +3896,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 312,
+      "order": 324,
       "needsCaption": true
     },
     {
@@ -3740,7 +3908,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 313,
+      "order": 325,
       "needsCaption": true
     },
     {
@@ -3752,7 +3920,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 314,
+      "order": 326,
       "needsCaption": true
     },
     {
@@ -3764,7 +3932,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 315,
+      "order": 327,
       "needsCaption": true
     },
     {
@@ -3776,7 +3944,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 316,
+      "order": 328,
       "needsCaption": true
     },
     {
@@ -3788,7 +3956,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 317,
+      "order": 329,
       "needsCaption": true
     },
     {
@@ -3800,7 +3968,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 318,
+      "order": 330,
       "needsCaption": true
     },
     {
@@ -3812,7 +3980,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 319,
+      "order": 331,
       "needsCaption": true
     },
     {
@@ -3824,7 +3992,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 320,
+      "order": 332,
       "needsCaption": true
     },
     {
@@ -3836,7 +4004,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 321,
+      "order": 333,
       "needsCaption": true
     },
     {
@@ -3848,7 +4016,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 322,
+      "order": 334,
       "needsCaption": true
     },
     {
@@ -3860,7 +4028,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 323,
+      "order": 335,
       "needsCaption": true
     },
     {
@@ -3872,7 +4040,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 324,
+      "order": 336,
       "needsCaption": true
     },
     {
@@ -3884,7 +4052,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 325,
+      "order": 337,
       "needsCaption": true
     },
     {
@@ -3896,7 +4064,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 326,
+      "order": 338,
       "needsCaption": true
     },
     {
@@ -3908,7 +4076,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 327,
+      "order": 339,
       "needsCaption": true
     },
     {
@@ -3920,7 +4088,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 328,
+      "order": 340,
       "needsCaption": true
     },
     {
@@ -3932,7 +4100,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 329,
+      "order": 341,
       "needsCaption": true
     },
     {
@@ -3944,7 +4112,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 330,
+      "order": 342,
       "needsCaption": true
     },
     {
@@ -3956,7 +4124,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 331,
+      "order": 343,
       "needsCaption": true
     },
     {
@@ -3968,7 +4136,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 332,
+      "order": 344,
       "needsCaption": true
     },
     {
@@ -3980,7 +4148,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 333,
+      "order": 345,
       "needsCaption": true
     },
     {
@@ -3992,7 +4160,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 334,
+      "order": 346,
       "needsCaption": true
     },
     {
@@ -4004,7 +4172,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 335,
+      "order": 347,
       "needsCaption": true
     },
     {
@@ -4016,7 +4184,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 336,
+      "order": 348,
       "needsCaption": true
     },
     {
@@ -4028,7 +4196,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 337,
+      "order": 349,
       "needsCaption": true
     },
     {
@@ -4040,7 +4208,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 338,
+      "order": 350,
       "needsCaption": true
     },
     {
@@ -4052,7 +4220,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 339,
+      "order": 351,
       "needsCaption": true
     },
     {
@@ -4064,7 +4232,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 340,
+      "order": 352,
       "needsCaption": true
     },
     {
@@ -4076,7 +4244,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 341,
+      "order": 353,
       "needsCaption": true
     },
     {
@@ -4088,7 +4256,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 342,
+      "order": 354,
       "needsCaption": true
     },
     {
@@ -4100,7 +4268,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 343,
+      "order": 355,
       "needsCaption": true
     },
     {
@@ -4112,7 +4280,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 344,
+      "order": 356,
       "needsCaption": true
     },
     {
@@ -4124,7 +4292,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 345,
+      "order": 357,
       "needsCaption": true
     },
     {
@@ -4136,7 +4304,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 346,
+      "order": 358,
       "needsCaption": true
     },
     {
@@ -4148,7 +4316,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 347,
+      "order": 359,
       "needsCaption": true
     },
     {
@@ -4160,7 +4328,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 348,
+      "order": 360,
       "needsCaption": true
     },
     {
@@ -4172,7 +4340,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 349,
+      "order": 361,
       "needsCaption": true
     },
     {
@@ -4184,7 +4352,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 350,
+      "order": 362,
       "needsCaption": true
     },
     {
@@ -4196,7 +4364,7 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Photograph from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 351,
+      "order": 363,
       "needsCaption": true
     },
     {
@@ -4208,8 +4376,9 @@
       "caption": "Aba Vendors Mega Experience, November 2026",
       "alt": "Video from the Aba Vendors Hub Aba Vendors Mega Experience, November 2026",
       "featured": false,
-      "order": 352,
-      "needsCaption": true
+      "order": 364,
+      "needsCaption": true,
+      "poster": "mega-experience-01-poster.jpg"
     }
   ],
   "_videoNote": "Nine further clips from the second edition sit in public/media/editions/2025-04-tradefair-2/ as clip-01.mp4 to clip-09.mp4. They are promotional content-day footage rather than event coverage, are heavy for a GitHub Pages host, and are not listed above until they have been compressed and captioned.",
