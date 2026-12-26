@@ -1,0 +1,39 @@
+{
+  "_comment": "The three homepage milestone platforms from the approved design. Four editions have been held; the middle platform groups the two 2025 fairs, which is how the client themselves describe that year. Each milestone links through to the relevant edition.",
+
+  "milestones": [
+    {
+      "id": "first-fair",
+      "title": "The First Trade Fair",
+      "period": "October 2024",
+      "blurb": "Fifty vendors, three days at Osisioma Garden Park, and the proof that the idea worked.",
+      "editionSlug": "trade-fair-1-2024",
+      "image": "awareness-walk-banner-grass.jpg",
+      "mediaFolder": "2024-first-trade-fair",
+      "order": 1,
+      "published": true
+    },
+    {
+      "id": "growing-together",
+      "title": "Growing Together",
+      "period": "2025",
+      "blurb": "Two editions in one year, because the vendors asked for them. By December the fair had grown to over seventy businesses.",
+      "editionSlug": "trade-fair-3-2025",
+      "image": "team-01.jpg",
+      "mediaFolder": "2025-12-trade-fair-3",
+      "order": 2,
+      "published": true
+    },
+    {
+      "id": "mega-experience",
+      "title": "Aba Vendors Mega Experience",
+      "period": "November 2026",
+      "blurb": "The fourth edition moved to the GIA Event Centre and took the name the organisation now carries forward.",
+      "editionSlug": "mega-experience-2026",
+      "image": null,
+      "mediaFolder": "2026-11-mega-experience",
+      "order": 3,
+      "published": true
+    }
+  ]
+}

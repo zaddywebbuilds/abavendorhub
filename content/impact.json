@@ -1,0 +1,53 @@
+{
+  "_comment": "Impact statistics. Each figure is traceable to the client record. Never hardcode these into a component; the homepage and impact page both read from here.",
+
+  "statistics": [
+    {
+      "id": "vendors",
+      "label": "Vendors in the community",
+      "value": 60,
+      "prefix": "",
+      "suffix": "+",
+      "explanation": "Businesses connected through Aba Vendors Hub as at December 2026.",
+      "order": 1,
+      "published": true,
+      "source": "Founder's statement, 22 December 2026"
+    },
+    {
+      "id": "editions",
+      "label": "Editions held",
+      "value": 4,
+      "prefix": "",
+      "suffix": "",
+      "explanation": "Four completed editions between October 2024 and November 2026.",
+      "order": 2,
+      "published": true,
+      "source": "Client record, December 2026"
+    },
+    {
+      "id": "largest-edition",
+      "label": "Vendors at our largest edition",
+      "value": 70,
+      "prefix": "",
+      "suffix": "+",
+      "explanation": "Registered vendors at Trade Fair 3.0 in December 2025.",
+      "order": 3,
+      "published": true,
+      "source": "Client, 22 December 2026"
+    },
+    {
+      "id": "first-fair",
+      "label": "Vendors at the first fair",
+      "value": 50,
+      "prefix": "",
+      "suffix": "+",
+      "explanation": "Registered vendors at the first trade fair, October 2024.",
+      "order": 4,
+      "published": true,
+      "source": "Founder's statement and official flyer"
+    }
+  ],
+
+  "homepageIds": ["vendors", "editions", "first-fair"],
+  "_homepageIdsComment": "Which three appear in the homepage impact band, in this order."
+}

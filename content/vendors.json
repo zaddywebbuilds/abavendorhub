@@ -1,0 +1,51 @@
+{
+  "_comment": "Vendor directory. The client has not yet supplied any vendor records, so `vendors` is empty and the directory renders an honest empty state rather than invented businesses. Categories are structural defaults, editable by an administrator; they are taken from the approved design board, not from a client list.",
+
+  "categories": [
+    {
+      "id": "fashion-apparel",
+      "name": "Fashion & Apparel",
+      "description": "Clothing, textiles and fashion accessories.",
+      "order": 1
+    },
+    {
+      "id": "footwear-leather",
+      "name": "Footwear & Leather",
+      "description": "Shoes, sandals, belts and leather goods.",
+      "order": 2
+    },
+    {
+      "id": "food-beverages",
+      "name": "Food & Beverages",
+      "description": "Processed foods, snacks and local beverages.",
+      "order": 3
+    },
+    {
+      "id": "arts-crafts",
+      "name": "Arts & Crafts",
+      "description": "Handmade crafts, décor and creative works.",
+      "order": 4
+    },
+    {
+      "id": "beauty-personal-care",
+      "name": "Beauty & Personal Care",
+      "description": "Cosmetics, skincare and grooming.",
+      "order": 5
+    },
+    {
+      "id": "services",
+      "name": "Services",
+      "description": "Professional, logistics and business services.",
+      "order": 6
+    }
+  ],
+
+  "locations": [
+    { "id": "aba", "name": "Aba" },
+    { "id": "umuahia", "name": "Umuahia" },
+    { "id": "osisioma", "name": "Osisioma" },
+    { "id": "other-abia", "name": "Elsewhere in Abia State" }
+  ],
+
+  "vendors": []
+}

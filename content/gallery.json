@@ -1,0 +1,181 @@
+{
+  "_comment": "Every media asset received from the client so far, with the edition it belongs to and honest alternative text. The client's record notes that the videos from the first two editions are promotional 'content day' shoots rather than footage of the fairs themselves; captions reflect that. Hundreds more images from the third and fourth editions are still to be delivered.",
+
+  "items": [
+    {
+      "id": "e3-team-01",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "team-01.jpg",
+      "type": "image",
+      "caption": "The team before the third edition",
+      "alt": "Around twenty members of the Aba Vendors Hub team standing in a line outdoors in Aba, wearing branded orange polo shirts and caps carrying the elephant roundel logo.",
+      "featured": true,
+      "order": 1
+    },
+    {
+      "id": "e3-team-02",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "team-02.jpg",
+      "type": "image",
+      "caption": "Third edition, Aba",
+      "alt": "Members of the Aba Vendors Hub team in branded orange shirts gathered outdoors during preparations for the third edition.",
+      "featured": true,
+      "order": 2
+    },
+    {
+      "id": "e3-team-03",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "team-03.jpg",
+      "type": "image",
+      "caption": "Third edition, Aba",
+      "alt": "The Aba Vendors Hub team in branded orange shirts and caps, photographed outdoors in Aba.",
+      "featured": false,
+      "order": 3
+    },
+    {
+      "id": "e3-team-04",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "team-04.jpg",
+      "type": "image",
+      "caption": "Third edition, Aba",
+      "alt": "Team members in branded orange shirts holding printed signage in an Aba street.",
+      "featured": false,
+      "order": 4
+    },
+    {
+      "id": "e3-team-05",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "team-05.jpg",
+      "type": "image",
+      "caption": "Third edition, Aba",
+      "alt": "The Aba Vendors Hub team assembled outdoors ahead of the third edition.",
+      "featured": false,
+      "order": 5
+    },
+    {
+      "id": "e3-team-06",
+      "edition": "trade-fair-3-2025",
+      "folder": "2025-12-trade-fair-3",
+      "file": "team-06.jpg",
+      "type": "image",
+      "caption": "Third edition, Aba",
+      "alt": "Team members in branded orange shirts photographed together before the third edition.",
+      "featured": false,
+      "order": 6
+    },
+
+    {
+      "id": "e2-vendors-venue",
+      "edition": "trade-fair-2-2025",
+      "folder": "2025-04-tradefair-2",
+      "file": "vendors-gathered-venue.jpg",
+      "type": "image",
+      "caption": "Vendors at Osisioma Garden",
+      "alt": "A group of vendors sitting together on plastic chairs under a tree on open ground at Osisioma Garden, Aba, with a billboard and market buildings behind them.",
+      "featured": true,
+      "order": 10
+    },
+    {
+      "id": "e2-placard",
+      "edition": "trade-fair-2-2025",
+      "folder": "2025-04-tradefair-2",
+      "file": "street-promo-placard.jpg",
+      "type": "image",
+      "caption": "Announcing Tradefair 2.0 on the streets of Aba",
+      "alt": "Four women in Abia wrappers and headties standing beneath the Okezuo Abia flyover, one holding a hand-written placard reading: Aba Vendors Hub Tradefair 2.0, Venue Osisioma Garden, Aba, Abia State, Date 4th, 5th, 6th April 2025, See you there.",
+      "featured": true,
+      "order": 11
+    },
+
+    {
+      "id": "e1-walk-1",
+      "edition": "trade-fair-1-2024",
+      "folder": "2024-first-trade-fair",
+      "file": "awareness-walk-banner-grass.jpg",
+      "type": "image",
+      "caption": "Awareness walk, first edition",
+      "alt": "Three team members in branded yellow shirts and caps standing on grass, holding a printed banner during the awareness walk for the first trade fair.",
+      "featured": true,
+      "order": 20
+    },
+    {
+      "id": "e1-walk-2",
+      "edition": "trade-fair-1-2024",
+      "folder": "2024-first-trade-fair",
+      "file": "awareness-walk-banner-grass-2.jpg",
+      "type": "image",
+      "caption": "Awareness walk, first edition",
+      "alt": "Team members in branded yellow shirts with a printed banner on open ground during the first edition's awareness walk.",
+      "featured": false,
+      "order": 21
+    },
+    {
+      "id": "e1-procession",
+      "edition": "trade-fair-1-2024",
+      "folder": "2024-first-trade-fair",
+      "file": "roadshow-team-procession.jpg",
+      "type": "image",
+      "caption": "Taking the first edition to the streets",
+      "alt": "A group in branded yellow shirts and caps walking along a public road in Aba, carrying a banner, with vehicles and roadside buildings around them.",
+      "featured": true,
+      "order": 22
+    },
+    {
+      "id": "e1-vehicle",
+      "edition": "trade-fair-1-2024",
+      "folder": "2024-first-trade-fair",
+      "file": "roadshow-branded-vehicle.jpg",
+      "type": "image",
+      "caption": "The roadshow, first edition",
+      "alt": "Two team members sitting on the bonnet of a car with their arms raised, the windscreen lettered for Aba Vendors Hub and sponsors, and a Gosab medical services banner draped across the front.",
+      "featured": false,
+      "order": 23
+    },
+    {
+      "id": "e1-sponsor-cartons",
+      "edition": "trade-fair-1-2024",
+      "folder": "2024-first-trade-fair",
+      "file": "roadshow-sponsor-cartons.jpg",
+      "type": "image",
+      "caption": "Sponsor support for the first edition",
+      "alt": "Two team members in branded yellow shirts and caps holding cartons of Firegin energy drink beside a vehicle during the first edition roadshow.",
+      "featured": false,
+      "order": 24
+    },
+    {
+      "id": "e1-clip",
+      "edition": "trade-fair-1-2024",
+      "folder": "2024-first-trade-fair",
+      "file": "roadshow-clip.mp4",
+      "type": "video",
+      "caption": "Activities from the first edition",
+      "alt": "Video from the first edition's awareness walk and roadshow through Aba.",
+      "featured": true,
+      "order": 25
+    }
+  ],
+
+  "_videoNote": "Nine further clips from the second edition sit in public/media/editions/2025-04-tradefair-2/ as clip-01.mp4 to clip-09.mp4. They are promotional content-day footage rather than event coverage, are heavy for a GitHub Pages host, and are not listed above until they have been compressed and captioned.",
+
+  "slideshows": [
+    {
+      "id": "first-edition",
+      "edition": "trade-fair-1-2024",
+      "title": "Activities from the first edition",
+      "_comment": "The client asked specifically for the first-edition pictures and video to run as a slide show.",
+      "itemIds": [
+        "e1-walk-1",
+        "e1-walk-2",
+        "e1-procession",
+        "e1-vehicle",
+        "e1-sponsor-cartons",
+        "e1-clip"
+      ]
+    }
+  ]
+}

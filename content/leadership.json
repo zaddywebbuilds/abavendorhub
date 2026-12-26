@@ -1,0 +1,16 @@
+{
+  "_comment": "Only the founder has been supplied, and without a photograph or biography. Further leadership entries must be added by the client; none are invented here. An entry renders only when published is true.",
+
+  "people": [
+    {
+      "id": "founder",
+      "name": "Hon. Alozie Akudo Clementina",
+      "role": "Founder",
+      "biography": null,
+      "photo": null,
+      "links": [],
+      "order": 1,
+      "published": true
+    }
+  ]
+}

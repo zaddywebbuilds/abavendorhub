@@ -1,0 +1,35 @@
+{
+  "_comment": "Partnership pathways. These describe what the organisation offers, not relationships it claims to hold. No institution, agency or company may be listed here as a partner without written confirmation.",
+
+  "intro": "Practical, high-impact ways to collaborate with Aba Vendors Hub.",
+
+  "pathways": [
+    {
+      "id": "government",
+      "title": "Government & public institutions",
+      "description": "Collaborate on initiatives that enable local enterprise growth and market access across Abia State.",
+      "icon": "institution",
+      "order": 1,
+      "published": true
+    },
+    {
+      "id": "corporate",
+      "title": "Corporate sponsors",
+      "description": "Support business capacity, trade events and visibility programmes for Abia's entrepreneurs.",
+      "icon": "chart",
+      "order": 2,
+      "published": true
+    },
+    {
+      "id": "development",
+      "title": "Business & development partners",
+      "description": "Co-create programmes, provide resources and unlock opportunities for Abia's vendor community.",
+      "icon": "handshake",
+      "order": 3,
+      "published": true
+    }
+  ],
+
+  "currentPartners": [],
+  "_currentPartnersComment": "Deliberately empty. Past sponsors are recorded per edition in sponsors.json and shown as historical support, never as standing partnerships."
+}

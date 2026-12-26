@@ -1,0 +1,45 @@
+import galleryJson from "../../content/gallery.json";
+import { asset } from "./content";
+
+export interface GalleryItem {
+  id: string;
+  edition: string;
+  folder: string;
+  file: string;
+  type: "image" | "video";
+  caption: string;
+  alt: string;
+  featured: boolean;
+  order: number;
+}
+
+export interface Slideshow {
+  id: string;
+  edition: string;
+  title: string;
+  itemIds: string[];
+}
+
+export const galleryItems: GalleryItem[] = (
+  galleryJson.items as GalleryItem[]
+).sort((a, b) => a.order - b.order);
+
+export const featuredGalleryItems: GalleryItem[] = galleryItems.filter(
+  (i) => i.featured,
+);
+
+export const slideshows: Slideshow[] = galleryJson.slideshows as Slideshow[];
+
+export function itemUrl(item: GalleryItem): string {
+  return asset(`/media/editions/${item.folder}/${item.file}`);
+}
+
+export function itemsForEdition(slug: string): GalleryItem[] {
+  return galleryItems.filter((i) => i.edition === slug);
+}
+
+export function getItems(ids: string[]): GalleryItem[] {
+  return ids
+    .map((id) => galleryItems.find((i) => i.id === id))
+    .filter((i): i is GalleryItem => Boolean(i));
+}
