@@ -13,6 +13,7 @@ export default function JoinPage() {
   return (
     <>
       <PageHero
+        imageId="me-123-2026"
         eyebrow="Join the Hub"
         lead="Be part of Abia's growing"
         accent="vendor community."

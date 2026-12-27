@@ -12,7 +12,9 @@
       "featured": false,
       "order": 1,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "restricted": true,
+      "_restrictedNote": "Shows framed portraits of individuals being carried. Awaiting client confirmation before public placement."
     },
     {
       "id": "e1-walk-1",
@@ -25,7 +27,9 @@
       "featured": true,
       "order": 2,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "restricted": true,
+      "_restrictedNote": "Shows framed portraits of individuals being carried. Awaiting client confirmation before public placement."
     },
     {
       "id": "e1-vehicle",

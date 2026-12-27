@@ -15,6 +15,7 @@ export default function ImpactPage() {
   return (
     <>
       <PageHero
+        imageId="me-089-2026"
         eyebrow="Our impact"
         lead="Numbers we can"
         accent="stand behind."

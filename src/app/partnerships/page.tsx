@@ -52,6 +52,7 @@ export default function PartnershipsPage() {
   return (
     <>
       <PageHero
+        imageId="me-079-2026"
         eyebrow="Partnerships"
         lead="Together, we can"
         accent="advance Abia."

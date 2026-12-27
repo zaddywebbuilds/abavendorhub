@@ -20,6 +20,7 @@ export default function GalleryPage() {
   return (
     <>
       <PageHero
+        imageId="me-092-2026"
         eyebrow="Gallery"
         lead="Moments that"
         accent="move us."

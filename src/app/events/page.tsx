@@ -24,6 +24,7 @@ export default function EventsPage() {
   return (
     <>
       <PageHero
+        imageId="me-118-2026"
         eyebrow="Mega Experience"
         lead="Where Abia meets"
         accent="opportunity."

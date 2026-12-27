@@ -22,7 +22,7 @@ export default function Hero() {
             behind them. */}
         <div
           aria-hidden
-          className="absolute inset-y-0 left-[40%] right-[18%] -z-20 hidden md:block"
+          className="absolute inset-y-0 left-[31%] right-[16%] -z-20 hidden md:block"
         >
           <Image
             src={asset("/media/editions/2026-11-mega-experience/me-091.jpg")}
@@ -32,16 +32,16 @@ export default function Hero() {
             className="object-cover object-center"
             style={{
               maskImage:
-                "linear-gradient(90deg, transparent 0%, #000 42%, #000 66%, transparent 100%)",
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.6) 22%, #000 38%, #000 74%, transparent 100%)",
               WebkitMaskImage:
-                "linear-gradient(90deg, transparent 0%, #000 42%, #000 66%, transparent 100%)",
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.6) 22%, #000 38%, #000 74%, transparent 100%)",
             }}
           />
           <div
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(180deg, rgba(11,38,61,0.92) 0%, rgba(11,38,61,0.52) 38%, rgba(8,29,49,0.9) 100%)",
+                "linear-gradient(180deg, rgba(11,38,61,0.72) 0%, rgba(11,38,61,0.14) 42%, rgba(8,29,49,0.78) 100%)",
             }}
           />
         </div>

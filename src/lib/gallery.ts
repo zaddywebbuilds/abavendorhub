@@ -17,6 +17,9 @@ export interface GalleryItem {
       be laid out at the picture's own proportions, so nothing is cropped. */
   width: number;
   height: number;
+  /** Held back from automatic placement pending client review. Still
+      reachable in the full gallery; never chosen to represent a page. */
+  restricted?: boolean;
 }
 
 export interface Slideshow {
@@ -54,4 +57,16 @@ export function getItems(ids: string[]): GalleryItem[] {
   return ids
     .map((id) => galleryItems.find((i) => i.id === id))
     .filter((i): i is GalleryItem => Boolean(i));
+}
+
+/**
+ * The frame that should stand for an edition where one is picked
+ * automatically. Skips anything held back for review, so a political or
+ * otherwise unconfirmed image is never promoted into a layout by accident.
+ */
+export function editionCover(slug: string): GalleryItem | undefined {
+  const items = itemsForEdition(slug).filter(
+    (i) => i.type === "image" && !i.restricted,
+  );
+  return items.find((i) => i.featured) ?? items[0];
 }

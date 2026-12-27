@@ -35,6 +35,7 @@ export default function ContactPage() {
   return (
     <>
       <PageHero
+        imageId="me-109-2026"
         eyebrow="Contact"
         lead="Let's start a"
         accent="conversation."

@@ -13,6 +13,7 @@ export default function VendorsPage() {
   return (
     <>
       <PageHero
+        imageId="me-094-2026"
         eyebrow="Vendor directory"
         lead="Discover Abia's"
         accent="entrepreneurs."

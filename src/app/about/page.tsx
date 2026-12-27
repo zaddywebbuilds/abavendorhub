@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import PageHero from "@/components/ui/PageHero";
+import { editionCover, itemUrl } from "@/lib/gallery";
 import CTALink from "@/components/ui/CTALink";
 import Leadership from "@/components/home/Leadership";
 import { asset, editions, organisation, vendorCountLabel } from "@/lib/content";
@@ -18,6 +19,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
+        imageId="me-093-2026"
         eyebrow="About us"
         lead="A stronger economy begins with"
         accent="connection."
@@ -102,7 +104,7 @@ export default function AboutPage() {
             {[...editions].reverse().map((e) => (
               <li
                 key={e.slug}
-                className="grid gap-2 border-b border-[var(--color-navy)]/15 py-7 sm:grid-cols-[9rem_1fr] sm:gap-8 lg:grid-cols-[12rem_1fr]"
+                className="grid items-start gap-2 border-b border-[var(--color-navy)]/15 py-7 sm:grid-cols-[9rem_1fr] sm:gap-8 lg:grid-cols-[11rem_1fr_13rem] lg:gap-10"
               >
                 <p className="font-sans text-[0.78rem] font-semibold uppercase tracking-[0.16em] text-[var(--color-orange)]">
                   {e.displayDate}
@@ -121,6 +123,25 @@ export default function AboutPage() {
                     {e.summary}
                   </p>
                 </div>
+
+                {/* A frame from that edition, so the row is a record of the
+                    day rather than a line of text with an empty margin. */}
+                {(() => {
+                  const shot = editionCover(e.slug);
+                  if (!shot) return null;
+                  return (
+                    <figure className="hidden overflow-hidden rounded-[0.5rem] shadow-[0_22px_48px_-28px_rgba(7,26,43,0.6)] lg:block">
+                      <Image
+                        src={itemUrl(shot)}
+                        alt={shot.alt}
+                        width={shot.width}
+                        height={shot.height}
+                        sizes="13rem"
+                        className="h-auto w-full"
+                      />
+                    </figure>
+                  );
+                })()}
               </li>
             ))}
           </ol>
