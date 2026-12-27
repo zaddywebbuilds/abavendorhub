@@ -75,6 +75,9 @@ export default function PageHero({
                 alt={photo.alt}
                 width={photo.width}
                 height={photo.height}
+                // Above the fold on every interior page, so it must not
+                // wait for the lazy observer before it starts loading.
+                priority
                 sizes="(max-width: 1024px) 92vw, 20rem"
                 className="h-auto max-h-[15rem] w-auto max-w-full lg:max-h-[17rem]"
               />
