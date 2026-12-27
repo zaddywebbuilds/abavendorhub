@@ -14,7 +14,7 @@ export default function OurStory() {
   const portrait = placed(PLACEMENTS.homeStory);
 
   return (
-    <section
+    <section data-tone="light"
       className="relative isolate overflow-hidden bg-[var(--color-ivory)]"
       aria-labelledby="our-story"
       style={{ paddingBlock: "var(--section-y)" }}
@@ -40,7 +40,7 @@ export default function OurStory() {
               “My major happiness is that the aim of forming this organisation
               is fulfilled. Vendors are happy.”
             </blockquote>
-            <figcaption className="mt-3 text-sm text-[var(--color-ink)]/55">
+            <figcaption className="mt-3 text-sm text-[var(--color-ink)]/70">
               {organisation.founder.name}, {organisation.founder.role}
             </figcaption>
           </figure>

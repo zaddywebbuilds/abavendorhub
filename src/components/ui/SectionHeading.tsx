@@ -28,7 +28,9 @@ export default function SectionHeading({
   children?: ReactNode;
 }) {
   const eyebrowColor =
-    tone === "dark" ? "text-[var(--color-gold)]" : "text-[var(--color-orange)]";
+    tone === "dark"
+      ? "text-[var(--color-gold)]"
+      : "text-[var(--color-orange-ink)]";
   const headingColor =
     tone === "dark" ? "text-white" : "text-[var(--color-navy)]";
 

@@ -22,7 +22,7 @@ export default function ImpactPage() {
         intro="Every figure below comes from the organisation's own record of its four editions. Nothing here is estimated."
       />
 
-      <section
+      <section data-tone="light"
         className="bg-[var(--color-ivory)]"
         style={{ paddingBlock: "var(--section-y)" }}
       >
@@ -31,7 +31,7 @@ export default function ImpactPage() {
             {statistics.map((s) => (
               <div key={s.id} className="bg-[var(--color-ivory)] p-7 lg:p-8">
                 <dd
-                  className="block font-display font-bold leading-none text-[var(--color-orange)]"
+                  className="block font-display font-bold leading-none text-[var(--accent-text,var(--color-orange))]"
                   style={{ fontSize: "var(--text-display)" }}
                 >
                   <CountUp value={s.value} prefix={s.prefix} suffix={s.suffix} />

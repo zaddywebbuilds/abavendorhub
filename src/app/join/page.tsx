@@ -20,7 +20,7 @@ export default function JoinPage() {
         intro="Showcase your business, connect with new customers, and grow alongside other Abia entrepreneurs."
       />
 
-      <section
+      <section data-tone="light"
         className="bg-[var(--color-ivory)]"
         style={{ paddingBlock: "var(--section-y)" }}
       >
@@ -52,7 +52,7 @@ export default function JoinPage() {
                 },
               ].map((s, i) => (
                 <li key={s.t} className="flex gap-4">
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[var(--color-orange)] text-[0.8rem] font-semibold text-[var(--color-orange)]">
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[var(--color-orange)] text-[0.8rem] font-semibold text-[var(--accent-text,var(--color-orange))]">
                     {i + 1}
                   </span>
                   <span>

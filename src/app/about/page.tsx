@@ -28,7 +28,7 @@ export default function AboutPage() {
       />
 
       {/* Origin */}
-      <section
+      <section data-tone="light"
         className="bg-[var(--color-ivory)]"
         style={{ paddingBlock: "var(--section-y)" }}
       >
@@ -96,7 +96,7 @@ export default function AboutPage() {
       </section>
 
       {/* Timeline */}
-      <section
+      <section data-tone="light"
         className="bg-[var(--color-ivory)]"
         style={{ paddingBlock: "var(--section-y)" }}
       >
@@ -114,7 +114,7 @@ export default function AboutPage() {
                 key={e.slug}
                 className="grid items-start gap-2 border-b border-[var(--color-navy)]/15 py-7 sm:grid-cols-[9rem_1fr] sm:gap-8 lg:grid-cols-[11rem_1fr_13rem] lg:gap-10"
               >
-                <p className="font-sans text-[0.78rem] font-semibold uppercase tracking-[0.16em] text-[var(--color-orange)]">
+                <p className="font-sans text-[0.78rem] font-semibold uppercase tracking-[0.16em] text-[var(--accent-text,var(--color-orange))]">
                   {e.displayDate}
                 </p>
                 <div>

@@ -21,7 +21,7 @@ export default function GalleryPreview() {
   if (!lead && stack.length === 0) return null;
 
   return (
-    <section
+    <section data-tone="light"
       className="bg-[var(--color-ivory)]"
       aria-labelledby="gallery"
       style={{ paddingBlock: "var(--section-y)" }}

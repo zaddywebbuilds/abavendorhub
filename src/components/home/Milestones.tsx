@@ -88,8 +88,8 @@ function Plinth({
           {title}
         </h3>
         <p
-          className="mt-0.5 text-[0.6rem] font-semibold uppercase tracking-[0.18em] transition-colors duration-700"
-          style={{ color: lit ? "var(--color-gold)" : "rgba(255,255,255,0.45)" }}
+          className="mt-0.5 text-[0.65rem] font-semibold uppercase tracking-[0.18em] transition-colors duration-700"
+          style={{ color: lit ? "var(--color-gold)" : "rgba(255,255,255,0.82)" }}
         >
           {period}
         </p>

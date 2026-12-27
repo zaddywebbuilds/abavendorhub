@@ -82,7 +82,7 @@ export default async function EventPage({
           .join(" · ")}
       />
 
-      <section
+      <section data-tone="light"
         className="bg-[var(--color-ivory)]"
         style={{ paddingBlock: "var(--section-y)" }}
       >
@@ -119,7 +119,7 @@ export default async function EventPage({
 
               {supporters.length > 0 && (
                 <div className="mt-6 rounded-sm border border-[var(--color-navy)]/15 p-5">
-                  <h2 className="text-[0.72rem] font-semibold uppercase tracking-[0.16em] text-[var(--color-orange)]">
+                  <h2 className="text-[0.72rem] font-semibold uppercase tracking-[0.16em] text-[var(--accent-text,var(--color-orange))]">
                     Supported by
                   </h2>
                   <ul className="mt-3 space-y-1.5">

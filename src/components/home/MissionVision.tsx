@@ -10,7 +10,7 @@ import { organisation } from "@/lib/content";
  */
 export default function MissionVision() {
   return (
-    <section
+    <section data-tone="light"
       className="relative isolate overflow-hidden bg-[var(--color-ivory)]"
       aria-labelledby="mission-vision"
       style={{ paddingBlock: "var(--section-y)" }}
@@ -53,7 +53,7 @@ export default function MissionVision() {
             style={{ fontSize: "clamp(2.5rem, 1.6rem + 3.2vw, 4.4rem)" }}
           >
             <span className="block text-[var(--color-navy)]">Our mission.</span>
-            <span className="block text-[var(--color-orange)]">Our vision.</span>
+            <span className="block text-[var(--color-orange-ink)]">Our vision.</span>
           </p>
 
           <div className="space-y-7 lg:border-l lg:border-[var(--color-navy)]/15 lg:pl-[clamp(2rem,1rem+3vw,4rem)]">

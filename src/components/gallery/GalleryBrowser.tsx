@@ -228,7 +228,7 @@ export default function GalleryBrowser({
         <button
           type="button"
           onClick={() => setVisible((v) => v + PAGE)}
-          className="mx-auto mt-10 block min-h-[48px] rounded-full border border-[var(--color-navy)]/25 px-8 font-semibold text-[var(--color-navy)] transition-colors hover:border-[var(--color-orange)] hover:text-[var(--color-orange)]"
+          className="mx-auto mt-10 block min-h-[48px] rounded-full border border-[var(--color-navy)]/25 px-8 font-semibold text-[var(--color-navy)] transition-colors hover:border-[var(--color-orange-ink)] hover:text-[var(--color-orange-ink)]"
         >
           Load more
         </button>

@@ -59,7 +59,7 @@ export default function PartnershipsPage() {
         intro="Aba Vendors Hub brings together more than sixty businesses across Abia State. Partnering with us puts your organisation alongside them."
       />
 
-      <section
+      <section data-tone="light"
         className="bg-[var(--color-ivory)]"
         style={{ paddingBlock: "var(--section-y)" }}
       >
@@ -101,7 +101,7 @@ export default function PartnershipsPage() {
           </ul>
 
           <div className="mt-[clamp(2.5rem,1.5rem+3vw,4rem)]">
-            <h3 className="font-sans text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[var(--color-orange)]">
+            <h3 className="font-sans text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[var(--accent-text,var(--color-orange))]">
               Who we work with
             </h3>
             <ul className="mt-5 flex flex-wrap gap-2.5">
@@ -164,7 +164,7 @@ export default function PartnershipsPage() {
         </section>
       )}
 
-      <section
+      <section data-tone="light"
         className="bg-[var(--color-ivory)]"
         style={{ paddingBlock: "var(--section-y)" }}
       >

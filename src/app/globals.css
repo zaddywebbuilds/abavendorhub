@@ -9,7 +9,11 @@
   /* --- Brand palette --- */
   --color-navy: #0b263d; /* Midnight Navy — cinematic grounds, nav, institutional */
   --color-heritage: #155a83; /* Heritage Blue — accents, 3D materials */
-  --color-orange: #ff914d; /* Brand Orange — CTAs, emphasis, active states */
+  --color-orange: #ff914d;
+  /* The brand orange is 6.9:1 on navy but only 2.06:1 on ivory, which
+     fails WCAG AA at every size. This is the same hue taken dark enough
+     to clear 4.5:1 on ivory, so it is safe at any size. */
+  --color-orange-ink: #ce3e00; /* Brand Orange — CTAs, emphasis, active states */
   --color-gold: #f4c36a; /* Metallic Gold — ribbons, illumination, detailing */
   --color-ivory: #f7f6f2; /* Warm Ivory — editorial, readable content */
   --color-ink: #071a2b; /* Deep Ink — body text, darkest surfaces */
@@ -112,7 +116,7 @@ body {
   z-index: 100;
   padding: 0.75rem 1.25rem;
   background: var(--color-orange);
-  color: #fff;
+  color: var(--color-ink);
   font-weight: 600;
 }
 .skip-link:focus {
@@ -156,7 +160,13 @@ body {
 
 /* Headline whose second clause turns orange, as on every approved board. */
 .accent {
-  color: var(--color-orange);
+  color: var(--accent-text, var(--color-orange));
+}
+
+/* Any section that sits on ivory swaps in the darker orange, so an
+   accent never has to be checked by hand. */
+[data-tone="light"] {
+  --accent-text: var(--color-orange-ink);
 }
 
 .lead {

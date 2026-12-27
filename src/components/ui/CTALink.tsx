@@ -12,7 +12,7 @@ const VARIANTS: Record<Variant, string> = {
   secondary:
     "border border-white/30 text-white hover:border-[var(--color-gold)] hover:text-[var(--color-gold)]",
   ghost:
-    "border border-[var(--color-navy)]/20 text-[var(--color-navy)] hover:border-[var(--color-orange)] hover:text-[var(--color-orange)]",
+    "border border-[var(--color-navy)]/20 text-[var(--color-navy)] hover:border-[var(--color-orange-ink)] hover:text-[var(--color-orange-ink)]",
 };
 
 export default function CTALink({

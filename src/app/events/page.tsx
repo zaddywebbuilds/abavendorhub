@@ -34,7 +34,7 @@ export default function EventsPage() {
         }
       />
 
-      <section
+      <section data-tone="light"
         className="bg-[var(--color-ivory)]"
         style={{ paddingBlock: "var(--section-y)" }}
       >
@@ -63,7 +63,7 @@ export default function EventsPage() {
 
           {/* No countdown: there is no confirmed future date. */}
           <div className="mt-[clamp(2.5rem,1.5rem+3vw,4rem)] rounded-sm border border-[var(--color-navy)]/15 p-6 lg:p-8">
-            <h3 className="font-sans text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[var(--color-orange)]">
+            <h3 className="font-sans text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[var(--accent-text,var(--color-orange))]">
               Next edition
             </h3>
             <p
@@ -115,7 +115,7 @@ export default function EventsPage() {
                       )}
                     </div>
                     <div className="p-6">
-                      <p className="text-[0.72rem] font-semibold uppercase tracking-[0.16em] text-[var(--color-orange)]">
+                      <p className="text-[0.72rem] font-semibold uppercase tracking-[0.16em] text-[var(--accent-text,var(--color-orange))]">
                         {e.displayDate}
                       </p>
                       <h3 className="mt-2.5 font-display text-[1.25rem] text-[var(--color-navy)]">

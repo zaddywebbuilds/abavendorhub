@@ -44,7 +44,7 @@ function Shell({
       >
         {label}
         {required && (
-          <span className="text-[var(--color-orange)]" aria-hidden>
+          <span className="text-[var(--color-orange-ink)]" aria-hidden>
             {" "}
             *
           </span>

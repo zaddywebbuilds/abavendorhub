@@ -95,7 +95,7 @@ export default function Slideshow({
           <button
             type="button"
             onClick={() => go(-1)}
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-navy)]/25 text-[var(--color-navy)] transition-colors hover:border-[var(--color-orange)]"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-navy)]/25 text-[var(--color-navy)] transition-colors hover:border-[var(--color-orange-ink)]"
           >
             <span className="sr-only">Previous slide</span>
             <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden>
@@ -106,14 +106,14 @@ export default function Slideshow({
           <button
             type="button"
             onClick={() => setPaused((p) => !p)}
-            className="min-h-[44px] rounded-full border border-[var(--color-navy)]/25 px-5 text-[0.82rem] font-semibold text-[var(--color-navy)] transition-colors hover:border-[var(--color-orange)]"
+            className="min-h-[44px] rounded-full border border-[var(--color-navy)]/25 px-5 text-[0.82rem] font-semibold text-[var(--color-navy)] transition-colors hover:border-[var(--color-orange-ink)]"
           >
             {paused || reduced || isVideo ? "Play" : "Pause"}
           </button>
           <button
             type="button"
             onClick={() => go(1)}
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-navy)]/25 text-[var(--color-navy)] transition-colors hover:border-[var(--color-orange)]"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-[var(--color-navy)]/25 text-[var(--color-navy)] transition-colors hover:border-[var(--color-orange-ink)]"
           >
             <span className="sr-only">Next slide</span>
             <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden>

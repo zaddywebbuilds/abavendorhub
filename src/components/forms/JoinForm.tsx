@@ -169,7 +169,7 @@ export default function JoinForm() {
       <p
         ref={headingRef}
         tabIndex={-1}
-        className="mt-7 font-sans text-[0.78rem] font-semibold uppercase tracking-[0.16em] text-[var(--color-orange)] outline-none"
+        className="mt-7 font-sans text-[0.78rem] font-semibold uppercase tracking-[0.16em] text-[var(--color-orange-ink)] outline-none"
       >
         Step {step + 1} of {STEPS.length} — {STEPS[step]}
       </p>

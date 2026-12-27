@@ -21,7 +21,7 @@ export default function VendorCommunity() {
   );
 
   return (
-    <section
+    <section data-tone="light"
       className="bg-[var(--color-ivory)]"
       aria-labelledby="vendor-community"
       style={{ paddingBlock: "var(--section-y)" }}

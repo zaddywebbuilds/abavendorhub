@@ -135,7 +135,7 @@ export default function VendorDirectory() {
             </Link>
           </div>
 
-          <h2 className="mt-12 font-sans text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[var(--color-orange)]">
+          <h2 className="mt-12 font-sans text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[var(--accent-text,var(--color-orange))]">
             Categories in the directory
           </h2>
           <ul className="mt-5 grid gap-px overflow-hidden rounded-sm bg-[var(--color-navy)]/12 sm:grid-cols-2 lg:grid-cols-3">
@@ -179,7 +179,7 @@ export default function VendorDirectory() {
                     )}
                   </div>
                   <div className="p-5">
-                    <p className="text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-[var(--color-orange)]">
+                    <p className="text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-[var(--accent-text,var(--color-orange))]">
                       {categoryName(v.categoryId)}
                     </p>
                     <h3 className="mt-2 font-display text-[1.1rem] text-[var(--color-navy)]">

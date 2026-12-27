@@ -20,7 +20,7 @@ export default function VendorsPage() {
         intro="Explore a growing directory of local businesses and vendors across Abia. Find products, services and partners for collaboration and trade."
       />
 
-      <section
+      <section data-tone="light"
         className="bg-[var(--color-ivory)]"
         style={{ paddingBlock: "var(--section-y)" }}
       >

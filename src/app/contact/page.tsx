@@ -42,7 +42,7 @@ export default function ContactPage() {
         intro="Have a question, a partnership idea or need support? Get in touch with the right team below, or send us a message."
       />
 
-      <section
+      <section data-tone="light"
         className="bg-[var(--color-ivory)]"
         style={{ paddingBlock: "var(--section-y)" }}
       >
@@ -62,7 +62,7 @@ export default function ContactPage() {
             </ul>
 
             <div className="mt-8 rounded-sm border border-[var(--color-navy)]/15 p-6">
-              <h2 className="font-sans text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[var(--color-orange)]">
+              <h2 className="font-sans text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-[var(--accent-text,var(--color-orange))]">
                 Reach us directly
               </h2>
               <address className="mt-4 space-y-2 not-italic text-[var(--color-ink)]/80">

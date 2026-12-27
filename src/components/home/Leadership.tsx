@@ -31,7 +31,7 @@ export default function Leadership({ imageId }: { imageId?: string } = {}) {
   const team = placed(imageId ?? PLACEMENTS.homeLeadership);
 
   return (
-    <section
+    <section data-tone="light"
       className="bg-[var(--color-ivory)]"
       aria-labelledby="leadership"
       style={{ paddingBlock: "var(--section-y)" }}
@@ -54,7 +54,7 @@ export default function Leadership({ imageId }: { imageId?: string } = {}) {
             >
               {leadership[0].name}
             </p>
-            <p className="mt-2 font-sans text-[0.78rem] font-semibold uppercase tracking-[0.2em] text-[var(--color-orange)]">
+            <p className="mt-2 font-sans text-[0.78rem] font-semibold uppercase tracking-[0.2em] text-[var(--color-orange-ink)]">
               {leadership[0].role}
             </p>
             {leadership[0].biography && (
@@ -97,7 +97,7 @@ export default function Leadership({ imageId }: { imageId?: string } = {}) {
                 <h3 className="mt-4 font-display text-[1.15rem] text-[var(--color-navy)]">
                   {p.name}
                 </h3>
-                <p className="mt-1 text-[0.78rem] font-semibold uppercase tracking-[0.16em] text-[var(--color-orange)]">
+                <p className="mt-1 text-[0.78rem] font-semibold uppercase tracking-[0.16em] text-[var(--color-orange-ink)]">
                   {p.role}
                 </p>
                 {p.biography && (

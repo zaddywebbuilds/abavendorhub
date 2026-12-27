@@ -28,7 +28,7 @@ export default function GalleryPage() {
       />
 
       {slides.length > 0 && (
-        <section
+        <section data-tone="light"
           className="bg-[var(--color-ivory)]"
           style={{ paddingBlock: "var(--section-y)" }}
         >
