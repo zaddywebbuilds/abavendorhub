@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { asset, organisation } from "@/lib/content";
 
 const NAV = [
@@ -21,6 +21,7 @@ export default function SiteHeader() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const toggleRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -32,11 +33,15 @@ export default function SiteHeader() {
   // Close the drawer on navigation, and lock the body while it is open.
   useEffect(() => setOpen(false), [pathname]);
 
-  // Escape closes the drawer, as people expect of an overlay menu.
+  // Escape closes the drawer, as people expect of an overlay menu, and
+  // hands focus back to the button that opened it. Without that the
+  // focus lands on <body> and a keyboard user loses their place entirely.
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(false);
+      if (e.key !== "Escape") return;
+      setOpen(false);
+      toggleRef.current?.focus();
     };
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
@@ -120,6 +125,7 @@ export default function SiteHeader() {
 
           <button
             type="button"
+            ref={toggleRef}
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
             aria-controls="mobile-nav"

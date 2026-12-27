@@ -102,8 +102,12 @@ body {
 }
 
 /* Visible keyboard focus everywhere — WCAG 2.2 AA. */
+/* The focus ring has to clear 3:1 against whatever sits next to it
+   (WCAG 1.4.11). The brand orange manages that on navy but is 2.06:1 on
+   ivory, so the ring uses the same context-aware token the accents do:
+   #ce3e00 inside a light section, the brand orange everywhere else. */
 :focus-visible {
-  outline: 3px solid var(--color-orange);
+  outline: 3px solid var(--accent-text, var(--color-orange));
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -127,6 +131,10 @@ body {
 /* =========================================================================
    SHARED PRIMITIVES
    ========================================================================= */
+
+html {
+  scroll-padding-top: 6rem;
+}
 
 .shell {
   width: 100%;
