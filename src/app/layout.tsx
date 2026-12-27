@@ -21,13 +21,18 @@ const inter = Inter({
   display: "swap",
 });
 
+// Baseline JPEG, not progressive: WhatsApp fetches a progressive one,
+// renders the title and description from it, and then silently shows no
+// thumbnail. The filename changed with the re-encode so WhatsApp cannot
+// serve its cached failure for the old URL.
+//
 // Absolute, because WhatsApp and the social crawlers fetch the share
 // image over the network and will not resolve a relative path. Built from
 // siteUrl so it follows the site when the real domain goes live. The
 // leading slash is deliberately omitted from the join: siteUrl already
 // carries the /abavendorhub base path, and a leading slash would discard
 // it and point the crawlers at a 404.
-const SHARE_IMAGE = `${organisation.seo.siteUrl}/og-image.jpg`;
+const SHARE_IMAGE = `${organisation.seo.siteUrl}/og-card.jpg`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(organisation.seo.siteUrl),
@@ -47,6 +52,7 @@ export const metadata: Metadata = {
     images: [
       {
         url: SHARE_IMAGE,
+        secureUrl: SHARE_IMAGE,
         width: 1200,
         height: 630,
         type: "image/jpeg",
