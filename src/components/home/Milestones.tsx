@@ -123,7 +123,7 @@ export default function Milestones() {
   }, []);
 
   // The row steps up left to right, as on the board.
-  const step = ["lg:mt-14", "lg:mt-7", "lg:mt-0"];
+  const step = ["lg:mt-10", "lg:mt-5", "lg:mt-0"];
   // Each panel turns a few degrees towards the centre of the row.
   const turn = [7, 0, -7];
 
@@ -152,16 +152,22 @@ export default function Milestones() {
       />
 
       <div className="shell relative">
-        <SectionHeading
-          eyebrow="Three milestones"
-          lead="One growing"
-          accent="community."
-          id="milestones"
-          className="max-w-2xl"
-        />
+        <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
+          <SectionHeading
+            eyebrow="Three milestones"
+            lead="One growing"
+            accent="community."
+            id="milestones"
+            className="max-w-xl"
+          />
+          <p className="max-w-sm text-[0.95rem] leading-relaxed text-white/60 lg:pb-2 lg:text-right">
+            Four editions since 2024, each one larger than the last. These
+            are the three that changed what the Hub could do.
+          </p>
+        </div>
 
         <ol
-          className="mt-[clamp(1.75rem,1.3rem+2vw,3rem)] grid items-end gap-10 md:grid-cols-3 md:gap-5 lg:gap-8"
+          className="mt-[clamp(1.5rem,1.1rem+1.6vw,2.5rem)] grid gap-8 md:grid-cols-3 md:gap-5 lg:gap-8"
           style={{ perspective: "1600px", perspectiveOrigin: "50% 40%" }}
         >
           {milestones.map((m, i) => {
@@ -180,7 +186,7 @@ export default function Milestones() {
               >
                 <Link
                   href={`/events/${m.editionSlug}`}
-                  className="group mx-auto block w-full max-w-[16rem] md:max-w-none"
+                  className="group mx-auto block w-fit"
                 >
                   <article
                     className="transition-transform duration-700"
@@ -192,8 +198,15 @@ export default function Milestones() {
                   >
                     {/* ---- the framed panel, standing upright ---- */}
                     <div
-                      className="relative overflow-hidden rounded-[0.4rem] bg-[#061624] transition-all duration-700"
+                      className="relative h-[14rem] w-auto overflow-hidden rounded-[0.4rem] bg-[#061624] transition-all duration-700 sm:h-[18rem] lg:h-[21.5rem]"
                       style={{
+                        // The box takes the picture's own proportions, so
+                        // object-contain leaves no letterboxing and the row
+                        // shares one height without trimming anything.
+                        aspectRatio:
+                          m.imageWidth && m.imageHeight
+                            ? `${m.imageWidth} / ${m.imageHeight}`
+                            : "3 / 4",
                         transitionTimingFunction: "var(--ease-cinematic)",
                         border: "1px solid",
                         borderColor: isLit
@@ -210,8 +223,8 @@ export default function Milestones() {
                           alt={`${m.title}, ${m.period}`}
                           width={m.imageWidth}
                           height={m.imageHeight}
-                          sizes="(max-width: 768px) 92vw, 31vw"
-                          className="h-auto w-full transition-all duration-[900ms]"
+                          sizes="(max-width: 768px) 60vw, 26vw"
+                          className="h-full w-full object-contain transition-all duration-[900ms]"
                           style={{
                             filter: isLit
                               ? "saturate(1) brightness(1)"
