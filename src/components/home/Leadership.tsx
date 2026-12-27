@@ -1,7 +1,8 @@
 import Image from "next/image";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { asset } from "@/lib/content";
-import { galleryItems, itemUrl } from "@/lib/gallery";
+import { itemUrl } from "@/lib/gallery";
+import { PLACEMENTS, placed } from "@/lib/placements";
 import leadershipJson from "../../../content/leadership.json";
 
 export interface Person {
@@ -19,7 +20,7 @@ export const leadership: Person[] = (leadershipJson.people as Person[])
   .filter((p) => p.published)
   .sort((a, b) => a.order - b.order);
 
-export default function Leadership() {
+export default function Leadership({ imageId }: { imageId?: string } = {}) {
   if (leadership.length === 0) return null;
 
   // With one person we present a statement, not a one-card grid.
@@ -27,7 +28,7 @@ export default function Leadership() {
 
   // No founder portrait has been supplied, and the board's building is not
   // a place this organisation owns. The team itself is the honest subject.
-  const team = galleryItems.find((i) => i.id === "e3-001-2025");
+  const team = placed(imageId ?? PLACEMENTS.homeLeadership);
 
   return (
     <section

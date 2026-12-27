@@ -2,8 +2,12 @@ import Image from "next/image";
 import CTALink from "@/components/ui/CTALink";
 import GoldenConnection from "@/components/golden/GoldenConnection";
 import { asset, homepageStatistics, organisation } from "@/lib/content";
+import { itemUrl } from "@/lib/gallery";
+import { PLACEMENTS, placed } from "@/lib/placements";
 
 export default function Hero() {
+  const band = placed(PLACEMENTS.homeHeroBand);
+
   return (
     <>
       <section className="relative isolate overflow-hidden bg-[var(--color-navy)]">
@@ -20,12 +24,13 @@ export default function Hero() {
         {/* A real photograph of the fair floor, in the band between the
             headline and the sculpture. It is beside the words, never
             behind them. */}
+        {band ? (
         <div
           aria-hidden
           className="absolute inset-y-0 left-[31%] right-[16%] -z-20 hidden md:block"
         >
           <Image
-            src={asset("/media/editions/2026-11-mega-experience/me-091.jpg")}
+            src={band ? itemUrl(band) : ""}
             alt=""
             fill
             sizes="50vw"
@@ -45,6 +50,7 @@ export default function Hero() {
             }}
           />
         </div>
+        ) : null}
 
         {/* The approved hero artwork, supplied by the client. It carries its
             own ground and depth, so nothing is layered behind it; the left

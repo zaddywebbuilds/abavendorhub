@@ -1,7 +1,8 @@
 import Image from "next/image";
 import CTALink from "@/components/ui/CTALink";
 import { flagshipEdition, homepageStatistics } from "@/lib/content";
-import { galleryItems, itemUrl } from "@/lib/gallery";
+import { itemUrl } from "@/lib/gallery";
+import { PLACEMENTS, placed } from "@/lib/placements";
 
 /**
  * The flagship band, followed by the impact figures.
@@ -15,7 +16,7 @@ export default function MegaExperience() {
   const flagship = flagshipEdition;
   if (!flagship) return null;
 
-  const floor = galleryItems.find((i) => i.id === "me-091-2026");
+  const floor = placed(PLACEMENTS.homeFlagship);
   const figures = homepageStatistics;
 
   return (

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import PageHero from "@/components/ui/PageHero";
-import { editionCover, itemUrl } from "@/lib/gallery";
+import { itemUrl } from "@/lib/gallery";
+import { ABOUT_TIMELINE, PLACEMENTS, frameUrl, placed } from "@/lib/placements";
 import CTALink from "@/components/ui/CTALink";
 import Leadership from "@/components/home/Leadership";
-import { asset, editions, organisation, vendorCountLabel } from "@/lib/content";
+import { editions, organisation, vendorCountLabel } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "About us",
@@ -56,17 +57,24 @@ export default function AboutPage() {
             </figure>
           </div>
 
-          <div className="relative aspect-[4/5] overflow-hidden rounded-sm">
-            <Image
-              src={asset(
-                "/media/editions/2025-04-tradefair-2/vendors-gathered-venue.jpg",
-              )}
-              alt="Vendors sitting together under a tree on open ground at Osisioma Garden, Aba, during the second edition."
-              fill
-              sizes="(max-width: 1024px) 92vw, 44vw"
-              className="object-cover"
-            />
-          </div>
+          {(() => {
+            // Was repeating the frame the homepage milestone row already
+            // uses, and was cropped to 4:5. Its own picture, shown whole.
+            const story = placed(PLACEMENTS.aboutStory);
+            if (!story) return null;
+            return (
+              <figure className="mx-auto w-fit overflow-hidden rounded-[0.6rem] shadow-[0_30px_64px_-34px_rgba(7,26,43,0.5)]">
+                <Image
+                  src={itemUrl(story)}
+                  alt={story.alt}
+                  width={story.width}
+                  height={story.height}
+                  sizes="(max-width: 1024px) 92vw, 44vw"
+                  className="h-auto max-h-[21rem] w-auto max-w-full sm:max-h-[28rem]"
+                />
+              </figure>
+            );
+          })()}
         </div>
       </section>
 
@@ -127,12 +135,13 @@ export default function AboutPage() {
                 {/* A frame from that edition, so the row is a record of the
                     day rather than a line of text with an empty margin. */}
                 {(() => {
-                  const shot = editionCover(e.slug);
-                  if (!shot) return null;
+                  const shot = placed(ABOUT_TIMELINE[e.slug]);
+                  const url = shot && frameUrl(shot);
+                  if (!shot || !url) return null;
                   return (
                     <figure className="hidden overflow-hidden rounded-[0.5rem] shadow-[0_22px_48px_-28px_rgba(7,26,43,0.6)] lg:block">
                       <Image
-                        src={itemUrl(shot)}
+                        src={url}
                         alt={shot.alt}
                         width={shot.width}
                         height={shot.height}
@@ -160,7 +169,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <Leadership />
+      <Leadership imageId={PLACEMENTS.aboutLeadership} />
     </>
   );
 }

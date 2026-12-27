@@ -1,7 +1,8 @@
 import Image from "next/image";
 import CTALink from "@/components/ui/CTALink";
 import SectionHeading from "@/components/ui/SectionHeading";
-import { galleryItems, itemUrl } from "@/lib/gallery";
+import { itemUrl } from "@/lib/gallery";
+import { PLACEMENTS, placed } from "@/lib/placements";
 
 /**
  * The community row from the approved board: words at the left, three
@@ -12,12 +13,12 @@ import { galleryItems, itemUrl } from "@/lib/gallery";
  * populated, /vendors carries the names and this stays a photographic
  * introduction to it.
  */
-const PICKS = ["me-087-2026", "me-098-2026", "me-082-2026"];
+const PICKS = PLACEMENTS.homeCommunity;
 
 export default function VendorCommunity() {
-  const portraits = PICKS.map((id) =>
-    galleryItems.find((i) => i.id === id),
-  ).filter((i): i is NonNullable<typeof i> => Boolean(i));
+  const portraits = PICKS.map(placed).filter(
+    (i): i is NonNullable<typeof i> => Boolean(i),
+  );
 
   return (
     <section

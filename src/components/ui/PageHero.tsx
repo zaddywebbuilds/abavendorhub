@@ -1,7 +1,8 @@
 import type { ReactNode } from "react";
 import Image from "next/image";
 import GoldenConnection from "@/components/golden/GoldenConnection";
-import { galleryItems, itemUrl } from "@/lib/gallery";
+import { itemUrl } from "@/lib/gallery";
+import { placed } from "@/lib/placements";
 
 /**
  * The shared masthead for interior pages: navy band, eyebrow with gold dash,
@@ -28,9 +29,7 @@ export default function PageHero({
   imageId?: string;
   children?: ReactNode;
 }) {
-  const photo = imageId
-    ? galleryItems.find((i) => i.id === imageId)
-    : undefined;
+  const photo = imageId ? placed(imageId) : undefined;
 
   return (
     <section className="relative isolate overflow-hidden bg-[var(--color-navy)]">

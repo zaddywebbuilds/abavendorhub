@@ -2,7 +2,8 @@ import Image from "next/image";
 import CTALink from "@/components/ui/CTALink";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { organisation } from "@/lib/content";
-import { galleryItems, itemUrl } from "@/lib/gallery";
+import { itemUrl } from "@/lib/gallery";
+import { PLACEMENTS, placed } from "@/lib/placements";
 
 /**
  * The ivory editorial section from the approved board: words on the left,
@@ -10,7 +11,7 @@ import { galleryItems, itemUrl } from "@/lib/gallery";
  */
 export default function OurStory() {
   const { story } = organisation;
-  const portrait = galleryItems.find((i) => i.id === "me-131-2026");
+  const portrait = placed(PLACEMENTS.homeStory);
 
   return (
     <section

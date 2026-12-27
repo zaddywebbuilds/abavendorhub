@@ -4,12 +4,11 @@ import Link from "next/link";
 import PageHero from "@/components/ui/PageHero";
 import CTALink from "@/components/ui/CTALink";
 import {
-  asset,
   editions,
   flagshipEdition,
   vendorCountLabel,
 } from "@/lib/content";
-import { itemsForEdition, itemUrl } from "@/lib/gallery";
+import { EVENTS_LIST, frameUrl, placed } from "@/lib/placements";
 
 export const metadata: Metadata = {
   title: "Aba Vendors Mega Experience",
@@ -92,9 +91,8 @@ export default function EventsPage() {
 
           <ul className="mt-9 grid gap-7 md:grid-cols-2">
             {editions.map((e) => {
-              const media = itemsForEdition(e.slug).find(
-                (i) => i.type === "image",
-              );
+              const media = placed(EVENTS_LIST[e.slug]);
+              const mediaUrl = media && frameUrl(media);
               return (
                 <li key={e.slug}>
                   <Link
@@ -102,9 +100,9 @@ export default function EventsPage() {
                     className="group block overflow-hidden rounded-sm border border-[var(--color-navy)]/12 bg-white transition-shadow hover:shadow-[0_22px_48px_-28px_rgba(11,38,61,0.45)]"
                   >
                     <div className="relative aspect-[16/10] overflow-hidden bg-[var(--color-ivory-200)]">
-                      {media ? (
+                      {media && mediaUrl ? (
                         <Image
-                          src={itemUrl(media)}
+                          src={mediaUrl}
                           alt={media.alt}
                           fill
                           sizes="(max-width: 768px) 92vw, 46vw"

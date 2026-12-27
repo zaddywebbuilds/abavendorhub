@@ -1,19 +1,20 @@
 import Image from "next/image";
 import CTALink from "@/components/ui/CTALink";
 import SectionHeading from "@/components/ui/SectionHeading";
-import { galleryItems, itemUrl } from "@/lib/gallery";
+import { itemUrl } from "@/lib/gallery";
+import { PLACEMENTS, placed } from "@/lib/placements";
 
 /**
  * The gallery row from the approved board: words at the left, then one tall
  * frame beside two stacked ones. A composition rather than an even grid, so
  * the page does not repeat the rhythm the community row just used.
  */
-const LEAD = "me-091-2026";
-const STACK = ["me-077-2026", "me-084-2026"];
+const LEAD = PLACEMENTS.homeGalleryLead;
+const STACK = PLACEMENTS.homeGalleryStack;
 
 export default function GalleryPreview() {
-  const lead = galleryItems.find((i) => i.id === LEAD);
-  const stack = STACK.map((id) => galleryItems.find((i) => i.id === id)).filter(
+  const lead = placed(LEAD);
+  const stack = STACK.map(placed).filter(
     (i): i is NonNullable<typeof i> => Boolean(i),
   );
 
