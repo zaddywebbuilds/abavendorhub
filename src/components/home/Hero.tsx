@@ -37,10 +37,10 @@ export default function Hero() {
             className="object-cover object-center"
             style={{
               maskImage:
-                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.22) 24%, rgba(0,0,0,0.72) 46%, #000 62%, #000 82%, transparent 100%), linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 16%, #000 30%, #000 76%, transparent 100%)",
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.3) 14%, rgba(0,0,0,0.8) 30%, #000 42%, #000 80%, transparent 100%), linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 14%, #000 28%, #000 78%, transparent 100%)",
               maskComposite: "intersect",
               WebkitMaskImage:
-                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.22) 24%, rgba(0,0,0,0.72) 46%, #000 62%, #000 82%, transparent 100%), linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 16%, #000 30%, #000 76%, transparent 100%)",
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.3) 14%, rgba(0,0,0,0.8) 30%, #000 42%, #000 80%, transparent 100%), linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 14%, #000 28%, #000 78%, transparent 100%)",
               WebkitMaskComposite: "source-in",
             }}
           />
@@ -52,12 +52,12 @@ export default function Hero() {
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(180deg, rgba(11,38,61,0.94) 0%, rgba(11,38,61,0.4) 26%, rgba(11,38,61,0.12) 52%, rgba(8,29,49,0.82) 100%)",
+                "linear-gradient(180deg, rgba(11,38,61,0.9) 0%, rgba(11,38,61,0.26) 24%, rgba(11,38,61,0.06) 50%, rgba(8,29,49,0.78) 100%)",
               maskImage:
-                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.22) 24%, rgba(0,0,0,0.72) 46%, #000 62%, #000 82%, transparent 100%), linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 16%, #000 30%, #000 76%, transparent 100%)",
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.3) 14%, rgba(0,0,0,0.8) 30%, #000 42%, #000 80%, transparent 100%), linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 14%, #000 28%, #000 78%, transparent 100%)",
               maskComposite: "intersect",
               WebkitMaskImage:
-                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.22) 24%, rgba(0,0,0,0.72) 46%, #000 62%, #000 82%, transparent 100%), linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 16%, #000 30%, #000 76%, transparent 100%)",
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.3) 14%, rgba(0,0,0,0.8) 30%, #000 42%, #000 80%, transparent 100%), linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 14%, #000 28%, #000 78%, transparent 100%)",
               WebkitMaskComposite: "source-in",
             }}
           />
@@ -84,10 +84,10 @@ export default function Hero() {
               // so its own dark field never shows as a rectangle against
               // the hero's gradient. Two masks, intersected.
               maskImage:
-                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.4) 14%, #000 40%), linear-gradient(180deg, transparent 0%, #000 16%, #000 94%, transparent 100%)",
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.18) 12%, rgba(0,0,0,0.55) 34%, #000 56%), linear-gradient(180deg, transparent 0%, #000 16%, #000 94%, transparent 100%)",
               maskComposite: "intersect",
               WebkitMaskImage:
-                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.4) 14%, #000 40%), linear-gradient(180deg, transparent 0%, #000 16%, #000 94%, transparent 100%)",
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.18) 12%, rgba(0,0,0,0.55) 34%, #000 56%), linear-gradient(180deg, transparent 0%, #000 16%, #000 94%, transparent 100%)",
               WebkitMaskComposite: "source-in",
             }}
           />
