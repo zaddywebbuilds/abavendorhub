@@ -52,3 +52,4 @@ _client-intake/
 # Internal client correspondence and review notes. This repository is public;
 # these are working notes about named individuals and are not for publication.
 /docs/client-intake-log.md
+/docs/client-request.md
