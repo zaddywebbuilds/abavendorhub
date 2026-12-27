@@ -50,7 +50,7 @@ export default function GalleryPreview() {
 
         <div className="grid grid-cols-2 gap-3 lg:gap-4">
           {lead ? (
-            <figure className="overflow-hidden rounded-[0.5rem] shadow-[0_28px_60px_-32px_rgba(7,26,43,0.7)]">
+            <figure className="self-start overflow-hidden rounded-[0.5rem] shadow-[0_28px_60px_-32px_rgba(7,26,43,0.7)]">
               <Image
                 src={itemUrl(lead)}
                 alt={lead.alt}

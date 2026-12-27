@@ -50,7 +50,7 @@ export default function VendorCommunity() {
         </div>
 
         {portraits.length > 0 ? (
-          <ul className="grid grid-cols-3 gap-3 lg:gap-4">
+          <ul className="grid grid-cols-3 gap-2.5 lg:gap-4">
             {portraits.map((p) => (
               <li
                 key={p.id}

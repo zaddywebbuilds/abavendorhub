@@ -118,7 +118,7 @@ export default function Leadership() {
               width={team.width}
               height={team.height}
               sizes="(max-width: 1024px) 92vw, 52vw"
-              className="h-auto max-h-[28rem] w-auto max-w-full"
+              className="h-auto max-h-[21rem] w-auto max-w-full sm:max-h-[28rem]"
             />
           </figure>
         ) : null}

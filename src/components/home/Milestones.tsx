@@ -161,7 +161,7 @@ export default function Milestones() {
         />
 
         <ol
-          className="mt-[clamp(3rem,2rem+4vw,6rem)] grid items-end gap-12 md:grid-cols-3 md:gap-5 lg:gap-8"
+          className="mt-[clamp(2.5rem,2rem+4vw,6rem)] grid items-end gap-10 md:grid-cols-3 md:gap-5 lg:gap-8"
           style={{ perspective: "1600px", perspectiveOrigin: "50% 40%" }}
         >
           {milestones.map((m, i) => {
@@ -178,7 +178,10 @@ export default function Milestones() {
                 className={step[i] ?? ""}
                 style={{ transformStyle: "preserve-3d" }}
               >
-                <Link href={`/events/${m.editionSlug}`} className="group block">
+                <Link
+                  href={`/events/${m.editionSlug}`}
+                  className="group mx-auto block w-full max-w-[16rem] md:max-w-none"
+                >
                   <article
                     className="transition-transform duration-700"
                     style={{

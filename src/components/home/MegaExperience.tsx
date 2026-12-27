@@ -74,7 +74,7 @@ export default function MegaExperience() {
                 width={floor.width}
                 height={floor.height}
                 sizes="(max-width: 1024px) 92vw, 58vw"
-                className="h-auto max-h-[30rem] w-auto max-w-full"
+                className="h-auto max-h-[21rem] w-auto max-w-full sm:max-h-[30rem]"
               />
             </figure>
           ) : null}

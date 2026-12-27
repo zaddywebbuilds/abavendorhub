@@ -58,7 +58,7 @@ export default function OurStory() {
                 width={portrait.width}
                 height={portrait.height}
                 sizes="(max-width: 1024px) 92vw, 52vw"
-                className="h-auto max-h-[30rem] w-auto max-w-full"
+                className="h-auto max-h-[21rem] w-auto max-w-full sm:max-h-[30rem]"
               />
             </div>
             {/* A thin gold rule tucked under the corner, echoing the board. */}
