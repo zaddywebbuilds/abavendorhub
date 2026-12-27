@@ -27,7 +27,7 @@ export default function Hero() {
         {band ? (
         <div
           aria-hidden
-          className="absolute inset-y-0 left-[31%] right-[16%] -z-20 hidden md:block"
+          className="absolute inset-y-0 left-[36%] right-[14%] -z-20 hidden md:block"
         >
           <Image
             src={band ? itemUrl(band) : ""}
@@ -37,16 +37,28 @@ export default function Hero() {
             className="object-cover object-center"
             style={{
               maskImage:
-                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.6) 22%, #000 38%, #000 74%, transparent 100%)",
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.22) 24%, rgba(0,0,0,0.72) 46%, #000 62%, #000 82%, transparent 100%), linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 16%, #000 30%, #000 76%, transparent 100%)",
+              maskComposite: "intersect",
               WebkitMaskImage:
-                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.6) 22%, #000 38%, #000 74%, transparent 100%)",
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.22) 24%, rgba(0,0,0,0.72) 46%, #000 62%, #000 82%, transparent 100%), linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 16%, #000 30%, #000 76%, transparent 100%)",
+              WebkitMaskComposite: "source-in",
             }}
           />
+          {/* The tint has to fade out at the same edges as the photograph.
+              Left as a full rectangle it was the hard vertical line down
+              the left of the frame — the photograph itself was never the
+              problem. */}
           <div
             className="absolute inset-0"
             style={{
               background:
-                "linear-gradient(180deg, rgba(11,38,61,0.72) 0%, rgba(11,38,61,0.14) 42%, rgba(8,29,49,0.78) 100%)",
+                "linear-gradient(180deg, rgba(11,38,61,0.94) 0%, rgba(11,38,61,0.4) 26%, rgba(11,38,61,0.12) 52%, rgba(8,29,49,0.82) 100%)",
+              maskImage:
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.22) 24%, rgba(0,0,0,0.72) 46%, #000 62%, #000 82%, transparent 100%), linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 16%, #000 30%, #000 76%, transparent 100%)",
+              maskComposite: "intersect",
+              WebkitMaskImage:
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.22) 24%, rgba(0,0,0,0.72) 46%, #000 62%, #000 82%, transparent 100%), linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.5) 16%, #000 30%, #000 76%, transparent 100%)",
+              WebkitMaskComposite: "source-in",
             }}
           />
         </div>
@@ -72,10 +84,10 @@ export default function Hero() {
               // so its own dark field never shows as a rectangle against
               // the hero's gradient. Two masks, intersected.
               maskImage:
-                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.55) 13%, #000 34%), linear-gradient(180deg, transparent 0%, #000 13%)",
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.4) 14%, #000 40%), linear-gradient(180deg, transparent 0%, #000 16%, #000 94%, transparent 100%)",
               maskComposite: "intersect",
               WebkitMaskImage:
-                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.55) 13%, #000 34%), linear-gradient(180deg, transparent 0%, #000 13%)",
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.4) 14%, #000 40%), linear-gradient(180deg, transparent 0%, #000 16%, #000 94%, transparent 100%)",
               WebkitMaskComposite: "source-in",
             }}
           />

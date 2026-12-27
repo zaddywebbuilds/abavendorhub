@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
+import { ContactShadows } from "@react-three/drei";
 import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 
@@ -43,26 +44,28 @@ function Rings({ active }: { active: React.RefObject<boolean> }) {
           each other. Thick enough to read as cast metal, which the board
           shows and a slender torus never will. */}
       <mesh position={[-0.66, 0, 0]}>
-        <torusGeometry args={[1.22, 0.36, 48, 180]} />
+        <torusGeometry args={[1.22, 0.36, 64, 256]} />
         <meshPhysicalMaterial
-          color="#b2812f"
+          color="#c08f36"
           metalness={1}
-          roughness={0.14}
-          clearcoat={0.8}
-          clearcoatRoughness={0.14}
-          envMapIntensity={2.1}
+          roughness={0.11}
+          clearcoat={1}
+          clearcoatRoughness={0.06}
+          envMapIntensity={2.6}
+          reflectivity={1}
         />
       </mesh>
 
       <mesh position={[0.66, 0, 0]} rotation={[0, Math.PI / 2, 0]}>
-        <torusGeometry args={[1.22, 0.36, 48, 180]} />
+        <torusGeometry args={[1.22, 0.36, 64, 256]} />
         <meshPhysicalMaterial
-          color="#14456a"
+          color="#17496f"
           metalness={1}
-          roughness={0.16}
-          clearcoat={0.85}
-          clearcoatRoughness={0.12}
-          envMapIntensity={1.9}
+          roughness={0.13}
+          clearcoat={1}
+          clearcoatRoughness={0.07}
+          envMapIntensity={2.3}
+          reflectivity={1}
         />
       </mesh>
     </group>
@@ -118,12 +121,21 @@ export default function InterlockedRings() {
           style={{ pointerEvents: "none" }}
         >
           <StudioEnvironment />
-          <ambientLight intensity={0.45} />
-          <directionalLight position={[4, 4, 6]} intensity={2} color="#fff2d8" />
-          <directionalLight position={[-5, -2, 2]} intensity={0.9} color="#2f7fb5" />
-          <pointLight position={[0, -2.6, 2.4]} intensity={9} color="#ff914d" distance={9} />
-          <pointLight position={[-2.2, 2.4, -2]} intensity={6} color="#f4c36a" distance={9} />
+          <ambientLight intensity={0.34} />
+          <directionalLight position={[4, 5, 6]} intensity={2.4} color="#fff2d8" />
+          <directionalLight position={[-5, -1, 2]} intensity={1.1} color="#2f7fb5" />
+          <directionalLight position={[-1.5, 4, -4]} intensity={1.6} color="#f4c36a" />
+          <pointLight position={[0, -2.6, 2.6]} intensity={11} color="#ff914d" distance={10} />
+          <pointLight position={[2.6, 1.2, -2.5]} intensity={7} color="#cfe4f5" distance={10} />
           <Rings active={active} />
+          <ContactShadows
+            position={[0, -1.95, 0]}
+            opacity={0.5}
+            scale={9}
+            blur={2.8}
+            far={4}
+            color="#000814"
+          />
         </Canvas>
       ) : (
         /* Flat fallback: the same two rings, drawn once. */

@@ -47,10 +47,10 @@ function Plinth({
         className="absolute inset-x-0 bottom-[1rem] top-[1rem] transition-all duration-700"
         style={{
           background:
-            "linear-gradient(90deg, #04101c 0%, #0d2a44 22%, #1b4a71 50%, #0d2a44 78%, #04101c 100%)",
+            "linear-gradient(90deg, #02090f 0%, #0a2135 14%, #1b4a71 38%, #2f6d9c 50%, #1b4a71 62%, #0a2135 86%, #02090f 100%)",
           boxShadow: lit
-            ? "inset 0 -12px 24px -10px rgba(244,195,106,0.45)"
-            : "none",
+            ? "inset 0 -14px 26px -10px rgba(244,195,106,0.5), inset 0 10px 18px -12px rgba(255,255,255,0.35)"
+            : "inset 0 10px 18px -12px rgba(255,255,255,0.18)",
         }}
       />
       {/* Cap */}
@@ -59,7 +59,7 @@ function Plinth({
         className="absolute inset-x-0 top-0 h-[2rem] rounded-[50%] transition-all duration-700"
         style={{
           background:
-            "radial-gradient(60% 120% at 50% 20%, #27587f 0%, #123450 55%, #071a2b 100%)",
+            "radial-gradient(70% 140% at 50% 14%, #3b7aa8 0%, #1d4e76 42%, #0d2b44 72%, #061826 100%)",
           boxShadow: lit
             ? "0 0 0 1px color-mix(in srgb, var(--color-gold) 48%, transparent)"
             : "0 0 0 1px rgba(255,255,255,0.07)",
@@ -71,14 +71,25 @@ function Plinth({
         className="absolute inset-x-0 bottom-0 h-[2rem] rounded-[50%]"
         style={{ background: "#030c16" }}
       />
-      {/* Gold inlay around the cap, lighting with the platform */}
+      {/* Machined gold lip around the cap, lighting with the platform */}
       <div
         aria-hidden
-        className="absolute inset-x-0 top-[1.85rem] h-px transition-opacity duration-700"
+        className="absolute inset-x-0 top-[1.85rem] h-[2px] transition-opacity duration-700"
         style={{
-          opacity: lit ? 1 : 0.18,
+          opacity: lit ? 1 : 0.3,
           background:
-            "linear-gradient(90deg, transparent, var(--color-gold), transparent)",
+            "linear-gradient(90deg, transparent 2%, rgba(244,195,106,0.25) 14%, var(--color-gold) 50%, rgba(244,195,106,0.25) 86%, transparent 98%)",
+          boxShadow: lit ? "0 0 14px -2px rgba(244,195,106,0.65)" : "none",
+        }}
+      />
+      {/* Where the plinth meets the floor. */}
+      <div
+        aria-hidden
+        className="absolute inset-x-[-6%] bottom-[-0.55rem] h-5 rounded-[50%]"
+        style={{
+          background:
+            "radial-gradient(50% 100% at 50% 50%, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.35) 45%, transparent 78%)",
+          filter: "blur(4px)",
         }}
       />
 
@@ -213,8 +224,8 @@ export default function Milestones() {
                           ? "color-mix(in srgb, var(--color-gold) 70%, transparent)"
                           : "rgba(255,255,255,0.1)",
                         boxShadow: isLit
-                          ? "0 34px 70px -26px rgba(0,0,0,0.85), 0 0 46px -14px rgba(244,195,106,0.45)"
-                          : "0 24px 54px -26px rgba(0,0,0,0.8)",
+                          ? "0 30px 54px -18px rgba(0,0,0,0.92), 0 0 46px -14px rgba(244,195,106,0.45), inset 0 1px 0 rgba(255,255,255,0.14)"
+                          : "0 26px 48px -20px rgba(0,0,0,0.88), inset 0 1px 0 rgba(255,255,255,0.08)",
                       }}
                     >
                       {img && m.imageWidth && m.imageHeight ? (
