@@ -7,10 +7,12 @@
       "period": "October 2024",
       "blurb": "Fifty vendors, three days at Osisioma Garden Park, and the proof that the idea worked.",
       "editionSlug": "trade-fair-1-2024",
-      "image": "awareness-walk-banner-grass.jpg",
+      "image": "roadshow-team-procession.jpg",
       "mediaFolder": "2024-first-trade-fair",
       "order": 1,
-      "published": true
+      "published": true,
+      "imageWidth": 720,
+      "imageHeight": 1280
     },
     {
       "id": "growing-together",
@@ -18,10 +20,12 @@
       "period": "2025",
       "blurb": "Two editions in one year, because the vendors asked for them. By December the fair had grown to over seventy businesses.",
       "editionSlug": "trade-fair-3-2025",
-      "image": "team-01.jpg",
-      "mediaFolder": "2025-12-trade-fair-3",
+      "image": "vendors-gathered-venue.jpg",
+      "mediaFolder": "2025-04-tradefair-2",
       "order": 2,
-      "published": true
+      "published": true,
+      "imageWidth": 810,
+      "imageHeight": 1080
     },
     {
       "id": "mega-experience",
@@ -29,10 +33,12 @@
       "period": "November 2026",
       "blurb": "The fourth edition moved to the GIA Event Centre and took the name the organisation now carries forward.",
       "editionSlug": "mega-experience-2026",
-      "image": "me-040.jpg",
+      "image": "me-100.jpg",
       "mediaFolder": "2026-11-mega-experience",
       "order": 3,
-      "published": true
+      "published": true,
+      "imageWidth": 810,
+      "imageHeight": 1080
     }
   ]
 }

@@ -33,12 +33,12 @@ export function createGoldenMaterial(): {
   };
 
   const material = new THREE.MeshPhysicalMaterial({
-    color: new THREE.Color("#6b4714"),
+    color: new THREE.Color("#9b7224"),
     metalness: 1,
-    roughness: 0.42,
-    clearcoat: 0.35,
+    roughness: 0.24,
+    clearcoat: 0.5,
     clearcoatRoughness: 0.3,
-    envMapIntensity: 0.22,
+    envMapIntensity: 1.15,
   });
 
   material.onBeforeCompile = (shader) => {

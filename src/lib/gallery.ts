@@ -13,6 +13,10 @@ export interface GalleryItem {
   order: number;
   /** Generated still, so a video tile never downloads the video to show one. */
   poster?: string;
+  /** Intrinsic size of the still, recorded at build time. Lets every frame
+      be laid out at the picture's own proportions, so nothing is cropped. */
+  width: number;
+  height: number;
 }
 
 export interface Slideshow {

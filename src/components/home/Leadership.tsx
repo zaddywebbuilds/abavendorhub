@@ -1,6 +1,7 @@
 import Image from "next/image";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { asset } from "@/lib/content";
+import { galleryItems, itemUrl } from "@/lib/gallery";
 import leadershipJson from "../../../content/leadership.json";
 
 export interface Person {
@@ -24,20 +25,24 @@ export default function Leadership() {
   // With one person we present a statement, not a one-card grid.
   const solo = leadership.length === 1;
 
+  // No founder portrait has been supplied, and the board's building is not
+  // a place this organisation owns. The team itself is the honest subject.
+  const team = galleryItems.find((i) => i.id === "e3-001-2025");
+
   return (
     <section
       className="bg-[var(--color-ivory)]"
       aria-labelledby="leadership"
       style={{ paddingBlock: "var(--section-y)" }}
     >
-      <div className="shell">
+      <div className="shell grid items-center gap-[clamp(2.5rem,1.5rem+4vw,4.5rem)] lg:grid-cols-[0.95fr_1.05fr]">
+        <div>
         <SectionHeading
-          eyebrow="Leadership"
+          eyebrow="Our leadership"
           lead="The people behind the"
           accent="movement."
           tone="light"
           id="leadership"
-          className="max-w-2xl"
         />
 
         {solo ? (
@@ -103,6 +108,20 @@ export default function Leadership() {
             ))}
           </ul>
         )}
+        </div>
+
+        {team ? (
+          <figure className="mx-auto w-fit overflow-hidden rounded-[0.75rem] shadow-[0_40px_80px_-40px_rgba(7,26,43,0.55)]">
+            <Image
+              src={itemUrl(team)}
+              alt={team.alt}
+              width={team.width}
+              height={team.height}
+              sizes="(max-width: 1024px) 92vw, 52vw"
+              className="h-auto max-h-[28rem] w-auto max-w-full"
+            />
+          </figure>
+        ) : null}
       </div>
     </section>
   );

@@ -1,95 +1,127 @@
-import dynamic from "next/dynamic";
+import Image from "next/image";
 import CTALink from "@/components/ui/CTALink";
 import GoldenConnection from "@/components/golden/GoldenConnection";
 import { asset, homepageStatistics, organisation } from "@/lib/content";
 
-const HeroMedallion = dynamic(
-  () => import("@/components/golden/HeroMedallion"),
-);
-
 export default function Hero() {
   return (
-    <section className="relative isolate overflow-hidden bg-[var(--color-navy)]">
-      {/* Depth: a cool wash from the top left, warmth pooling bottom right. */}
-      <div
-        aria-hidden
-        className="absolute inset-0 -z-20"
-        style={{
-          background:
-            "radial-gradient(120% 90% at 12% 0%, #16456b 0%, transparent 55%), radial-gradient(90% 70% at 88% 100%, rgba(255,145,77,0.22) 0%, transparent 60%), linear-gradient(180deg, #0b263d 0%, #081d31 100%)",
-        }}
-      />
+    <>
+      <section className="relative isolate overflow-hidden bg-[var(--color-navy)]">
+        {/* Depth behind everything: cool at top left, warm pooling right. */}
+        <div
+          aria-hidden
+          className="absolute inset-0 -z-30"
+          style={{
+            background:
+              "radial-gradient(120% 90% at 10% 0%, #16456b 0%, transparent 56%), linear-gradient(180deg, #0b263d 0%, #081d31 100%)",
+          }}
+        />
 
-      {/* The sculpture sits behind the words, never over them. It is sized
-          and placed so the headline never crosses it at any breakpoint, and
-          it is hidden outright on small screens where there is no room. */}
-      <div
-        aria-hidden
-        className="pointer-events-none absolute -z-10 hidden
-                   md:block md:right-[-8%] md:top-[20%] md:h-[20rem] md:w-[20rem]
-                   lg:right-[1%] lg:top-[16%] lg:h-[26rem] lg:w-[26rem]
-                   xl:right-[4%] xl:h-[30rem] xl:w-[30rem]"
-      >
-        <HeroMedallion logoUrl={asset("/brand/logo.webp")} />
-      </div>
+        {/* The approved hero artwork, supplied by the client. It carries its
+            own ground and depth, so nothing is layered behind it; the left
+            edge is masked away so it meets the flat navy without a seam and
+            never runs under the headline. */}
+        <div
+          aria-hidden
+          className="absolute inset-y-0 right-0 -z-10 hidden w-[62%] md:block lg:w-[58%] xl:w-[55%]"
+        >
+          <Image
+            src={asset("/brand/hero-elephant.webp")}
+            alt=""
+            fill
+            priority
+            sizes="(max-width: 768px) 0px, 60vw"
+            className="object-contain object-right-bottom"
+            style={{
+              // Fade the artwork out along both the left and the top edge,
+              // so its own dark field never shows as a rectangle against
+              // the hero's gradient. Two masks, intersected.
+              maskImage:
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.55) 13%, #000 34%), linear-gradient(180deg, transparent 0%, #000 13%)",
+              maskComposite: "intersect",
+              WebkitMaskImage:
+                "linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.55) 13%, #000 34%), linear-gradient(180deg, transparent 0%, #000 13%)",
+              WebkitMaskComposite: "source-in",
+            }}
+          />
+        </div>
 
-      <div className="shell relative z-10 pt-[clamp(7rem,4rem+8vw,11rem)] pb-[clamp(11rem,8rem+10vw,16rem)]">
-        <div className="max-w-[46rem]">
-          <p className="eyebrow text-[var(--color-gold)]">
-            {[organisation.contact.city, organisation.contact.state, organisation.contact.country].join(", ")}
-          </p>
+        <div className="shell relative z-10 pt-[clamp(6rem,3.5rem+7vw,9rem)] pb-[clamp(5rem,3rem+6vw,8rem)]">
+          <div className="max-w-[30rem]">
+            <p className="eyebrow text-[var(--color-gold)]">{organisation.name}</p>
 
-          <h1
-            className="mt-6 text-white"
-            style={{ fontSize: "var(--text-hero)" }}
-          >
-            Connecting Minds.
-            <br />
-            <span className="accent">Advancing Abia.</span>
-          </h1>
+            <h1
+              className="mt-6 text-white"
+              style={{ fontSize: "clamp(2.9rem, 1.9rem + 3.4vw, 5rem)" }}
+            >
+              Connecting Minds.
+              <br />
+              <span className="accent">Advancing Abia.</span>
+            </h1>
 
-          <p className="lead mt-7 text-white/75">
-            Empowering local entrepreneurs. Building a stronger business
-            ecosystem across Abia State.
-          </p>
+            <p className="lead mt-7 max-w-[26rem] text-white/75">
+              Empowering local entrepreneurs. Building a stronger business
+              ecosystem across Abia State.
+            </p>
 
-          <div className="mt-10 flex flex-col gap-3.5 sm:flex-row sm:flex-wrap">
-            <CTALink href="/impact">Discover our impact</CTALink>
-            <CTALink href="/partnerships" variant="secondary">
-              Partner with us
-            </CTALink>
+            <div className="mt-9 flex flex-col gap-3.5 sm:flex-row sm:flex-wrap">
+              <CTALink href="/impact">Discover our impact</CTALink>
+              <CTALink href="/partnerships" variant="secondary">
+                Partner with us
+              </CTALink>
+            </div>
           </div>
 
-          {/* Verified figures only. Each traces to the client record. */}
-          <dl className="mt-14 grid max-w-xl grid-cols-3 gap-x-6 gap-y-4 border-t border-white/12 pt-8">
+          {/* Narrow screens have no room beside the headline, so the
+              sculpture takes its own band underneath rather than being
+              dropped. Whole image, no crop. */}
+          <Image
+            src={asset("/brand/hero-elephant.webp")}
+            alt=""
+            aria-hidden
+            width={1004}
+            height={941}
+            sizes="100vw"
+            className="mt-10 h-auto w-full md:hidden"
+          />
+        </div>
+
+        {/* The Golden Connection begins here and carries into Our Story. */}
+        <GoldenConnection
+          shape="sweep"
+          drive="scroll"
+          className="pointer-events-none absolute inset-x-0 bottom-[-4rem] -z-[5] h-[13rem] sm:h-[16rem] lg:h-[19rem]"
+        />
+      </section>
+
+      {/* ------------------------------------------------- figures band -- */}
+      <section
+        aria-label="Aba Vendors Hub in numbers"
+        className="relative z-10 border-y border-white/10 bg-[#081d31]"
+      >
+        <div className="shell">
+          <dl className="grid grid-cols-1 divide-y divide-white/10 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
             {homepageStatistics.map((stat) => (
-              <div key={stat.id}>
-                <dt className="sr-only">{stat.label}</dt>
-                <dd>
-                  <span
-                    className="block font-display font-bold text-[var(--color-gold)]"
-                    style={{ fontSize: "var(--text-h3)" }}
-                  >
-                    {stat.prefix}
-                    {stat.value}
-                    {stat.suffix}
-                  </span>
-                  <span className="mt-1 block text-[0.78rem] leading-snug text-white/55">
-                    {stat.label}
-                  </span>
+              <div
+                key={stat.id}
+                className="flex items-baseline justify-center gap-3 py-5 sm:py-6"
+              >
+                <dd
+                  className="font-display font-bold leading-none text-white"
+                  style={{ fontSize: "clamp(1.9rem, 1.3rem + 1.7vw, 2.6rem)" }}
+                >
+                  {stat.prefix}
+                  {stat.value}
+                  <span className="text-[var(--color-gold)]">{stat.suffix}</span>
                 </dd>
+                <dt className="text-[0.88rem] leading-tight text-white/65">
+                  {stat.label}
+                </dt>
               </div>
             ))}
           </dl>
         </div>
-      </div>
-
-      {/* The Golden Connection begins here and carries into Our Story. */}
-      <GoldenConnection
-        shape="sweep"
-        drive="scroll"
-        className="absolute inset-x-0 bottom-[-3rem] -z-[5] h-[15rem] sm:h-[19rem] lg:h-[23rem]"
-      />
-    </section>
+      </section>
+    </>
   );
 }

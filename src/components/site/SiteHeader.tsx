@@ -53,10 +53,13 @@ export default function SiteHeader() {
 
   return (
     <header
-      className={`sticky top-0 z-50 -mb-[4.5rem] border-b transition-colors duration-500 lg:-mb-20 ${
+      // Always opaque. A transparent bar reads cleanly over the navy hero
+      // but puts nav links straight on top of body copy the moment an
+      // ivory section scrolls under it.
+      className={`sticky top-0 z-50 -mb-[4.5rem] border-b bg-[var(--color-navy)] transition-shadow duration-500 lg:-mb-20 ${
         scrolled
-          ? "border-white/10 bg-[color-mix(in_srgb,var(--color-navy)_92%,transparent)] backdrop-blur-md"
-          : "border-transparent bg-transparent"
+          ? "border-white/10 shadow-[0_14px_34px_-24px_rgba(0,0,0,0.9)]"
+          : "border-transparent"
       }`}
     >
       <div className="shell flex h-[4.5rem] items-center justify-between gap-6 lg:h-20">

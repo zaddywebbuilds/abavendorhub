@@ -28,36 +28,41 @@ function StudioEnvironment() {
 function Rings({ active }: { active: React.RefObject<boolean> }) {
   const group = useRef<THREE.Group>(null);
 
-  useFrame((_, delta) => {
+  useFrame((state, delta) => {
     if (!active.current || !group.current) return;
     // One slow axis only. Two would read as a spinning logo.
-    group.current.rotation.y += delta * 0.22;
-    group.current.rotation.x = Math.sin(Date.now() * 0.00012) * 0.14;
+    group.current.rotation.y += delta * 0.11;
+    group.current.rotation.x =
+      0.26 + Math.sin(state.clock.elapsedTime * 0.14) * 0.07;
   });
 
   return (
-    <group ref={group} rotation={[0.35, 0, 0.22]}>
-      <mesh rotation={[0, 0, 0]} position={[-0.62, 0, 0]}>
-        <torusGeometry args={[1.25, 0.2, 40, 160]} />
+    <group ref={group} rotation={[0.26, 0, 0.16]}>
+      {/* Two true chain links: one ring in the XY plane, one in YZ, offset
+          along X by rather less than their diameter so they pass through
+          each other. Thick enough to read as cast metal, which the board
+          shows and a slender torus never will. */}
+      <mesh position={[-0.66, 0, 0]}>
+        <torusGeometry args={[1.22, 0.36, 48, 180]} />
         <meshPhysicalMaterial
-          color="#9a6f2e"
+          color="#b2812f"
           metalness={1}
-          roughness={0.17}
-          clearcoat={0.7}
-          clearcoatRoughness={0.2}
-          envMapIntensity={1.7}
+          roughness={0.14}
+          clearcoat={0.8}
+          clearcoatRoughness={0.14}
+          envMapIntensity={2.1}
         />
       </mesh>
 
-      <mesh rotation={[Math.PI / 2.1, 0.1, 0]} position={[0.62, 0, 0]}>
-        <torusGeometry args={[1.25, 0.2, 40, 160]} />
+      <mesh position={[0.66, 0, 0]} rotation={[0, Math.PI / 2, 0]}>
+        <torusGeometry args={[1.22, 0.36, 48, 180]} />
         <meshPhysicalMaterial
-          color="#124a6d"
-          metalness={0.95}
-          roughness={0.22}
-          clearcoat={0.8}
-          clearcoatRoughness={0.18}
-          envMapIntensity={1.5}
+          color="#14456a"
+          metalness={1}
+          roughness={0.16}
+          clearcoat={0.85}
+          clearcoatRoughness={0.12}
+          envMapIntensity={1.9}
         />
       </mesh>
     </group>
@@ -115,7 +120,9 @@ export default function InterlockedRings() {
           <StudioEnvironment />
           <ambientLight intensity={0.45} />
           <directionalLight position={[4, 4, 6]} intensity={2} color="#fff2d8" />
-          <directionalLight position={[-5, -2, 2]} intensity={0.8} color="#155a83" />
+          <directionalLight position={[-5, -2, 2]} intensity={0.9} color="#2f7fb5" />
+          <pointLight position={[0, -2.6, 2.4]} intensity={9} color="#ff914d" distance={9} />
+          <pointLight position={[-2.2, 2.4, -2]} intensity={6} color="#f4c36a" distance={9} />
           <Rings active={active} />
         </Canvas>
       ) : (

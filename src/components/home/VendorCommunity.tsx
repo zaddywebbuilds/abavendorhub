@@ -1,12 +1,23 @@
 import Image from "next/image";
-import Link from "next/link";
 import CTALink from "@/components/ui/CTALink";
 import SectionHeading from "@/components/ui/SectionHeading";
-import { asset } from "@/lib/content";
-import { featuredVendors, vendorCategories } from "@/lib/vendors";
+import { galleryItems, itemUrl } from "@/lib/gallery";
+
+/**
+ * The community row from the approved board: words at the left, three
+ * portrait frames of real vendors at their own stalls across the right.
+ *
+ * No vendor records have been supplied yet, so this deliberately shows the
+ * community rather than naming businesses. The moment the directory is
+ * populated, /vendors carries the names and this stays a photographic
+ * introduction to it.
+ */
+const PICKS = ["me-087-2026", "me-098-2026", "me-082-2026"];
 
 export default function VendorCommunity() {
-  const hasVendors = featuredVendors.length > 0;
+  const portraits = PICKS.map((id) =>
+    galleryItems.find((i) => i.id === id),
+  ).filter((i): i is NonNullable<typeof i> => Boolean(i));
 
   return (
     <section
@@ -14,79 +25,49 @@ export default function VendorCommunity() {
       aria-labelledby="vendor-community"
       style={{ paddingBlock: "var(--section-y)" }}
     >
-      <div className="shell">
-        <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+      <div className="shell grid items-center gap-[clamp(2.5rem,1.5rem+4vw,4.5rem)] lg:grid-cols-[0.85fr_1.15fr]">
+        <div>
           <SectionHeading
-            eyebrow="Vendor community"
+            eyebrow="Our community"
             lead="Meet the businesses moving Abia"
             accent="forward."
             tone="light"
             id="vendor-community"
-            className="max-w-2xl"
           />
-          <CTALink href="/vendors" variant="ghost">
-            Browse all vendors
+
+          <p
+            className="mt-6 text-[var(--color-ink)]/78"
+            style={{ maxWidth: "var(--measure)" }}
+          >
+            From fashion and manufacturing to food, crafts and essential
+            services, Abia&rsquo;s entrepreneurs are creating value, jobs and
+            opportunity across our communities.
+          </p>
+
+          <CTALink href="/vendors" variant="ghost" className="mt-8">
+            Browse the community
           </CTALink>
         </div>
 
-        {hasVendors ? (
-          <ul className="mt-[clamp(2.5rem,1.5rem+3vw,4rem)] grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {featuredVendors.slice(0, 4).map((v) => (
-              <li key={v.slug}>
-                <Link
-                  href={`/vendors/${v.slug}`}
-                  className="group block overflow-hidden rounded-sm border border-[var(--color-navy)]/10 bg-white transition-shadow hover:shadow-[0_20px_44px_-26px_rgba(11,38,61,0.4)]"
-                >
-                  <div className="relative aspect-[4/3] overflow-hidden bg-[var(--color-ivory-200)]">
-                    {v.photos[0] && (
-                      <Image
-                        src={asset(v.photos[0])}
-                        alt={v.businessName}
-                        fill
-                        sizes="(max-width: 640px) 92vw, 23vw"
-                        className="object-cover transition-transform duration-700 group-hover:scale-105"
-                      />
-                    )}
-                  </div>
-                  <div className="p-5">
-                    <h3 className="font-display text-[1.05rem] text-[var(--color-navy)]">
-                      {v.businessName}
-                    </h3>
-                    <p className="mt-2 line-clamp-2 text-[0.85rem] text-[var(--color-ink)]/65">
-                      {v.description}
-                    </p>
-                  </div>
-                </Link>
+        {portraits.length > 0 ? (
+          <ul className="grid grid-cols-3 gap-3 lg:gap-4">
+            {portraits.map((p) => (
+              <li
+                key={p.id}
+                className="overflow-hidden rounded-[0.5rem] shadow-[0_26px_54px_-30px_rgba(7,26,43,0.65)]"
+              >
+                <Image
+                  src={itemUrl(p)}
+                  alt={p.alt}
+                  width={p.width}
+                  height={p.height}
+                  sizes="(max-width: 1024px) 31vw, 19vw"
+                  className="h-auto w-full"
+                />
               </li>
             ))}
           </ul>
-        ) : (
-          /* No vendor records supplied yet. We show the real categories and
-             say plainly that profiles are being added, rather than filling
-             the grid with businesses that do not exist. */
-          <div className="mt-[clamp(2.5rem,1.5rem+3vw,4rem)]">
-            <ul className="grid gap-px overflow-hidden rounded-sm bg-[var(--color-navy)]/10 sm:grid-cols-2 lg:grid-cols-3">
-              {vendorCategories.map((c) => (
-                <li key={c.id} className="bg-[var(--color-ivory)] p-6 lg:p-7">
-                  <h3 className="font-display text-[1.15rem] text-[var(--color-navy)]">
-                    {c.name}
-                  </h3>
-                  <p className="mt-2 text-[0.88rem] leading-relaxed text-[var(--color-ink)]/65">
-                    {c.description}
-                  </p>
-                </li>
-              ))}
-            </ul>
-
-            <div className="mt-8 flex flex-col items-start gap-4 rounded-sm border border-dashed border-[var(--color-navy)]/25 p-6 sm:flex-row sm:items-center sm:justify-between lg:p-7">
-              <p className="text-[0.95rem] text-[var(--color-ink)]/75">
-                Vendor profiles are being added. Over sixty businesses are part
-                of the community.
-              </p>
-              <CTALink href="/join">List your business</CTALink>
-            </div>
-          </div>
-        )}
+        ) : null}
       </div>
     </section>
   );

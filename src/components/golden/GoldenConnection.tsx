@@ -49,14 +49,15 @@ export interface GoldenConnectionProps {
    * "loop"   runs it continuously while the section is visible.
    */
   drive?: "scroll" | "loop";
-  radius?: number;
+  /** Face width of the metallic band, in world units. */
+  width?: number;
 }
 
 export default function GoldenConnection({
   shape = "sweep",
   className = "",
   drive = "scroll",
-  radius,
+  width,
 }: GoldenConnectionProps) {
   const hostRef = useRef<HTMLDivElement>(null);
   const progress = useRef(0);
@@ -195,7 +196,7 @@ export default function GoldenConnection({
           active={active}
           points={SHAPES[shape]}
           quality={quality}
-          radius={radius}
+          width={width}
         />
       ) : (
         <GoldenRibbonFallback shape={shape} />

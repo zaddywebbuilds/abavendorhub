@@ -166,6 +166,10 @@ export interface Milestone {
   blurb: string;
   editionSlug: string;
   image: string | null;
+  /** Intrinsic size of `image`, recorded at build time so the panel can be
+      laid out at the photograph's own proportions rather than cropping it. */
+  imageWidth?: number;
+  imageHeight?: number;
   mediaFolder: string;
   order: number;
   published: boolean;

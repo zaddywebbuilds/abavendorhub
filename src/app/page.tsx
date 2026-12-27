@@ -4,7 +4,6 @@ import OurStory from "@/components/home/OurStory";
 import Milestones from "@/components/home/Milestones";
 import MissionVision from "@/components/home/MissionVision";
 import MegaExperience from "@/components/home/MegaExperience";
-import Impact from "@/components/home/Impact";
 import VendorCommunity from "@/components/home/VendorCommunity";
 import GalleryPreview from "@/components/home/GalleryPreview";
 import Partnerships from "@/components/home/Partnerships";
@@ -85,7 +84,6 @@ export default function HomePage() {
       <Milestones />
       <MissionVision />
       <MegaExperience />
-      <Impact />
       <VendorCommunity />
       <GalleryPreview />
       <Partnerships />

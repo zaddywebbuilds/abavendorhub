@@ -5,6 +5,7 @@ import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { createGoldenMaterial, type GoldenUniforms } from "./goldenMaterial";
+import { ribbonBand } from "./tubeAlongCurve";
 
 /* ------------------------------------------------------------------ env -- */
 
@@ -39,58 +40,26 @@ interface RibbonProps {
   /** Paused while the section is offscreen. */
   active: React.RefObject<boolean>;
   curve: THREE.CatmullRomCurve3;
-  tubularSegments: number;
-  radialSegments: number;
-  radius: number;
+  steps: number;
+  width: number;
+  thickness: number;
 }
 
-function Ribbon({
-  progress,
-  active,
-  curve,
-  tubularSegments,
-  radialSegments,
-  radius,
-}: RibbonProps) {
+function Ribbon({ progress, active, curve, steps, width, thickness }: RibbonProps) {
   const uniformsRef = useRef<GoldenUniforms | null>(null);
   const smoothed = useRef(0);
 
   const { material, uniforms } = useMemo(() => createGoldenMaterial(), []);
   uniformsRef.current = uniforms;
 
-  const geometry = useMemo(() => {
-    const g = new THREE.TubeGeometry(
-      curve,
-      tubularSegments,
-      radius,
-      radialSegments,
-      false,
-    );
-
-    // Explicit path coordinates.
-    //
-    // We do not read uv.x here: Three only declares the `uv` attribute in the
-    // vertex shader when a material actually samples a map, and this one does
-    // not. TubeGeometry emits its vertices as (tubularSegments + 1) rings of
-    // (radialSegments + 1) vertices, so the position along the spline and the
-    // position around the tube are both known exactly.
-    const rings = tubularSegments + 1;
-    const perRing = radialSegments + 1;
-    const path = new Float32Array(rings * perRing);
-    const round = new Float32Array(rings * perRing);
-
-    for (let i = 0; i < rings; i++) {
-      for (let j = 0; j < perRing; j++) {
-        const k = i * perRing + j;
-        path[k] = i / tubularSegments;
-        round[k] = j / radialSegments;
-      }
-    }
-
-    g.setAttribute("aPath", new THREE.BufferAttribute(path, 1));
-    g.setAttribute("aRound", new THREE.BufferAttribute(round, 1));
-    return g;
-  }, [curve, tubularSegments, radius, radialSegments]);
+  // A flat band, not a tube. The broad face takes the key light and the
+  // narrow edge takes the rim, which is what gives it cast-metal weight; a
+  // tube of the same mass reads as wire at any radius small enough to be
+  // elegant. `ribbonBand` emits aPath / aRound for the pulse shader.
+  const geometry = useMemo(
+    () => ribbonBand(curve, steps, width, thickness, 0.55),
+    [curve, steps, width, thickness],
+  );
 
   useEffect(() => {
     return () => {
@@ -125,7 +94,8 @@ export interface GoldenRibbonSceneProps {
   active: React.RefObject<boolean>;
   /** Control points in world space, shaping the sweep. */
   points: [number, number, number][];
-  radius?: number;
+  /** Face width of the band, in world units. */
+  width?: number;
   quality?: "high" | "low";
 }
 
@@ -133,7 +103,7 @@ export default function GoldenRibbonScene({
   progress,
   active,
   points,
-  radius = 0.05,
+  width = 0.42,
   quality = "high",
 }: GoldenRibbonSceneProps) {
   const curve = useMemo(
@@ -147,8 +117,7 @@ export default function GoldenRibbonScene({
     [points],
   );
 
-  const tubularSegments = quality === "high" ? 420 : 170;
-  const radialSegments = quality === "high" ? 20 : 10;
+  const steps = quality === "high" ? 400 : 170;
 
   return (
     <Canvas
@@ -160,28 +129,25 @@ export default function GoldenRibbonScene({
       // Cap the pixel ratio: a 3× phone screen is not worth 9× the fragments.
       dpr={quality === "high" ? [1, 1.75] : [1, 1.25]}
       camera={{ position: [0, 0, 5.4], fov: 42 }}
-      // Only draw when something changed; `invalidate` is driven by scroll.
       frameloop="always"
       style={{ pointerEvents: "none" }}
     >
       <StudioEnvironment />
 
-      {/* Key, rim and fill. Restrained: the emissive pulse is the subject. */}
-      <ambientLight intensity={0.12} />
-      <directionalLight position={[4, 5, 6]} intensity={0.55} color="#fff0d2" />
-      <directionalLight
-        position={[-5, -2, 3]}
-        intensity={0.5}
-        color="#155a83"
-      />
+      {/* Enough light to read as polished metal before the pulse arrives.
+          The emissive travelling edge is still the brightest thing here. */}
+      <ambientLight intensity={0.3} />
+      <directionalLight position={[4, 5, 6]} intensity={1.5} color="#fff0d2" />
+      <directionalLight position={[-5, -2, 3]} intensity={0.9} color="#2f7fb5" />
+      <directionalLight position={[0, -4, 2]} intensity={0.5} color="#ff914d" />
 
       <Ribbon
         progress={progress}
         active={active}
         curve={curve}
-        tubularSegments={tubularSegments}
-        radialSegments={radialSegments}
-        radius={radius}
+        steps={steps}
+        width={width}
+        thickness={width * 0.17}
       />
     </Canvas>
   );

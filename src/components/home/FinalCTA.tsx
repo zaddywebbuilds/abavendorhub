@@ -1,50 +1,62 @@
-import CTALink from "@/components/ui/CTALink";
-import GoldenConnection from "@/components/golden/GoldenConnection";
-import { organisation } from "@/lib/content";
+import Link from "next/link";
+
+/**
+ * The closing band from the approved board: a solid orange strip, the
+ * invitation set in display serif at the left, two outlined buttons at the
+ * right. No photograph, no ribbon — after a long navy page this is the one
+ * flat colour field, and the stop it provides is the point of it.
+ */
+const BUTTON =
+  "group inline-flex min-h-[48px] items-center justify-center gap-2.5 rounded-full border border-white/70 px-7 py-3.5 text-[0.9375rem] font-semibold text-white transition-all duration-300 hover:border-white hover:bg-white hover:text-[var(--color-ink)]";
+
+function Arrow() {
+  return (
+    <svg
+      width="16"
+      height="16"
+      viewBox="0 0 16 16"
+      aria-hidden
+      className="transition-transform duration-300 group-hover:translate-x-1"
+    >
+      <path
+        d="M2 8h11M9 4l4 4-4 4"
+        stroke="currentColor"
+        strokeWidth="1.7"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        fill="none"
+      />
+    </svg>
+  );
+}
 
 export default function FinalCTA() {
   return (
     <section
-      className="relative isolate overflow-hidden bg-[var(--color-navy)]"
+      className="bg-[var(--color-orange)]"
       aria-labelledby="final-cta"
-      style={{ paddingBlock: "var(--section-y)" }}
+      style={{ paddingBlock: "clamp(2.75rem,1.75rem+3vw,4.25rem)" }}
     >
-      <div
-        aria-hidden
-        className="absolute inset-0 -z-20"
-        style={{
-          background:
-            "radial-gradient(70% 90% at 50% 120%, rgba(255,145,77,0.28) 0%, transparent 62%)",
-        }}
-      />
+      <div className="shell">
+        <div className="flex flex-col items-start gap-8 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
+          <h2
+            id="final-cta"
+            className="max-w-[16ch] text-white"
+            style={{ fontSize: "clamp(1.9rem, 1.3rem + 2vw, 3rem)" }}
+          >
+            Be part of Abia&rsquo;s next chapter.
+          </h2>
 
-      {/* The Golden Connection closes the page where it opened it. */}
-      <GoldenConnection
-        shape="arc"
-        drive="loop"
-        className="absolute inset-x-0 bottom-[-4rem] -z-10 h-[18rem] opacity-85 lg:h-[24rem]"
-      />
-
-      <div className="shell relative text-center">
-        <p className="eyebrow justify-center text-[var(--color-gold)]">
-          Join us
-        </p>
-        <h2
-          id="final-cta"
-          className="mx-auto mt-6 max-w-[20ch] text-white"
-          style={{ fontSize: "var(--text-display)" }}
-        >
-          Be part of Abia&rsquo;s <span className="accent">next chapter.</span>
-        </h2>
-        <p className="lead mx-auto mt-6 text-white/70">
-          {organisation.shortDescription}
-        </p>
-
-        <div className="mt-10 flex flex-col items-center justify-center gap-3.5 sm:flex-row">
-          <CTALink href="/join">Join the community</CTALink>
-          <CTALink href="/partnerships" variant="secondary">
-            Partner with us
-          </CTALink>
+          <div className="flex flex-col gap-3.5 sm:flex-row lg:shrink-0 lg:border-l lg:border-white/35 lg:pl-12">
+            <Link href="/join" className={BUTTON}>
+              Join the community
+              <Arrow />
+            </Link>
+            <Link href="/partnerships" className={BUTTON}>
+              Partner with us
+              <Arrow />
+            </Link>
+          </div>
         </div>
       </div>
     </section>

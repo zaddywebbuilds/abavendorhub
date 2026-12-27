@@ -1,90 +1,85 @@
 import Image from "next/image";
 import CTALink from "@/components/ui/CTALink";
 import SectionHeading from "@/components/ui/SectionHeading";
-import { featuredGalleryItems, itemUrl, posterUrl } from "@/lib/gallery";
+import { galleryItems, itemUrl } from "@/lib/gallery";
 
 /**
- * An editorial mosaic rather than an even grid: varied spans, so the page
- * does not repeat the same card rhythm it used two sections earlier.
+ * The gallery row from the approved board: words at the left, then one tall
+ * frame beside two stacked ones. A composition rather than an even grid, so
+ * the page does not repeat the rhythm the community row just used.
  */
-const SPANS = [
-  "sm:col-span-2 sm:row-span-2",
-  "sm:col-span-2",
-  "sm:col-span-1",
-  "sm:col-span-1",
-  "sm:col-span-2",
-  "sm:col-span-2",
-];
+const LEAD = "me-091-2026";
+const STACK = ["me-077-2026", "me-084-2026"];
 
 export default function GalleryPreview() {
-  const items = featuredGalleryItems.slice(0, 6);
-  if (items.length === 0) return null;
+  const lead = galleryItems.find((i) => i.id === LEAD);
+  const stack = STACK.map((id) => galleryItems.find((i) => i.id === id)).filter(
+    (i): i is NonNullable<typeof i> => Boolean(i),
+  );
+
+  if (!lead && stack.length === 0) return null;
 
   return (
     <section
-      className="bg-[var(--color-navy-900)]"
+      className="bg-[var(--color-ivory)]"
       aria-labelledby="gallery"
       style={{ paddingBlock: "var(--section-y)" }}
     >
-      <div className="shell">
-        <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+      <div className="shell grid items-center gap-[clamp(2.5rem,1.5rem+4vw,4.5rem)] lg:grid-cols-[0.8fr_1.2fr]">
+        <div>
           <SectionHeading
-            eyebrow="Event gallery"
+            eyebrow="Our gallery"
             lead="Moments that"
             accent="move us."
+            tone="light"
             id="gallery"
-            className="max-w-xl"
           />
-          <CTALink href="/gallery" variant="secondary">
-            Open the full gallery
+
+          <p
+            className="mt-6 text-[var(--color-ink)]/78"
+            style={{ maxWidth: "var(--measure)" }}
+          >
+            A look at the energy, the people and the possibilities from the
+            Aba Vendors Mega Experience.
+          </p>
+
+          <CTALink href="/gallery" variant="ghost" className="mt-8">
+            View event gallery
           </CTALink>
         </div>
 
-        <ul className="mt-[clamp(2.5rem,1.5rem+3vw,4rem)] grid auto-rows-[11rem] grid-cols-2 gap-3 sm:grid-cols-4 sm:auto-rows-[13rem] lg:gap-4">
-          {items.map((item, i) => (
-            <li
-              key={item.id}
-              className={`group flex flex-col ${SPANS[i] ?? ""}`}
-            >
-              <div className="relative flex-1 overflow-hidden rounded-sm">
-              {item.type === "video" ? (
-                <video
-                  src={itemUrl(item)}
-                  poster={posterUrl(item)}
-                  muted
-                  loop
-                  playsInline
-                  preload="none"
-                  aria-label={item.alt}
-                  className="h-full w-full object-cover"
-                />
-              ) : (
+        <div className="grid grid-cols-2 gap-3 lg:gap-4">
+          {lead ? (
+            <figure className="overflow-hidden rounded-[0.5rem] shadow-[0_28px_60px_-32px_rgba(7,26,43,0.7)]">
+              <Image
+                src={itemUrl(lead)}
+                alt={lead.alt}
+                width={lead.width}
+                height={lead.height}
+                sizes="(max-width: 1024px) 46vw, 29vw"
+                className="h-auto w-full"
+              />
+            </figure>
+          ) : null}
+
+          <div className="grid gap-3 lg:gap-4">
+            {stack.map((item) => (
+              <figure
+                key={item.id}
+                className="overflow-hidden rounded-[0.5rem] shadow-[0_28px_60px_-32px_rgba(7,26,43,0.7)]"
+              >
                 <Image
                   src={itemUrl(item)}
                   alt={item.alt}
-                  fill
-                  sizes="(max-width: 640px) 48vw, (max-width: 1024px) 48vw, 32vw"
-                  className="object-cover transition-transform duration-[900ms] group-hover:scale-[1.05]"
+                  width={item.width}
+                  height={item.height}
+                  sizes="(max-width: 1024px) 46vw, 29vw"
+                  className="h-auto w-full"
                 />
-              )}
-
-              {item.type === "video" && (
-                <span
-                  aria-hidden
-                  className="absolute left-4 top-4 flex h-9 w-9 items-center justify-center rounded-full bg-[var(--color-orange)]"
-                >
-                  <svg width="12" height="13" viewBox="0 0 12 13" aria-hidden>
-                    <path d="M1 1l10 5.5L1 12z" fill="#071a2b" />
-                  </svg>
-                </span>
-              )}
-              </div>
-              <span className="mt-2.5 block text-[0.78rem] font-medium text-white/60">
-                {item.caption}
-              </span>
-            </li>
-          ))}
-        </ul>
+              </figure>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

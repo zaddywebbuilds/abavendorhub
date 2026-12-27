@@ -8,14 +8,96 @@ import GoldenConnection from "@/components/golden/GoldenConnection";
 import { milestoneImage, milestones } from "@/lib/content";
 
 /**
- * The milestone platforms.
+ * The milestone exhibition platforms.
  *
- * Each sits at a different depth, as on the approved board. As the Golden
- * Connection sweeps through the section, each platform lights in turn: a gold
- * rim, a lift, and the photograph brightening out of the navy. Driven by
- * IntersectionObserver rather than a scroll handler per card, so it costs
- * nothing while the section is away.
+ * Each edition stands on its own plinth, as on the approved board: a framed
+ * photographic panel raised on a turned cylinder, with its reflection in the
+ * polished floor beneath. The three step up from left to right, and the
+ * Golden Connection runs through the row behind them.
+ *
+ * The dimension here is real CSS 3D — the row has a perspective origin, the
+ * panels are rotated in it, and the plinths are built from an elliptical top
+ * and a shaded barrel — rather than a flat card with a drop shadow. It costs
+ * nothing on the GPU, which matters because the hero is already running a
+ * WebGL canvas directly above.
+ *
+ * Each platform lights as the travelling pulse reaches it: a gold rim, a
+ * lift, and the photograph brightening out of the navy. Driven by one
+ * IntersectionObserver, so it costs nothing while the section is away.
  */
+
+/**
+ * A turned cylinder carrying the edition's name on its face, as the board
+ * draws it: elliptical cap, shaded barrel, elliptical foot.
+ */
+function Plinth({
+  lit,
+  title,
+  period,
+}: {
+  lit: boolean;
+  title: string;
+  period: string;
+}) {
+  return (
+    <div className="relative mx-auto h-[5.6rem] w-[82%]">
+      {/* Barrel */}
+      <div
+        aria-hidden
+        className="absolute inset-x-0 bottom-[1rem] top-[1rem] transition-all duration-700"
+        style={{
+          background:
+            "linear-gradient(90deg, #04101c 0%, #0d2a44 22%, #1b4a71 50%, #0d2a44 78%, #04101c 100%)",
+          boxShadow: lit
+            ? "inset 0 -12px 24px -10px rgba(244,195,106,0.45)"
+            : "none",
+        }}
+      />
+      {/* Cap */}
+      <div
+        aria-hidden
+        className="absolute inset-x-0 top-0 h-[2rem] rounded-[50%] transition-all duration-700"
+        style={{
+          background:
+            "radial-gradient(60% 120% at 50% 20%, #27587f 0%, #123450 55%, #071a2b 100%)",
+          boxShadow: lit
+            ? "0 0 0 1px color-mix(in srgb, var(--color-gold) 48%, transparent)"
+            : "0 0 0 1px rgba(255,255,255,0.07)",
+        }}
+      />
+      {/* Foot */}
+      <div
+        aria-hidden
+        className="absolute inset-x-0 bottom-0 h-[2rem] rounded-[50%]"
+        style={{ background: "#030c16" }}
+      />
+      {/* Gold inlay around the cap, lighting with the platform */}
+      <div
+        aria-hidden
+        className="absolute inset-x-0 top-[1.85rem] h-px transition-opacity duration-700"
+        style={{
+          opacity: lit ? 1 : 0.18,
+          background:
+            "linear-gradient(90deg, transparent, var(--color-gold), transparent)",
+        }}
+      />
+
+      {/* The name, cut into the plinth face. */}
+      <div className="absolute inset-x-2 bottom-[1.15rem] top-[2.1rem] flex flex-col items-center justify-center text-center">
+        <h3 className="font-display italic leading-tight text-white [font-size:clamp(0.95rem,0.85rem+0.3vw,1.15rem)]">
+          {title}
+        </h3>
+        <p
+          className="mt-0.5 text-[0.6rem] font-semibold uppercase tracking-[0.18em] transition-colors duration-700"
+          style={{ color: lit ? "var(--color-gold)" : "rgba(255,255,255,0.45)" }}
+        >
+          {period}
+        </p>
+      </div>
+    </div>
+  );
+}
+
 export default function Milestones() {
   const [lit, setLit] = useState<Set<string>>(new Set());
   const refs = useRef(new Map<string, HTMLElement>());
@@ -33,15 +115,17 @@ export default function Milestones() {
           return next;
         });
       },
-      { threshold: 0.35, rootMargin: "0px 0px -8% 0px" },
+      { threshold: 0.3, rootMargin: "0px 0px -8% 0px" },
     );
 
     refs.current.forEach((el) => io.observe(el));
     return () => io.disconnect();
   }, []);
 
-  // Depth offsets, largest in the middle, as on the reference board.
-  const depth = ["lg:translate-y-10", "lg:-translate-y-4", "lg:translate-y-6"];
+  // The row steps up left to right, as on the board.
+  const step = ["lg:mt-14", "lg:mt-7", "lg:mt-0"];
+  // Each panel turns a few degrees towards the centre of the row.
+  const turn = [7, 0, -7];
 
   return (
     <section
@@ -49,22 +133,37 @@ export default function Milestones() {
       aria-labelledby="milestones"
       style={{ paddingBlock: "var(--section-y)" }}
     >
+      <div
+        aria-hidden
+        className="absolute inset-0 -z-20"
+        style={{
+          background:
+            "radial-gradient(70% 50% at 50% 72%, rgba(21,90,131,0.3) 0%, transparent 65%), linear-gradient(180deg, #0b263d 0%, #071a2b 100%)",
+        }}
+      />
+
+      {/* The Golden Connection runs through the row, behind the panels and
+          over the plinths, tying the three editions into one line. */}
       <GoldenConnection
-        shape="descent"
+        shape="arc"
         drive="scroll"
-        className="absolute inset-x-0 top-[18%] -z-10 h-[22rem] opacity-90 lg:h-[30rem]"
+        width={0.5}
+        className="absolute inset-x-0 top-[46%] -z-10 h-[20rem] lg:h-[26rem]"
       />
 
       <div className="shell relative">
         <SectionHeading
-          eyebrow="Milestones"
-          lead="Three milestones. One growing"
+          eyebrow="Three milestones"
+          lead="One growing"
           accent="community."
           id="milestones"
           className="max-w-2xl"
         />
 
-        <ol className="mt-[clamp(3rem,2rem+3vw,5rem)] grid gap-7 md:grid-cols-3 md:gap-6 lg:gap-8">
+        <ol
+          className="mt-[clamp(3rem,2rem+4vw,6rem)] grid items-end gap-12 md:grid-cols-3 md:gap-5 lg:gap-8"
+          style={{ perspective: "1600px", perspectiveOrigin: "50% 40%" }}
+        >
           {milestones.map((m, i) => {
             const isLit = lit.has(m.id);
             const img = milestoneImage(m);
@@ -76,54 +175,56 @@ export default function Milestones() {
                 ref={(el) => {
                   if (el) refs.current.set(m.id, el);
                 }}
-                className={`${depth[i] ?? ""} transition-transform duration-700`}
-                style={{ transitionTimingFunction: "var(--ease-cinematic)" }}
+                className={step[i] ?? ""}
+                style={{ transformStyle: "preserve-3d" }}
               >
-                <Link
-                  href={`/events/${m.editionSlug}`}
-                  className="group block h-full"
-                >
+                <Link href={`/events/${m.editionSlug}`} className="group block">
                   <article
-                    className="relative h-full overflow-hidden rounded-sm border transition-all duration-700"
+                    className="transition-transform duration-700"
                     style={{
+                      transformStyle: "preserve-3d",
+                      transform: `rotateY(${turn[i] ?? 0}deg) translateZ(${isLit ? 26 : 0}px)`,
                       transitionTimingFunction: "var(--ease-cinematic)",
-                      borderColor: isLit
-                        ? "color-mix(in srgb, var(--color-gold) 55%, transparent)"
-                        : "rgba(255,255,255,0.09)",
-                      boxShadow: isLit
-                        ? "0 26px 60px -28px rgba(244,195,106,0.55)"
-                        : "0 0 0 rgba(0,0,0,0)",
-                      transform: isLit ? "translateY(-6px)" : "none",
-                      background:
-                        "linear-gradient(180deg, rgba(21,90,131,0.22) 0%, rgba(8,29,49,0.9) 100%)",
                     }}
                   >
-                    <div className="relative aspect-[4/3] overflow-hidden">
-                      {img ? (
+                    {/* ---- the framed panel, standing upright ---- */}
+                    <div
+                      className="relative overflow-hidden rounded-[0.4rem] bg-[#061624] transition-all duration-700"
+                      style={{
+                        transitionTimingFunction: "var(--ease-cinematic)",
+                        border: "1px solid",
+                        borderColor: isLit
+                          ? "color-mix(in srgb, var(--color-gold) 70%, transparent)"
+                          : "rgba(255,255,255,0.1)",
+                        boxShadow: isLit
+                          ? "0 34px 70px -26px rgba(0,0,0,0.85), 0 0 46px -14px rgba(244,195,106,0.45)"
+                          : "0 24px 54px -26px rgba(0,0,0,0.8)",
+                      }}
+                    >
+                      {img && m.imageWidth && m.imageHeight ? (
                         <Image
                           src={img}
                           alt={`${m.title}, ${m.period}`}
-                          fill
+                          width={m.imageWidth}
+                          height={m.imageHeight}
                           sizes="(max-width: 768px) 92vw, 31vw"
-                          className="object-cover transition-all duration-[900ms] group-hover:scale-[1.04]"
+                          className="h-auto w-full transition-all duration-[900ms]"
                           style={{
-                            // The platform dims only slightly before the
-                            // light reaches it; the photograph stays legible.
                             filter: isLit
                               ? "saturate(1) brightness(1)"
-                              : "saturate(0.92) brightness(0.88)",
+                              : "saturate(0.9) brightness(0.84)",
                           }}
                         />
                       ) : (
                         // No photography supplied for this edition yet.
-                        <div className="flex h-full items-center justify-center bg-[var(--color-navy-700)]">
+                        <div className="flex h-56 items-center justify-center bg-[var(--color-navy-700)]">
                           <span className="px-6 text-center text-xs uppercase tracking-[0.18em] text-white/35">
                             Photography to follow
                           </span>
                         </div>
                       )}
 
-                      {/* The light the ribbon delivers to this platform. */}
+                      {/* The light the ribbon delivers to this panel. */}
                       <div
                         aria-hidden
                         className="absolute inset-x-0 top-0 h-px transition-opacity duration-700"
@@ -135,36 +236,19 @@ export default function Milestones() {
                       />
                     </div>
 
-                    <div className="p-6 lg:p-7">
-                      <p
-                        className="font-sans text-[0.7rem] font-semibold uppercase tracking-[0.2em] transition-colors duration-700"
-                        style={{
-                          color: isLit
-                            ? "var(--color-gold)"
-                            : "rgba(255,255,255,0.4)",
-                        }}
-                      >
-                        {m.period}
-                      </p>
-                      <h3
-                        className="mt-3 text-white"
-                        style={{ fontSize: "var(--text-h4)" }}
-                      >
-                        {m.title}
-                      </h3>
-                      <p className="mt-3 text-[0.9rem] leading-relaxed text-white/60">
-                        {m.blurb}
-                      </p>
-                      <span className="mt-5 inline-flex items-center gap-2 text-[0.82rem] font-semibold text-[var(--color-orange)]">
-                        View this edition
-                        <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden
-                          className="transition-transform duration-300 group-hover:translate-x-1">
-                          <path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor"
-                            strokeWidth="1.8" strokeLinecap="round"
-                            strokeLinejoin="round" fill="none" />
-                        </svg>
-                      </span>
-                    </div>
+                    <Plinth lit={isLit} title={m.title} period={m.period} />
+
+                    {/* ---- a sheen on the floor, not a second picture ---- */}
+                    <div
+                      aria-hidden
+                      className="mx-auto h-8 w-[70%] rounded-[50%] transition-opacity duration-700"
+                      style={{
+                        opacity: isLit ? 0.55 : 0.25,
+                        background:
+                          "radial-gradient(60% 100% at 50% 0%, rgba(244,195,106,0.3) 0%, rgba(21,90,131,0.16) 45%, transparent 75%)",
+                        filter: "blur(5px)",
+                      }}
+                    />
                   </article>
                 </Link>
               </li>
