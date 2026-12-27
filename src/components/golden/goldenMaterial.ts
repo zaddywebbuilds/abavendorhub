@@ -35,10 +35,10 @@ export function createGoldenMaterial(): {
   const material = new THREE.MeshPhysicalMaterial({
     color: new THREE.Color("#9b7224"),
     metalness: 1,
-    roughness: 0.24,
-    clearcoat: 0.5,
-    clearcoatRoughness: 0.3,
-    envMapIntensity: 1.15,
+    roughness: 0.15,
+    clearcoat: 0.9,
+    clearcoatRoughness: 0.08,
+    envMapIntensity: 1.9,
   });
 
   material.onBeforeCompile = (shader) => {
@@ -84,7 +84,7 @@ export function createGoldenMaterial(): {
          // Leading edge: one tight Gaussian centred on the pulse, falling
          // off a little more slowly behind it than in front, so the edge
          // reads as travelling rather than symmetrical.
-         float sigma = d > 0.0 ? 0.018 : 0.009;
+         float sigma = d > 0.0 ? 0.014 : 0.007;
          float lead = exp(-pow(d / sigma, 2.0));
 
          // Trailing illumination: only behind the pulse, decaying smoothly.
@@ -93,18 +93,26 @@ export function createGoldenMaterial(): {
          // Broad halo so the ribbon reads as lit, not painted.
          float halo = exp(-pow(d / 0.22, 2.0)) * 0.10;
 
-         // The tube's far side catches less of the internal light.
+         // The band's far side catches less of the internal light, and a
+         // fine ripple around the section reads as a brushed finish
+         // rather than a uniform coating.
          float facing = 0.55 + 0.45 * abs(cos(vRound * 6.2831853));
+         float brushed = 0.92 + 0.08 * sin(vRound * 125.6637);
+         facing *= brushed;
 
          float energy = (lead * 0.85 + trail + halo) * facing * uIntensity;
 
          vec3 pulse = mix(uGlowColor, uLeadColor, clamp(lead, 0.0, 1.0));
-         totalEmissiveRadiance += pulse * energy;`,
+         totalEmissiveRadiance += pulse * energy;
+
+         // A faint standing sheen so the band is visibly metal even
+         // before the pulse arrives.
+         totalEmissiveRadiance += uGlowColor * 0.05 * facing;`,
       );
   };
 
   // Lets React Three Fiber tell instances apart when we swap materials.
-  material.customProgramCacheKey = () => "golden-connection-v1";
+  material.customProgramCacheKey = () => "golden-connection-v2";
 
   return { material, uniforms };
 }

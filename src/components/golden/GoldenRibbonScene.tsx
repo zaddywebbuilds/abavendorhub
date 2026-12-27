@@ -103,7 +103,7 @@ export default function GoldenRibbonScene({
   progress,
   active,
   points,
-  width = 0.42,
+  width = 0.46,
   quality = "high",
 }: GoldenRibbonSceneProps) {
   const curve = useMemo(
@@ -139,7 +139,8 @@ export default function GoldenRibbonScene({
       <ambientLight intensity={0.3} />
       <directionalLight position={[4, 5, 6]} intensity={1.5} color="#fff0d2" />
       <directionalLight position={[-5, -2, 3]} intensity={0.9} color="#2f7fb5" />
-      <directionalLight position={[0, -4, 2]} intensity={0.5} color="#ff914d" />
+      <directionalLight position={[0, -4, 2]} intensity={0.6} color="#ff914d" />
+      <directionalLight position={[-2, 3, -4]} intensity={1.1} color="#fff6e4" />
 
       <Ribbon
         progress={progress}
