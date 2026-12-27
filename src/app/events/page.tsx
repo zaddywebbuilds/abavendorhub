@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { itemUrl } from "@/lib/gallery";
 import Link from "next/link";
 import PageHero from "@/components/ui/PageHero";
 import CTALink from "@/components/ui/CTALink";
@@ -8,7 +9,7 @@ import {
   flagshipEdition,
   vendorCountLabel,
 } from "@/lib/content";
-import { EVENTS_LIST, frameUrl, placed } from "@/lib/placements";
+import { EVENTS_LIST, PLACEMENTS, frameUrl, placed } from "@/lib/placements";
 
 export const metadata: Metadata = {
   title: "Aba Vendors Mega Experience",
@@ -40,24 +41,45 @@ export default function EventsPage() {
       >
         <div className="shell">
           {flagship && (
-            <div className="max-w-3xl">
-              <h2
-                className="text-[var(--color-navy)]"
-                style={{ fontSize: "var(--text-h2)" }}
-              >
-                From a trade fair to a{" "}
-                <span className="accent">Mega Experience.</span>
-              </h2>
-              <div className="mt-7 space-y-5 text-[var(--color-ink)]/78">
-                {flagship.description
-                  .split("\n\n")
-                  .slice(1)
-                  .map((p, i) => (
-                    <p key={i} style={{ maxWidth: "var(--measure)" }}>
-                      {p}
-                    </p>
-                  ))}
+            <div className="grid items-start gap-[clamp(1.75rem,1.2rem+2.2vw,2.75rem)] lg:grid-cols-[1.05fr_0.95fr]">
+              <div>
+                <h2
+                  className="text-[var(--color-navy)]"
+                  style={{ fontSize: "var(--text-h2)" }}
+                >
+                  From a trade fair to a{" "}
+                  <span className="accent">Mega Experience.</span>
+                </h2>
+                <div className="mt-7 space-y-5 text-[var(--color-ink)]/78">
+                  {flagship.description
+                    .split("\n\n")
+                    .slice(1)
+                    .map((p, i) => (
+                      <p key={i} style={{ maxWidth: "var(--measure)" }}>
+                        {p}
+                      </p>
+                    ))}
+                </div>
               </div>
+
+              {/* The column was empty down its whole length; a frame from
+                  the day fills it rather than padding it out. */}
+              {(() => {
+                const shot = placed(PLACEMENTS.eventsStory);
+                if (!shot) return null;
+                return (
+                  <figure className="mx-auto w-fit overflow-hidden rounded-[0.6rem] shadow-[0_30px_64px_-34px_rgba(7,26,43,0.5)] lg:sticky lg:top-28">
+                    <Image
+                      src={itemUrl(shot)}
+                      alt={shot.alt}
+                      width={shot.width}
+                      height={shot.height}
+                      sizes="(max-width: 1024px) 92vw, 44vw"
+                      className="h-auto max-h-[22rem] w-auto max-w-full sm:max-h-[30rem]"
+                    />
+                  </figure>
+                );
+              })()}
             </div>
           )}
 

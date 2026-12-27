@@ -45,40 +45,40 @@ export default function PageHero({
       <div className="shell relative z-10 pt-[clamp(5.75rem,5rem+1.4vw,6.75rem)] pb-[clamp(2.75rem,2rem+2.2vw,4.25rem)]">
         <p className="eyebrow text-[var(--color-gold)]">{eyebrow}</p>
 
-        <div className="mt-5 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between lg:gap-10">
-          <div className="flex-1">
-          <h1
-            className="max-w-[16ch] text-white"
-            style={{ fontSize: "var(--text-display)" }}
-          >
-            {lead}
-            {accent && (
-              <>
-                {" "}
-                <span className="accent">{accent}</span>
-              </>
-            )}
-          </h1>
+        <div className="mt-5 grid gap-6 lg:grid-cols-[1fr_minmax(0,30%)] lg:items-center lg:gap-10">
+          <div>
+            <h1
+              className="max-w-[16ch] text-white"
+              style={{ fontSize: "var(--text-display)" }}
+            >
+              {lead}
+              {accent && (
+                <>
+                  {" "}
+                  <span className="accent">{accent}</span>
+                </>
+              )}
+            </h1>
 
-          {intro && (
-            <p className="mt-5 max-w-xl text-[0.97rem] leading-relaxed text-white/65">
-              {intro}
-            </p>
-          )}
+            {intro && (
+              <p className="mt-5 max-w-xl text-[0.97rem] leading-relaxed text-white/65">
+                {intro}
+              </p>
+            )}
           </div>
 
           {photo && (
-            <figure className="shrink-0 overflow-hidden rounded-[0.6rem] shadow-[0_30px_70px_-34px_rgba(0,0,0,0.9)] ring-1 ring-[var(--color-gold)]/25">
+            <figure className="overflow-hidden rounded-[0.6rem] shadow-[0_30px_70px_-34px_rgba(0,0,0,0.9)] ring-1 ring-[var(--color-gold)]/25">
               <Image
                 src={itemUrl(photo)}
                 alt={photo.alt}
                 width={photo.width}
                 height={photo.height}
+                sizes="(max-width: 1024px) 92vw, 30vw"
                 // Above the fold on every interior page, so it must not
                 // wait for the lazy observer before it starts loading.
                 priority
-                sizes="(max-width: 1024px) 92vw, 20rem"
-                className="h-auto max-h-[15rem] w-auto max-w-full lg:max-h-[17rem]"
+                className="h-auto w-full"
               />
             </figure>
           )}

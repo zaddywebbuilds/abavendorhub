@@ -1,19 +1,15 @@
 {
   "_comment": "Verified organisation facts. Anything not confirmed by the client is null and renders as nothing, never as invented text. See docs/client-intake-log.md.",
-
   "name": "Aba Vendors Hub",
   "motto": "Connecting Minds, Advancing Abia.",
   "shortDescription": "An entrepreneurial and business networking organisation connecting vendors across Abia State, Nigeria.",
-
   "mission": "Connecting minds, empowering local entrepreneurs and providing a supportive platform where vendors connect, collaborate and showcase their brands to a wider audience.",
   "vision": "A thriving, united Abia business networking hub in Southeast Nigeria, recognised for connecting innovative entrepreneurs and advancing the future of Abia's economy.",
-
   "story": {
     "origin": "Aba Vendors Hub began with a problem its founder could not ignore. Small businesses across Abia were struggling to make sales, to find one another, and to be seen at all.",
     "building": "She started talking about it. She posted about it online. Vendors began to join, one after another, until there were enough of them to fill a park.",
     "outcome": "What followed was a trade fair, then another, then two more. Vendors who arrived as strangers left with customers, suppliers and collaborators. The organisation now counts more than sixty of them."
   },
-
   "founder": {
     "name": "Hon. Alozie Akudo Clementina",
     "role": "Founder",
@@ -21,7 +17,6 @@
     "biography": null,
     "published": true
   },
-
   "contact": {
     "phone": "09169467048",
     "phoneSource": "Official first-edition flyer, 2024",
@@ -31,13 +26,11 @@
     "state": "Abia State",
     "country": "Nigeria"
   },
-
   "registration": {
     "_comment": "No CAC or registration detail supplied. Must not be invented.",
     "cacNumber": null,
     "registeredName": null
   },
-
   "social": {
     "_comment": "No handles supplied. Each renders only when a URL is present.",
     "facebook": null,
@@ -47,7 +40,6 @@
     "youtube": null,
     "tiktok": null
   },
-
   "forms": {
     "_comment": "The site is statically hosted, so forms post to an external handler. Paste a Formspree (or equivalent) endpoint URL into each field. While a field is null the form still renders and validates, but tells the visitor to call instead of silently discarding what they typed.",
     "membership": null,
@@ -55,10 +47,9 @@
     "contact": null,
     "provider": "formspree"
   },
-
   "seo": {
-    "siteUrl": "https://abavendorshub.org",
-    "_siteUrlComment": "Placeholder domain. Replace before launch; used for canonical URLs and sitemap.",
+    "siteUrl": "https://zaddywebbuilds.github.io/abavendorhub",
+    "_siteUrlComment": "The address the site is actually served from. Link previews on WhatsApp and social fetch the share image over this URL, so it has to be reachable — the previous placeholder domain was not registered, which is why previews showed no image. Change this one value when the real domain is live; canonical URLs, the sitemap and the share image all follow it.",
     "defaultTitle": "Aba Vendors Hub — Connecting Minds, Advancing Abia",
     "defaultDescription": "Aba Vendors Hub connects entrepreneurs across Abia State, Nigeria, through trade fairs, business networking and the Aba Vendors Mega Experience.",
     "keywords": [

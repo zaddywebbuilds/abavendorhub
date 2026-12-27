@@ -41,6 +41,7 @@ export const PLACEMENTS = {
   // own frame rather than showing the same team photograph twice.
   aboutLeadership: "e3-004-2025",
   aboutStory: "me-101-2026",
+  eventsStory: "me-021-2026",
 
   /* ------------------------------------------------ one row per edition */
   // Declared rather than picked at render time: two pages list the same

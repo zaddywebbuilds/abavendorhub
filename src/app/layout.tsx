@@ -21,6 +21,14 @@ const inter = Inter({
   display: "swap",
 });
 
+// Absolute, because WhatsApp and the social crawlers fetch the share
+// image over the network and will not resolve a relative path. Built from
+// siteUrl so it follows the site when the real domain goes live. The
+// leading slash is deliberately omitted from the join: siteUrl already
+// carries the /abavendorhub base path, and a leading slash would discard
+// it and point the crawlers at a 404.
+const SHARE_IMAGE = `${organisation.seo.siteUrl}/og-image.jpg`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(organisation.seo.siteUrl),
   title: {
@@ -31,15 +39,26 @@ export const metadata: Metadata = {
   keywords: organisation.seo.keywords,
   openGraph: {
     type: "website",
+    url: organisation.seo.siteUrl,
     siteName: organisation.name,
     title: organisation.seo.defaultTitle,
     description: organisation.seo.defaultDescription,
     locale: "en_NG",
+    images: [
+      {
+        url: SHARE_IMAGE,
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: `${organisation.name} — ${organisation.motto}`,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: organisation.seo.defaultTitle,
     description: organisation.seo.defaultDescription,
+    images: [SHARE_IMAGE],
   },
   robots: { index: true, follow: true },
 };
