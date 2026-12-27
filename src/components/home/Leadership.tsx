@@ -35,7 +35,7 @@ export default function Leadership() {
       aria-labelledby="leadership"
       style={{ paddingBlock: "var(--section-y)" }}
     >
-      <div className="shell grid items-center gap-[clamp(2.5rem,1.5rem+4vw,4.5rem)] lg:grid-cols-[0.95fr_1.05fr]">
+      <div className="shell grid items-center gap-[clamp(1.75rem,1.2rem+2.2vw,2.75rem)] lg:grid-cols-[0.95fr_1.05fr]">
         <div>
         <SectionHeading
           eyebrow="Our leadership"
@@ -46,7 +46,7 @@ export default function Leadership() {
         />
 
         {solo ? (
-          <div className="mt-[clamp(2.5rem,1.5rem+3vw,4rem)] max-w-3xl border-l-2 border-[var(--color-orange)] pl-7 lg:pl-9">
+          <div className="mt-[clamp(1.5rem,1.1rem+1.7vw,2.5rem)] max-w-3xl border-l-2 border-[var(--color-orange)] pl-7 lg:pl-9">
             <p
               className="font-display text-[var(--color-navy)]"
               style={{ fontSize: "var(--text-h3)" }}
@@ -75,7 +75,7 @@ export default function Leadership() {
             </p>
           </div>
         ) : (
-          <ul className="mt-[clamp(2.5rem,1.5rem+3vw,4rem)] grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-[clamp(1.5rem,1.1rem+1.7vw,2.5rem)] grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
             {leadership.map((p) => (
               <li key={p.id}>
                 <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-[var(--color-ivory-200)]">

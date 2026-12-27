@@ -47,7 +47,7 @@ export default function MissionVision() {
           Our mission and vision
         </h2>
 
-        <div className="grid items-center gap-[clamp(2.5rem,1.5rem+4vw,5rem)] lg:grid-cols-[0.95fr_1.05fr]">
+        <div className="grid items-center gap-[clamp(1.75rem,1.2rem+2.2vw,2.75rem)] lg:grid-cols-[0.95fr_1.05fr]">
           <p
             className="font-display font-bold leading-[1.05] tracking-[-0.015em]"
             style={{ fontSize: "clamp(2.5rem, 1.6rem + 3.2vw, 4.4rem)" }}

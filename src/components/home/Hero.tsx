@@ -17,6 +17,35 @@ export default function Hero() {
           }}
         />
 
+        {/* A real photograph of the fair floor, in the band between the
+            headline and the sculpture. It is beside the words, never
+            behind them. */}
+        <div
+          aria-hidden
+          className="absolute inset-y-0 left-[40%] right-[18%] -z-20 hidden md:block"
+        >
+          <Image
+            src={asset("/media/editions/2026-11-mega-experience/me-091.jpg")}
+            alt=""
+            fill
+            sizes="50vw"
+            className="object-cover object-center"
+            style={{
+              maskImage:
+                "linear-gradient(90deg, transparent 0%, #000 42%, #000 66%, transparent 100%)",
+              WebkitMaskImage:
+                "linear-gradient(90deg, transparent 0%, #000 42%, #000 66%, transparent 100%)",
+            }}
+          />
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(180deg, rgba(11,38,61,0.92) 0%, rgba(11,38,61,0.52) 38%, rgba(8,29,49,0.9) 100%)",
+            }}
+          />
+        </div>
+
         {/* The approved hero artwork, supplied by the client. It carries its
             own ground and depth, so nothing is layered behind it; the left
             edge is masked away so it meets the flat navy without a seam and
@@ -46,7 +75,7 @@ export default function Hero() {
           />
         </div>
 
-        <div className="shell relative z-10 pt-[clamp(6rem,3.5rem+7vw,9rem)] pb-[clamp(5rem,3rem+6vw,8rem)]">
+        <div className="shell relative z-10 pt-[clamp(5.75rem,5rem+1.4vw,6.75rem)] pb-[clamp(3rem,2rem+3.5vw,5rem)]">
           <div className="max-w-[30rem]">
             <p className="eyebrow text-[var(--color-gold)]">{organisation.name}</p>
 

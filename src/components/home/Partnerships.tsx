@@ -39,7 +39,7 @@ export default function Partnerships() {
         {/* The board puts the rings at the left and the words at the right,
             with the three pathways reading as one line of plain columns
             rather than as three bordered cards. */}
-        <div className="grid items-center gap-[clamp(2rem,1rem+4vw,4.5rem)] lg:grid-cols-[0.95fr_1.05fr]">
+        <div className="grid items-center gap-[clamp(1.75rem,1.2rem+2.2vw,2.75rem)] lg:grid-cols-[0.95fr_1.05fr]">
           <div className="order-2 h-[16rem] sm:h-[20rem] lg:order-1 lg:h-[26rem]">
             <InterlockedRings />
           </div>

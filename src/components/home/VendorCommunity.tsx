@@ -25,7 +25,7 @@ export default function VendorCommunity() {
       aria-labelledby="vendor-community"
       style={{ paddingBlock: "var(--section-y)" }}
     >
-      <div className="shell grid items-center gap-[clamp(2.5rem,1.5rem+4vw,4.5rem)] lg:grid-cols-[0.85fr_1.15fr]">
+      <div className="shell grid items-center gap-[clamp(1.75rem,1.2rem+2.2vw,2.75rem)] lg:grid-cols-[0.85fr_1.15fr]">
         <div>
           <SectionHeading
             eyebrow="Our community"

@@ -161,7 +161,7 @@ export default function Milestones() {
         />
 
         <ol
-          className="mt-[clamp(2.5rem,2rem+4vw,6rem)] grid items-end gap-10 md:grid-cols-3 md:gap-5 lg:gap-8"
+          className="mt-[clamp(1.75rem,1.3rem+2vw,3rem)] grid items-end gap-10 md:grid-cols-3 md:gap-5 lg:gap-8"
           style={{ perspective: "1600px", perspectiveOrigin: "50% 40%" }}
         >
           {milestones.map((m, i) => {
