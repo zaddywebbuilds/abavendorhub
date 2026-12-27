@@ -16,7 +16,14 @@ export const PLACEMENTS = {
   homeCommunity: ["me-087-2026", "me-098-2026", "me-082-2026"],
   homeGalleryLead: "me-119-2026",
   homeGalleryStack: ["me-077-2026", "me-084-2026"],
-  homeFlagship: "me-103-2026",
+  // The flagship band reads as the floor of the fair: its scale, the
+  // trade happening on it, and what is actually made and sold there.
+  homeFlagship: [
+    "me-028-2026",
+    "me-152-2026",
+    "me-189-2026",
+    "me-162-2026",
+  ],
   homeLeadership: "e3-001-2025",
 
   /* --------------------------------------------- interior page heroes */
@@ -26,7 +33,7 @@ export const PLACEMENTS = {
   pageVendors: "me-094-2026",
   pageGallery: "me-092-2026",
   pagePartnerships: "me-079-2026",
-  pageJoin: "me-123-2026",
+  pageJoin: "me-030-2026",
   pageContact: "me-109-2026",
 
   /* -------------------------------------------- About page leadership */
@@ -87,6 +94,14 @@ for (const id of EXPLICIT) {
 const missing = EXPLICIT.filter((id) => !galleryItems.some((g) => g.id === id));
 if (missing.length) {
   throw new Error(`PLACEMENTS references unknown gallery ids: ${missing.join(", ")}`);
+}
+const held = EXPLICIT.filter((id) =>
+  galleryItems.some((g) => g.id === id && g.restricted),
+);
+if (held.length) {
+  throw new Error(
+    `PLACEMENTS uses photographs held back for review: ${held.join(", ")}`,
+  );
 }
 
 /** Look up a placed photograph by slot. */

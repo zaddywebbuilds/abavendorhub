@@ -35,7 +35,7 @@ export default function FinalCTA() {
     <section
       className="bg-[var(--color-orange)]"
       aria-labelledby="final-cta"
-      style={{ paddingBlock: "clamp(1.75rem,1.3rem+1.9vw,2.75rem)" }}
+      style={{ paddingBlock: "clamp(3rem,2.2rem+3.2vw,5rem)" }}
     >
       <div className="shell">
         <div className="flex flex-col items-start gap-8 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
