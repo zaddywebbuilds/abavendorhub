@@ -24,7 +24,11 @@
     "address": null,
     "city": "Aba",
     "state": "Abia State",
-    "country": "Nigeria"
+    "country": "Nigeria",
+    "phoneLabel": "Host",
+    "phoneAlt": "08130749017",
+    "phoneAltLabel": "Enquiries",
+    "phoneAltSource": "Johno, 29 December 2026"
   },
   "registration": {
     "_comment": "No CAC or registration detail supplied. Must not be invented.",
@@ -32,8 +36,8 @@
     "registeredName": null
   },
   "social": {
-    "_comment": "No handles supplied. Each renders only when a URL is present.",
-    "facebook": null,
+    "_comment": "Only handles supplied by the client appear. Each renders only when a URL is present.",
+    "facebook": "https://www.facebook.com/profile.php?id=61595120176608",
     "instagram": null,
     "x": null,
     "linkedin": null,

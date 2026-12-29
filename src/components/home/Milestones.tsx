@@ -172,8 +172,9 @@ export default function Milestones() {
             className="max-w-xl"
           />
           <p className="max-w-sm text-[0.95rem] leading-relaxed text-white/60 lg:pb-2 lg:text-right">
-            Four editions since 2024, each one larger than the last. These
-            are the three that changed what the Hub could do.
+            Four editions since 2024, from a roadshow on Aba&rsquo;s streets to
+            the Mega Experience. These are the three that changed what the
+            Hub could do.
           </p>
         </div>
 

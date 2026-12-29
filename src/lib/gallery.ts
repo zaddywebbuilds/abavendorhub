@@ -20,6 +20,14 @@ export interface GalleryItem {
   /** Held back from automatic placement pending client review. Still
       reachable in the full gallery; never chosen to represent a page. */
   restricted?: boolean;
+  /** Set when this item is byte-identical to another. The file stays on
+      disk and in the index; it is simply not shown a second time. */
+  duplicateOf?: string;
+  /** Content hash of the file, recorded at build time. The client's zips
+      overlapped, so the archive holds byte-identical photographs under
+      different ids; comparing ids alone would let the same picture appear
+      in two places. */
+  sha?: string;
 }
 
 export interface Slideshow {
@@ -29,9 +37,18 @@ export interface Slideshow {
   itemIds: string[];
 }
 
-export const galleryItems: GalleryItem[] = (
+/** Every item, duplicates included. */
+export const allGalleryItems: GalleryItem[] = (
   galleryJson.items as GalleryItem[]
 ).sort((a, b) => a.order - b.order);
+
+/**
+ * What the site shows. The client's zips overlapped, so 89 photographs
+ * arrived twice; showing both copies made the gallery look padded.
+ */
+export const galleryItems: GalleryItem[] = allGalleryItems.filter(
+  (i) => !i.duplicateOf,
+);
 
 export const featuredGalleryItems: GalleryItem[] = galleryItems.filter(
   (i) => i.featured,

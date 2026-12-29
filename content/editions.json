@@ -1,6 +1,5 @@
 {
   "_comment": "Event editions, newest first. Every date, venue and vendor count below is taken from the client's own WhatsApp record of 18-26 December 2026. Fields set to null were never supplied and must not be invented.",
-
   "editions": [
     {
       "slug": "mega-experience-2026",
@@ -14,7 +13,7 @@
       "venue": "GIA Event Centre",
       "city": "Aba",
       "state": "Abia State",
-      "registeredVendors": null,
+      "registeredVendors": 50,
       "status": "past",
       "published": true,
       "summary": "The fourth edition, and the first under the name the organisation will carry forward.",
@@ -24,7 +23,9 @@
       "sponsors": [],
       "_sponsorsComment": "Fourth-edition sponsors were never supplied. Request before launch.",
       "mediaFolder": "2026-11-mega-experience",
-      "coverImage": null
+      "coverImage": null,
+      "vendorsQualifier": null,
+      "_vendorsSource": "Content manager, WhatsApp, 29 December 2026"
     },
     {
       "slug": "trade-fair-3-2025",
@@ -35,7 +36,7 @@
       "startDate": "2025-12-17",
       "endDate": "2025-12-21",
       "displayDate": "17 – 21 December 2025",
-      "venue": null,
+      "venue": "Osisioma Garden",
       "city": "Aba",
       "state": "Abia State",
       "registeredVendors": 70,
@@ -60,7 +61,8 @@
         "Firegin"
       ],
       "mediaFolder": "2025-12-trade-fair-3",
-      "coverImage": null
+      "coverImage": null,
+      "_venueSource": "Content manager, WhatsApp, 29 December 2026"
     },
     {
       "slug": "trade-fair-2-2025",
@@ -123,6 +125,5 @@
       "coverImage": "awareness-walk-banner-grass.jpg"
     }
   ],
-
   "_foundingYearNote": "The founder's written account says the first fair was 2014. This is a typo. Two independent sources in the same client record give 2024: the content manager's edition-one summary and the client's own Mega Experience copy, which opens 'When Aba Vendors Hub started in 2024'. The official flyer also reads October 2024."
 }

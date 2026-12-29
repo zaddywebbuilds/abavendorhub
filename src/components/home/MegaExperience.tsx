@@ -147,7 +147,7 @@ export default function MegaExperience() {
 
               {/* The hero band already carries the headline totals. Repeating
                   them here adds nothing, so this shows the progression. */}
-              <ol className="grid flex-1 grid-cols-1 gap-y-4 sm:grid-cols-3 sm:divide-x sm:divide-[var(--color-gold)]/35">
+              <ol className="grid flex-1 grid-cols-2 gap-y-4 sm:grid-cols-4 sm:divide-x sm:divide-[var(--color-gold)]/35">
                 {progression.map((e) => (
                   <li
                     key={e.slug}

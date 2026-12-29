@@ -21,7 +21,7 @@ export const PLACEMENTS = {
   homeFlagship: [
     "me-028-2026",
     "me-152-2026",
-    "me-189-2026",
+    "me-096-2026",
     "me-162-2026",
   ],
   homeLeadership: "e3-001-2025",
@@ -50,7 +50,7 @@ export const PLACEMENTS = {
     "e1-sponsor-cartons",
     "e2-placard",
     "e3-002-2025",
-    "me-040-2026",
+    "me-097-2026",
   ],
   eventsList: ["e1-vehicle", "clip-01-2025", "e3-003-2025", "me-110-2026"],
 
@@ -65,7 +65,7 @@ export const ABOUT_TIMELINE: Record<string, string> = {
   "trade-fair-1-2024": "e1-sponsor-cartons",
   "trade-fair-2-2025": "e2-placard",
   "trade-fair-3-2025": "e3-002-2025",
-  "mega-experience-2026": "me-040-2026",
+  "mega-experience-2026": "me-097-2026",
 };
 
 export const EVENTS_LIST: Record<string, string> = {
@@ -96,6 +96,22 @@ const missing = EXPLICIT.filter((id) => !galleryItems.some((g) => g.id === id));
 if (missing.length) {
   throw new Error(`PLACEMENTS references unknown gallery ids: ${missing.join(", ")}`);
 }
+// Ids are not enough. The client sent overlapping zips, so the archive
+// holds the same photograph under more than one id — two slots could pass
+// the id check and still show readers the identical picture.
+const bySha = new Map<string, string>();
+for (const id of EXPLICIT) {
+  const sha = galleryItems.find((g) => g.id === id)?.sha;
+  if (!sha) continue;
+  const first = bySha.get(sha);
+  if (first) {
+    throw new Error(
+      `PLACEMENTS shows the same photograph twice: ${first} and ${id} are byte-identical.`,
+    );
+  }
+  bySha.set(sha, id);
+}
+
 const held = EXPLICIT.filter((id) =>
   galleryItems.some((g) => g.id === id && g.restricted),
 );

@@ -14,7 +14,8 @@
       "width": 810,
       "height": 1080,
       "restricted": true,
-      "_restrictedNote": "Shows a patron board naming two third-party office-holders, Rt. Hon. Obinna Friday and Hon. Rowland Ceaser. Held back from automatic placement until the client confirms their consent to appear on a public institutional site. Not a judgement on the photograph; it stays in the full gallery."
+      "_restrictedNote": "Shows a patron board naming two third-party office-holders, Rt. Hon. Obinna Friday and Hon. Rowland Ceaser. Held back from automatic placement until the client confirms their consent to appear on a public institutional site. Not a judgement on the photograph; it stays in the full gallery.",
+      "sha": "78ae258faa591c97"
     },
     {
       "id": "e1-walk-1",
@@ -29,7 +30,8 @@
       "width": 810,
       "height": 1080,
       "restricted": true,
-      "_restrictedNote": "Shows a patron board naming two third-party office-holders, Rt. Hon. Obinna Friday and Hon. Rowland Ceaser. Held back from automatic placement until the client confirms their consent to appear on a public institutional site. Not a judgement on the photograph; it stays in the full gallery."
+      "_restrictedNote": "Shows a patron board naming two third-party office-holders, Rt. Hon. Obinna Friday and Hon. Rowland Ceaser. Held back from automatic placement until the client confirms their consent to appear on a public institutional site. Not a judgement on the photograph; it stays in the full gallery.",
+      "sha": "d4ebef4761f3f3c3"
     },
     {
       "id": "e1-vehicle",
@@ -42,7 +44,8 @@
       "featured": false,
       "order": 3,
       "width": 1280,
-      "height": 720
+      "height": 720,
+      "sha": "76d5b294bfd064f7"
     },
     {
       "id": "e1-clip",
@@ -56,7 +59,8 @@
       "order": 4,
       "poster": "roadshow-clip-poster.jpg",
       "width": 624,
-      "height": 352
+      "height": 352,
+      "sha": "3e259a8c4642b121"
     },
     {
       "id": "e1-sponsor-cartons",
@@ -69,7 +73,8 @@
       "featured": false,
       "order": 5,
       "width": 1080,
-      "height": 810
+      "height": 810,
+      "sha": "dd07a96e96311965"
     },
     {
       "id": "e1-procession",
@@ -82,7 +87,8 @@
       "featured": true,
       "order": 6,
       "width": 720,
-      "height": 1280
+      "height": 1280,
+      "sha": "14d703320dca2c72"
     },
     {
       "id": "clip-01-2025",
@@ -97,7 +103,8 @@
       "needsCaption": true,
       "poster": "clip-01-poster.jpg",
       "width": 576,
-      "height": 1024
+      "height": 1024,
+      "sha": "fa7985ae205c6048"
     },
     {
       "id": "clip-02-2025",
@@ -112,7 +119,8 @@
       "needsCaption": true,
       "poster": "clip-02-poster.jpg",
       "width": 576,
-      "height": 1024
+      "height": 1024,
+      "sha": "2665f7601e5d4800"
     },
     {
       "id": "clip-03-2025",
@@ -127,7 +135,8 @@
       "needsCaption": true,
       "poster": "clip-03-poster.jpg",
       "width": 576,
-      "height": 1024
+      "height": 1024,
+      "sha": "171a6d40e2e7a264"
     },
     {
       "id": "clip-04-2025",
@@ -142,7 +151,8 @@
       "needsCaption": true,
       "poster": "clip-04-poster.jpg",
       "width": 576,
-      "height": 1024
+      "height": 1024,
+      "sha": "50fa3197f548c90e"
     },
     {
       "id": "clip-05-2025",
@@ -157,7 +167,8 @@
       "needsCaption": true,
       "poster": "clip-05-poster.jpg",
       "width": 576,
-      "height": 1024
+      "height": 1024,
+      "sha": "c3c5b0922fc4b492"
     },
     {
       "id": "clip-06-2025",
@@ -172,7 +183,8 @@
       "needsCaption": true,
       "poster": "clip-06-poster.jpg",
       "width": 464,
-      "height": 832
+      "height": 832,
+      "sha": "490ff5b5e4522a3e"
     },
     {
       "id": "clip-07-2025",
@@ -187,7 +199,8 @@
       "needsCaption": true,
       "poster": "clip-07-poster.jpg",
       "width": 576,
-      "height": 1024
+      "height": 1024,
+      "sha": "4aa345ff83688b7a"
     },
     {
       "id": "clip-08-2025",
@@ -202,7 +215,8 @@
       "needsCaption": true,
       "poster": "clip-08-poster.jpg",
       "width": 464,
-      "height": 832
+      "height": 832,
+      "sha": "4eac1cf51babc487"
     },
     {
       "id": "clip-09-2025",
@@ -217,7 +231,8 @@
       "needsCaption": true,
       "poster": "clip-09-poster.jpg",
       "width": 576,
-      "height": 1024
+      "height": 1024,
+      "sha": "4ba0eb38a165061f"
     },
     {
       "id": "e2-placard",
@@ -230,7 +245,8 @@
       "featured": true,
       "order": 16,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "391a9b3d813e5902"
     },
     {
       "id": "e2-vendors-venue",
@@ -243,7 +259,8 @@
       "featured": true,
       "order": 17,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "2ddc20b1b179f79a"
     },
     {
       "id": "e3-001-2025",
@@ -257,7 +274,8 @@
       "order": 18,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b2557e0f1e3a259e"
     },
     {
       "id": "e3-002-2025",
@@ -271,7 +289,8 @@
       "order": 19,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "cb3152c1461d9940"
     },
     {
       "id": "e3-003-2025",
@@ -285,7 +304,8 @@
       "order": 20,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "ac2642880f14e8a5"
     },
     {
       "id": "e3-004-2025",
@@ -299,7 +319,8 @@
       "order": 21,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "732b3bc4b54b3fc5"
     },
     {
       "id": "e3-005-2025",
@@ -313,7 +334,8 @@
       "order": 22,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "1693608df6e0ff0e"
     },
     {
       "id": "e3-006-2025",
@@ -327,7 +349,8 @@
       "order": 23,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "ca41fee255755a9b"
     },
     {
       "id": "e3-007-2025",
@@ -341,7 +364,8 @@
       "order": 24,
       "needsCaption": true,
       "width": 1080,
-      "height": 810
+      "height": 810,
+      "sha": "8ba6876d16f049ae"
     },
     {
       "id": "e3-008-2025",
@@ -355,7 +379,8 @@
       "order": 25,
       "needsCaption": true,
       "width": 1080,
-      "height": 810
+      "height": 810,
+      "sha": "2afc3fa93b03dfbf"
     },
     {
       "id": "e3-009-2025",
@@ -369,7 +394,8 @@
       "order": 26,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "2fc0a02b0beeabbf"
     },
     {
       "id": "e3-010-2025",
@@ -383,7 +409,8 @@
       "order": 27,
       "needsCaption": true,
       "width": 1080,
-      "height": 810
+      "height": 810,
+      "sha": "77e7bd2dfa2321e8"
     },
     {
       "id": "e3-011-2025",
@@ -397,7 +424,8 @@
       "order": 28,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "6ec0b5d0f2b7ab62"
     },
     {
       "id": "e3-012-2025",
@@ -411,7 +439,8 @@
       "order": 29,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "13f4ebf691a771c6"
     },
     {
       "id": "e3-013-2025",
@@ -425,7 +454,8 @@
       "order": 30,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "2c169ba3f0b569ff"
     },
     {
       "id": "e3-014-2025",
@@ -439,7 +469,8 @@
       "order": 31,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "d94b675bade41395"
     },
     {
       "id": "e3-015-2025",
@@ -453,7 +484,8 @@
       "order": 32,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "cbc07a7e11b5cd90"
     },
     {
       "id": "e3-016-2025",
@@ -467,7 +499,8 @@
       "order": 33,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "c934225eb3ca8617"
     },
     {
       "id": "e3-017-2025",
@@ -481,7 +514,8 @@
       "order": 34,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "1012f5cf4e71555d"
     },
     {
       "id": "e3-018-2025",
@@ -495,7 +529,8 @@
       "order": 35,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "18df14fbc7fbd879"
     },
     {
       "id": "e3-019-2025",
@@ -509,7 +544,8 @@
       "order": 36,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "de920b2b1372a881"
     },
     {
       "id": "e3-020-2025",
@@ -523,7 +559,8 @@
       "order": 37,
       "needsCaption": true,
       "width": 1080,
-      "height": 810
+      "height": 810,
+      "sha": "6f9e18ea6e866a30"
     },
     {
       "id": "e3-021-2025",
@@ -537,7 +574,8 @@
       "order": 38,
       "needsCaption": true,
       "width": 1080,
-      "height": 810
+      "height": 810,
+      "sha": "e1db68736fb2c116"
     },
     {
       "id": "e3-022-2025",
@@ -551,7 +589,8 @@
       "order": 39,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "13afb4d1de65b17f"
     },
     {
       "id": "e3-023-2025",
@@ -565,7 +604,8 @@
       "order": 40,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "2b3e8b92a9a7c72f"
     },
     {
       "id": "e3-024-2025",
@@ -579,7 +619,8 @@
       "order": 41,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e8c69be51a159d91"
     },
     {
       "id": "e3-025-2025",
@@ -593,7 +634,8 @@
       "order": 42,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "df5ecd1b59854934"
     },
     {
       "id": "e3-026-2025",
@@ -607,7 +649,8 @@
       "order": 43,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "052c50aa23af31ab"
     },
     {
       "id": "e3-027-2025",
@@ -621,7 +664,8 @@
       "order": 44,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "9d3754d336952893"
     },
     {
       "id": "e3-028-2025",
@@ -635,7 +679,8 @@
       "order": 45,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "85d70cf9516ccd42"
     },
     {
       "id": "e3-029-2025",
@@ -649,7 +694,8 @@
       "order": 46,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "1ddb9ae7128feffc"
     },
     {
       "id": "e3-030-2025",
@@ -663,7 +709,8 @@
       "order": 47,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "52f9c81478a54cb8"
     },
     {
       "id": "e3-031-2025",
@@ -677,7 +724,8 @@
       "order": 48,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "4a698c7e2cd0b6a5"
     },
     {
       "id": "e3-032-2025",
@@ -691,7 +739,8 @@
       "order": 49,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "c67aad267b8fc9fa"
     },
     {
       "id": "e3-033-2025",
@@ -705,7 +754,8 @@
       "order": 50,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "087c200163dfeabc"
     },
     {
       "id": "e3-034-2025",
@@ -719,7 +769,8 @@
       "order": 51,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "873cacc924b94de1"
     },
     {
       "id": "e3-035-2025",
@@ -733,7 +784,8 @@
       "order": 52,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "51ec5ea522a6a609"
     },
     {
       "id": "e3-036-2025",
@@ -747,7 +799,8 @@
       "order": 53,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3cbbbb141756f904"
     },
     {
       "id": "e3-037-2025",
@@ -761,7 +814,8 @@
       "order": 54,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "210c5e1106b0d2a0"
     },
     {
       "id": "e3-038-2025",
@@ -775,7 +829,8 @@
       "order": 55,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "c93fc5a2409a78a8"
     },
     {
       "id": "e3-039-2025",
@@ -789,7 +844,8 @@
       "order": 56,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b9fa568940a8c2a6"
     },
     {
       "id": "e3-040-2025",
@@ -803,7 +859,8 @@
       "order": 57,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "64e4dec34f2f927b"
     },
     {
       "id": "e3-041-2025",
@@ -817,7 +874,8 @@
       "order": 58,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "001edacfa588dda0"
     },
     {
       "id": "e3-042-2025",
@@ -831,7 +889,8 @@
       "order": 59,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "4b871970a20adcec"
     },
     {
       "id": "e3-043-2025",
@@ -845,7 +904,8 @@
       "order": 60,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "ce6536f314a4a034"
     },
     {
       "id": "e3-044-2025",
@@ -859,7 +919,8 @@
       "order": 61,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "c9d0ad75ef8a1248"
     },
     {
       "id": "e3-045-2025",
@@ -873,7 +934,8 @@
       "order": 62,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3c91d87957eb8f7d"
     },
     {
       "id": "e3-046-2025",
@@ -887,7 +949,8 @@
       "order": 63,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "cd45972ca738e108"
     },
     {
       "id": "e3-047-2025",
@@ -901,7 +964,8 @@
       "order": 64,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "aca8ca747f4e82bb"
     },
     {
       "id": "e3-048-2025",
@@ -915,7 +979,8 @@
       "order": 65,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b64dfe0f97521511"
     },
     {
       "id": "e3-049-2025",
@@ -929,7 +994,8 @@
       "order": 66,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "72855699ac88fa80"
     },
     {
       "id": "e3-050-2025",
@@ -943,7 +1009,8 @@
       "order": 67,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "279f9b56b5ed71f1"
     },
     {
       "id": "e3-051-2025",
@@ -957,7 +1024,8 @@
       "order": 68,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "4cc47f0b6799aa3a"
     },
     {
       "id": "e3-052-2025",
@@ -971,7 +1039,8 @@
       "order": 69,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "a38ecaf67ade1cd6"
     },
     {
       "id": "e3-053-2025",
@@ -985,7 +1054,8 @@
       "order": 70,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "879dd53ff6ff3f36"
     },
     {
       "id": "e3-054-2025",
@@ -999,7 +1069,8 @@
       "order": 71,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "d9a59f11e81698f6"
     },
     {
       "id": "e3-055-2025",
@@ -1013,7 +1084,8 @@
       "order": 72,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "2e056308a221c0b7"
     },
     {
       "id": "e3-056-2025",
@@ -1027,7 +1099,8 @@
       "order": 73,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "60f172832ade1aa8"
     },
     {
       "id": "e3-057-2025",
@@ -1041,7 +1114,8 @@
       "order": 74,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "1cb94124ca519a2a"
     },
     {
       "id": "e3-058-2025",
@@ -1055,7 +1129,8 @@
       "order": 75,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "74cec79ab6a1e1cf"
     },
     {
       "id": "e3-059-2025",
@@ -1069,7 +1144,8 @@
       "order": 76,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "480d75b4fdd63a13"
     },
     {
       "id": "e3-060-2025",
@@ -1083,7 +1159,8 @@
       "order": 77,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "efaf14391f012fea"
     },
     {
       "id": "e3-061-2025",
@@ -1097,7 +1174,8 @@
       "order": 78,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "591be0c2d6dc2604"
     },
     {
       "id": "e3-062-2025",
@@ -1111,7 +1189,8 @@
       "order": 79,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "0d784314984760a3"
     },
     {
       "id": "e3-063-2025",
@@ -1125,7 +1204,8 @@
       "order": 80,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "4bcbaf4c10a6449e"
     },
     {
       "id": "e3-064-2025",
@@ -1139,7 +1219,8 @@
       "order": 81,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "37b0c9fec165a44f"
     },
     {
       "id": "e3-065-2025",
@@ -1153,7 +1234,8 @@
       "order": 82,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e75616039b19c980"
     },
     {
       "id": "e3-066-2025",
@@ -1167,7 +1249,8 @@
       "order": 83,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "d81767281e6fc861"
     },
     {
       "id": "e3-067-2025",
@@ -1181,7 +1264,8 @@
       "order": 84,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "45ffeda7612737e5"
     },
     {
       "id": "e3-068-2025",
@@ -1195,7 +1279,8 @@
       "order": 85,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "01cb8b1ccc23a23d"
     },
     {
       "id": "e3-069-2025",
@@ -1209,7 +1294,8 @@
       "order": 86,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e308816f6f436461"
     },
     {
       "id": "e3-070-2025",
@@ -1223,7 +1309,8 @@
       "order": 87,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "70f1ab7a48486e8e"
     },
     {
       "id": "e3-071-2025",
@@ -1237,7 +1324,8 @@
       "order": 88,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "1413fcbd0abf7c3f"
     },
     {
       "id": "e3-072-2025",
@@ -1251,7 +1339,8 @@
       "order": 89,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "6be3ab040b38a43c"
     },
     {
       "id": "e3-073-2025",
@@ -1265,7 +1354,8 @@
       "order": 90,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7417a126e5d58d76"
     },
     {
       "id": "e3-074-2025",
@@ -1279,7 +1369,8 @@
       "order": 91,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "73e57debc5cedc60"
     },
     {
       "id": "e3-075-2025",
@@ -1293,7 +1384,8 @@
       "order": 92,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "34741c05f66f6d99"
     },
     {
       "id": "e3-076-2025",
@@ -1307,7 +1399,8 @@
       "order": 93,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "ccd06b108775dfb1"
     },
     {
       "id": "e3-077-2025",
@@ -1321,7 +1414,8 @@
       "order": 94,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7aa2c02332a271f6"
     },
     {
       "id": "e3-078-2025",
@@ -1335,7 +1429,8 @@
       "order": 95,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "0a41997a5dba872d"
     },
     {
       "id": "e3-079-2025",
@@ -1349,7 +1444,8 @@
       "order": 96,
       "needsCaption": true,
       "width": 1080,
-      "height": 810
+      "height": 810,
+      "sha": "d87e2d0657250168"
     },
     {
       "id": "e3-080-2025",
@@ -1363,7 +1459,8 @@
       "order": 97,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b84d332c77020e64"
     },
     {
       "id": "e3-081-2025",
@@ -1377,7 +1474,8 @@
       "order": 98,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "08fee39edb35dce2"
     },
     {
       "id": "e3-082-2025",
@@ -1391,7 +1489,8 @@
       "order": 99,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "a0a805d93b4ce159"
     },
     {
       "id": "e3-083-2025",
@@ -1405,7 +1504,8 @@
       "order": 100,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "96a0d52b9db6a839"
     },
     {
       "id": "e3-084-2025",
@@ -1419,7 +1519,8 @@
       "order": 101,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3878ba3483a545e6"
     },
     {
       "id": "e3-085-2025",
@@ -1433,7 +1534,8 @@
       "order": 102,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3d26bcb4f9fc2b10"
     },
     {
       "id": "e3-086-2025",
@@ -1447,7 +1549,8 @@
       "order": 103,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e57a953256112637"
     },
     {
       "id": "e3-087-2025",
@@ -1461,7 +1564,8 @@
       "order": 104,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5bae12e025675adf"
     },
     {
       "id": "e3-088-2025",
@@ -1475,7 +1579,8 @@
       "order": 105,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "cf9dc7c31be5a366"
     },
     {
       "id": "e3-089-2025",
@@ -1489,7 +1594,8 @@
       "order": 106,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "c36f89fe309ba26d"
     },
     {
       "id": "e3-090-2025",
@@ -1503,7 +1609,8 @@
       "order": 107,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "43ca0375a07568cb"
     },
     {
       "id": "e3-091-2025",
@@ -1517,7 +1624,8 @@
       "order": 108,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "bf46c23f409d0c6a"
     },
     {
       "id": "e3-092-2025",
@@ -1531,7 +1639,8 @@
       "order": 109,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "6cf5b9e876f67913"
     },
     {
       "id": "e3-093-2025",
@@ -1545,7 +1654,8 @@
       "order": 110,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "201d4698b615da0d"
     },
     {
       "id": "e3-094-2025",
@@ -1559,7 +1669,8 @@
       "order": 111,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "d3429f9c2d256199"
     },
     {
       "id": "e3-095-2025",
@@ -1573,7 +1684,8 @@
       "order": 112,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "d084e6d213e8dcbd"
     },
     {
       "id": "e3-096-2025",
@@ -1587,7 +1699,8 @@
       "order": 113,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "2ab96a8fde8b7780"
     },
     {
       "id": "e3-097-2025",
@@ -1601,7 +1714,8 @@
       "order": 114,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "9f906d26f0fd7b7b"
     },
     {
       "id": "e3-098-2025",
@@ -1615,7 +1729,8 @@
       "order": 115,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "4103a4c653098d6e"
     },
     {
       "id": "e3-099-2025",
@@ -1629,7 +1744,8 @@
       "order": 116,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "78f14b49a9e667fe"
     },
     {
       "id": "e3-100-2025",
@@ -1643,7 +1759,8 @@
       "order": 117,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "2ade3f845a3aa9c9"
     },
     {
       "id": "e3-101-2025",
@@ -1657,7 +1774,8 @@
       "order": 118,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "046477da752cb6cc"
     },
     {
       "id": "e3-102-2025",
@@ -1671,7 +1789,8 @@
       "order": 119,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "142f0003ad35f6ef"
     },
     {
       "id": "e3-103-2025",
@@ -1685,7 +1804,8 @@
       "order": 120,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "32b50a86d249ab68"
     },
     {
       "id": "e3-104-2025",
@@ -1699,7 +1819,10 @@
       "order": 121,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b64dfe0f97521511",
+      "duplicateOf": "e3-048-2025",
+      "_duplicateNote": "Byte-identical to e3-048-2025. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "e3-105-2025",
@@ -1713,7 +1836,8 @@
       "order": 122,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "28147421891e11bb"
     },
     {
       "id": "e3-106-2025",
@@ -1727,7 +1851,8 @@
       "order": 123,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "a6e002b987478bcc"
     },
     {
       "id": "e3-107-2025",
@@ -1741,7 +1866,8 @@
       "order": 124,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "21e08088e2327892"
     },
     {
       "id": "e3-108-2025",
@@ -1755,7 +1881,8 @@
       "order": 125,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "35e1e996d35ec595"
     },
     {
       "id": "e3-109-2025",
@@ -1769,7 +1896,8 @@
       "order": 126,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "621fd65fd3c28363"
     },
     {
       "id": "e3-110-2025",
@@ -1783,7 +1911,8 @@
       "order": 127,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "74eaaabab0016a04"
     },
     {
       "id": "e3-111-2025",
@@ -1797,7 +1926,8 @@
       "order": 128,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "61fc5b12ba69f3a7"
     },
     {
       "id": "e3-112-2025",
@@ -1811,7 +1941,8 @@
       "order": 129,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "19305ea4cf2f65fe"
     },
     {
       "id": "e3-113-2025",
@@ -1825,7 +1956,8 @@
       "order": 130,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "aa0e49f1d9f962d5"
     },
     {
       "id": "e3-114-2025",
@@ -1839,7 +1971,8 @@
       "order": 131,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "8664db992ccd01e3"
     },
     {
       "id": "e3-115-2025",
@@ -1853,7 +1986,8 @@
       "order": 132,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "a64770f4115e1a8b"
     },
     {
       "id": "e3-116-2025",
@@ -1867,7 +2001,8 @@
       "order": 133,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "4453f78d5d3c0fe0"
     },
     {
       "id": "e3-117-2025",
@@ -1881,7 +2016,8 @@
       "order": 134,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "71efb36773dd3d76"
     },
     {
       "id": "e3-118-2025",
@@ -1895,7 +2031,8 @@
       "order": 135,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "294d002ed6637cbd"
     },
     {
       "id": "e3-119-2025",
@@ -1909,7 +2046,8 @@
       "order": 136,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5f58b28eb1790a21"
     },
     {
       "id": "e3-120-2025",
@@ -1923,7 +2061,8 @@
       "order": 137,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "64fbaebf9a4dcac4"
     },
     {
       "id": "e3-121-2025",
@@ -1937,7 +2076,8 @@
       "order": 138,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7a9813dd044df6e5"
     },
     {
       "id": "e3-122-2025",
@@ -1951,7 +2091,8 @@
       "order": 139,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e0f3f50dbe346800"
     },
     {
       "id": "e3-123-2025",
@@ -1965,7 +2106,8 @@
       "order": 140,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "9e1eb123bdff4318"
     },
     {
       "id": "e3-124-2025",
@@ -1979,7 +2121,8 @@
       "order": 141,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "2d2c8af291c744db"
     },
     {
       "id": "e3-125-2025",
@@ -1993,7 +2136,8 @@
       "order": 142,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b668af5fd5c75fe9"
     },
     {
       "id": "e3-126-2025",
@@ -2007,7 +2151,8 @@
       "order": 143,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "934300c5e4de5b73"
     },
     {
       "id": "film-01-2025",
@@ -2022,7 +2167,8 @@
       "needsCaption": true,
       "poster": "film-01-poster.jpg",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "sha": "49bd604478592d79"
     },
     {
       "id": "film-02-2025",
@@ -2037,7 +2183,8 @@
       "needsCaption": true,
       "poster": "film-02-poster.jpg",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "sha": "67a7ad267e4ae561"
     },
     {
       "id": "film-03-2025",
@@ -2052,7 +2199,8 @@
       "needsCaption": true,
       "poster": "film-03-poster.jpg",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "sha": "eccec3cc590a94d1"
     },
     {
       "id": "film-04-2025",
@@ -2067,7 +2215,8 @@
       "needsCaption": true,
       "poster": "film-04-poster.jpg",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "sha": "472bbd2e5b64d52c"
     },
     {
       "id": "film-05-2025",
@@ -2082,7 +2231,8 @@
       "needsCaption": true,
       "poster": "film-05-poster.jpg",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "sha": "1377a1cc0c1ed217"
     },
     {
       "id": "film-06-2025",
@@ -2097,7 +2247,8 @@
       "needsCaption": true,
       "poster": "film-06-poster.jpg",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "sha": "c2a7cb3541af248f"
     },
     {
       "id": "film-07-2025",
@@ -2112,7 +2263,8 @@
       "needsCaption": true,
       "poster": "film-07-poster.jpg",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "sha": "34344c9724cf0a42"
     },
     {
       "id": "film-08-2025",
@@ -2127,7 +2279,8 @@
       "needsCaption": true,
       "poster": "film-08-poster.jpg",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "sha": "505d9b79bfac18ca"
     },
     {
       "id": "film-09-2025",
@@ -2142,7 +2295,8 @@
       "needsCaption": true,
       "poster": "film-09-poster.jpg",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "sha": "ce45396a4849fe9c"
     },
     {
       "id": "film-10-2025",
@@ -2157,7 +2311,8 @@
       "needsCaption": true,
       "poster": "film-10-poster.jpg",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "sha": "b2a00c3c48704f48"
     },
     {
       "id": "film-11-2025",
@@ -2172,7 +2327,8 @@
       "needsCaption": true,
       "poster": "film-11-poster.jpg",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "sha": "dad5913a87e671c7"
     },
     {
       "id": "film-12-2025",
@@ -2187,7 +2343,8 @@
       "needsCaption": true,
       "poster": "film-12-poster.jpg",
       "width": 1080,
-      "height": 1920
+      "height": 1920,
+      "sha": "c4c24b42d41d37a9"
     },
     {
       "id": "film-13-2025",
@@ -2202,7 +2359,8 @@
       "needsCaption": true,
       "poster": "film-13-poster.jpg",
       "width": 480,
-      "height": 848
+      "height": 848,
+      "sha": "b5f6ea30e2d2130e"
     },
     {
       "id": "film-14-2025",
@@ -2217,7 +2375,8 @@
       "needsCaption": true,
       "poster": "film-14-poster.jpg",
       "width": 720,
-      "height": 1280
+      "height": 1280,
+      "sha": "d9f656f298a89958"
     },
     {
       "id": "e3-team-01",
@@ -2230,7 +2389,8 @@
       "featured": true,
       "order": 158,
       "width": 2560,
-      "height": 1920
+      "height": 1920,
+      "sha": "c27d512781bd1c06"
     },
     {
       "id": "e3-team-02",
@@ -2243,7 +2403,8 @@
       "featured": true,
       "order": 159,
       "width": 1920,
-      "height": 2560
+      "height": 2560,
+      "sha": "1dae0db9321e7f89"
     },
     {
       "id": "e3-team-03",
@@ -2256,7 +2417,8 @@
       "featured": false,
       "order": 160,
       "width": 1920,
-      "height": 2560
+      "height": 2560,
+      "sha": "2dcc168f25194323"
     },
     {
       "id": "e3-team-04",
@@ -2269,7 +2431,8 @@
       "featured": false,
       "order": 161,
       "width": 2560,
-      "height": 1920
+      "height": 1920,
+      "sha": "3713b13e6d32010d"
     },
     {
       "id": "e3-team-05",
@@ -2282,7 +2445,8 @@
       "featured": false,
       "order": 162,
       "width": 1920,
-      "height": 2560
+      "height": 2560,
+      "sha": "f63ee88110e91c82"
     },
     {
       "id": "e3-team-06",
@@ -2295,7 +2459,8 @@
       "featured": false,
       "order": 163,
       "width": 1920,
-      "height": 2560
+      "height": 2560,
+      "sha": "2ce72397a0ffc0c0"
     },
     {
       "id": "me-001-2026",
@@ -2309,7 +2474,8 @@
       "order": 164,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "4f1b8ad0b815cee1"
     },
     {
       "id": "me-002-2026",
@@ -2323,7 +2489,8 @@
       "order": 165,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "6f3c9772a06085eb"
     },
     {
       "id": "me-003-2026",
@@ -2337,7 +2504,8 @@
       "order": 166,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3616e7a7addcf20a"
     },
     {
       "id": "me-004-2026",
@@ -2351,7 +2519,8 @@
       "order": 167,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "fd66be4b4649a460"
     },
     {
       "id": "me-005-2026",
@@ -2365,7 +2534,8 @@
       "order": 168,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5820b296bc696c4f"
     },
     {
       "id": "me-006-2026",
@@ -2379,7 +2549,10 @@
       "order": 169,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "89abfc3971551b57",
+      "duplicateOf": "me-118-2026",
+      "_duplicateNote": "Byte-identical to me-118-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-007-2026",
@@ -2393,7 +2566,10 @@
       "order": 170,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "69ed0593289e3170",
+      "duplicateOf": "me-119-2026",
+      "_duplicateNote": "Byte-identical to me-119-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-008-2026",
@@ -2407,7 +2583,8 @@
       "order": 171,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7ea618b2986ed87c"
     },
     {
       "id": "me-009-2026",
@@ -2421,7 +2598,8 @@
       "order": 172,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "a9a7d536a3497d22"
     },
     {
       "id": "me-010-2026",
@@ -2435,7 +2613,8 @@
       "order": 173,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "ac5d95b01da063aa"
     },
     {
       "id": "me-011-2026",
@@ -2451,7 +2630,8 @@
       "width": 1080,
       "height": 810,
       "restricted": true,
-      "_restrictedNote": "A guest wears a cap carrying institutional emblems. Held back from automatic placement because showing it prominently would imply an endorsement the organisation has not evidenced. Stays in the full gallery; release it once the relationship is confirmed."
+      "_restrictedNote": "A guest wears a cap carrying institutional emblems. Held back from automatic placement because showing it prominently would imply an endorsement the organisation has not evidenced. Stays in the full gallery; release it once the relationship is confirmed.",
+      "sha": "9027cf56c720cb4a"
     },
     {
       "id": "me-012-2026",
@@ -2465,7 +2645,8 @@
       "order": 175,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b0f074b14b6cd1cf"
     },
     {
       "id": "me-013-2026",
@@ -2479,7 +2660,8 @@
       "order": 176,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "85caf46f6c052d31"
     },
     {
       "id": "me-014-2026",
@@ -2493,7 +2675,8 @@
       "order": 177,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3cb5fb7dc8f89fe5"
     },
     {
       "id": "me-015-2026",
@@ -2507,7 +2690,8 @@
       "order": 178,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "83348fe7c47257e2"
     },
     {
       "id": "me-016-2026",
@@ -2521,7 +2705,8 @@
       "order": 179,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b7a955955bfd7512"
     },
     {
       "id": "me-017-2026",
@@ -2535,7 +2720,8 @@
       "order": 180,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "31fa3a8a9783d48a"
     },
     {
       "id": "me-018-2026",
@@ -2549,7 +2735,8 @@
       "order": 181,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "9561cfc8085d6906"
     },
     {
       "id": "me-019-2026",
@@ -2563,7 +2750,10 @@
       "order": 182,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "cb07ad19515061b0",
+      "duplicateOf": "me-131-2026",
+      "_duplicateNote": "Byte-identical to me-131-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-020-2026",
@@ -2577,7 +2767,8 @@
       "order": 183,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3902639b2b996712"
     },
     {
       "id": "me-021-2026",
@@ -2591,7 +2782,8 @@
       "order": 184,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5606f2cd0ff19657"
     },
     {
       "id": "me-022-2026",
@@ -2605,7 +2797,8 @@
       "order": 185,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "435901977ee34af0"
     },
     {
       "id": "me-023-2026",
@@ -2619,7 +2812,8 @@
       "order": 186,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7c15b7c7f945efc0"
     },
     {
       "id": "me-024-2026",
@@ -2633,7 +2827,8 @@
       "order": 187,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b7de11b8e7fe8769"
     },
     {
       "id": "me-025-2026",
@@ -2647,7 +2842,8 @@
       "order": 188,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "91f9401929628701"
     },
     {
       "id": "me-026-2026",
@@ -2661,7 +2857,8 @@
       "order": 189,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "fc929b07465a4973"
     },
     {
       "id": "me-027-2026",
@@ -2675,7 +2872,8 @@
       "order": 190,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "d5fe569781e94dc9"
     },
     {
       "id": "me-028-2026",
@@ -2689,7 +2887,8 @@
       "order": 191,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e9b503d03fb4be6d"
     },
     {
       "id": "me-029-2026",
@@ -2703,7 +2902,8 @@
       "order": 192,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3d3be1e47dcace6e"
     },
     {
       "id": "me-030-2026",
@@ -2717,7 +2917,8 @@
       "order": 193,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b7dd2d2179a915ec"
     },
     {
       "id": "me-031-2026",
@@ -2731,7 +2932,8 @@
       "order": 194,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "bbd363aeea32d44f"
     },
     {
       "id": "me-032-2026",
@@ -2745,7 +2947,8 @@
       "order": 195,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "f0fa51e4dea5c3d1"
     },
     {
       "id": "me-033-2026",
@@ -2759,7 +2962,8 @@
       "order": 196,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "231d509d8c093c43"
     },
     {
       "id": "me-034-2026",
@@ -2773,7 +2977,8 @@
       "order": 197,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7a002928c1558f7f"
     },
     {
       "id": "me-035-2026",
@@ -2787,7 +2992,8 @@
       "order": 198,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "29ed6c5ec3974fb3"
     },
     {
       "id": "me-036-2026",
@@ -2801,7 +3007,8 @@
       "order": 199,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "1094006285d9d54a"
     },
     {
       "id": "me-037-2026",
@@ -2815,7 +3022,8 @@
       "order": 200,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "1ea0d4d520a330cb"
     },
     {
       "id": "me-038-2026",
@@ -2829,7 +3037,8 @@
       "order": 201,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e49042a8669b3cc4"
     },
     {
       "id": "me-039-2026",
@@ -2843,7 +3052,8 @@
       "order": 202,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "38602497beda8de1"
     },
     {
       "id": "me-040-2026",
@@ -2857,7 +3067,10 @@
       "order": 203,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "cc822bdb685e1bcf",
+      "duplicateOf": "me-152-2026",
+      "_duplicateNote": "Byte-identical to me-152-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-041-2026",
@@ -2871,7 +3084,8 @@
       "order": 204,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e8876e918d5e70f6"
     },
     {
       "id": "me-042-2026",
@@ -2885,7 +3099,8 @@
       "order": 205,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "309ec77934fe74bf"
     },
     {
       "id": "me-043-2026",
@@ -2901,7 +3116,8 @@
       "width": 1080,
       "height": 810,
       "restricted": true,
-      "_restrictedNote": "A guest wears a cap carrying institutional emblems. Held back from automatic placement because showing it prominently would imply an endorsement the organisation has not evidenced. Stays in the full gallery; release it once the relationship is confirmed."
+      "_restrictedNote": "A guest wears a cap carrying institutional emblems. Held back from automatic placement because showing it prominently would imply an endorsement the organisation has not evidenced. Stays in the full gallery; release it once the relationship is confirmed.",
+      "sha": "bda3bebb83fb7995"
     },
     {
       "id": "me-044-2026",
@@ -2915,7 +3131,8 @@
       "order": 207,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "71611c2f4a0df8a4"
     },
     {
       "id": "me-045-2026",
@@ -2929,7 +3146,8 @@
       "order": 208,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "4705dc83b9fe139b"
     },
     {
       "id": "me-046-2026",
@@ -2943,7 +3161,8 @@
       "order": 209,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "676b0b8687b5f3fb"
     },
     {
       "id": "me-047-2026",
@@ -2957,7 +3176,8 @@
       "order": 210,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "0c469e2817b4e064"
     },
     {
       "id": "me-048-2026",
@@ -2971,7 +3191,8 @@
       "order": 211,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "548aea2f3921c887"
     },
     {
       "id": "me-049-2026",
@@ -2985,7 +3206,8 @@
       "order": 212,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "776f6b79e2fefc98"
     },
     {
       "id": "me-050-2026",
@@ -2999,7 +3221,10 @@
       "order": 213,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "069a62256c561c99",
+      "duplicateOf": "me-162-2026",
+      "_duplicateNote": "Byte-identical to me-162-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-051-2026",
@@ -3013,7 +3238,8 @@
       "order": 214,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "16ec1f690024e3b3"
     },
     {
       "id": "me-052-2026",
@@ -3027,7 +3253,8 @@
       "order": 215,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "09d8a62ffffefb71"
     },
     {
       "id": "me-053-2026",
@@ -3041,7 +3268,8 @@
       "order": 216,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "c607025ef439d04b"
     },
     {
       "id": "me-054-2026",
@@ -3055,7 +3283,8 @@
       "order": 217,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "48be20634b5fc7ce"
     },
     {
       "id": "me-055-2026",
@@ -3069,7 +3298,8 @@
       "order": 218,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b3d39c98f45b7017"
     },
     {
       "id": "me-056-2026",
@@ -3083,7 +3313,8 @@
       "order": 219,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "441c2a957788f8d4"
     },
     {
       "id": "me-057-2026",
@@ -3097,7 +3328,8 @@
       "order": 220,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "16b30da6b297f124"
     },
     {
       "id": "me-058-2026",
@@ -3111,7 +3343,8 @@
       "order": 221,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3199500b1e4bceea"
     },
     {
       "id": "me-059-2026",
@@ -3125,7 +3358,8 @@
       "order": 222,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "12fcd0eff8ece6a3"
     },
     {
       "id": "me-060-2026",
@@ -3139,7 +3373,8 @@
       "order": 223,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "613079c0b2b8a83c"
     },
     {
       "id": "me-061-2026",
@@ -3153,7 +3388,8 @@
       "order": 224,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "de9a2dd2e1a2ade1"
     },
     {
       "id": "me-062-2026",
@@ -3167,7 +3403,8 @@
       "order": 225,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "a1e149b0d118f9fd"
     },
     {
       "id": "me-063-2026",
@@ -3181,7 +3418,8 @@
       "order": 226,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "2748c11500cb566d"
     },
     {
       "id": "me-064-2026",
@@ -3195,7 +3433,8 @@
       "order": 227,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5e872eed33f0763e"
     },
     {
       "id": "me-065-2026",
@@ -3209,7 +3448,8 @@
       "order": 228,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "9c661a40895cc46f"
     },
     {
       "id": "me-066-2026",
@@ -3223,7 +3463,8 @@
       "order": 229,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "195feaf16f118c8f"
     },
     {
       "id": "me-067-2026",
@@ -3237,7 +3478,8 @@
       "order": 230,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3a9fe7874a715310"
     },
     {
       "id": "me-068-2026",
@@ -3251,7 +3493,8 @@
       "order": 231,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "47dc6ad656c7cac1"
     },
     {
       "id": "me-069-2026",
@@ -3265,7 +3508,8 @@
       "order": 232,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "1ced307e96604357"
     },
     {
       "id": "me-070-2026",
@@ -3279,7 +3523,8 @@
       "order": 233,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "30f4f6813352c4bf"
     },
     {
       "id": "me-071-2026",
@@ -3293,7 +3538,8 @@
       "order": 234,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7d48d6062d720297"
     },
     {
       "id": "me-072-2026",
@@ -3307,7 +3553,8 @@
       "order": 235,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "172ccce5c12cc560"
     },
     {
       "id": "me-073-2026",
@@ -3321,7 +3568,8 @@
       "order": 236,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "d7e81ea7f5546926"
     },
     {
       "id": "me-074-2026",
@@ -3335,7 +3583,8 @@
       "order": 237,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5b5bde457f891777"
     },
     {
       "id": "me-075-2026",
@@ -3349,7 +3598,8 @@
       "order": 238,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7c6561d71c0e17a4"
     },
     {
       "id": "me-076-2026",
@@ -3363,7 +3613,8 @@
       "order": 239,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "22979f684590b007"
     },
     {
       "id": "me-077-2026",
@@ -3377,7 +3628,8 @@
       "order": 240,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5cd011f892e8d643"
     },
     {
       "id": "me-078-2026",
@@ -3391,7 +3643,8 @@
       "order": 241,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "fd7ac219670fe2b0"
     },
     {
       "id": "me-079-2026",
@@ -3405,7 +3658,8 @@
       "order": 242,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "d8ae2db4b8d711bc"
     },
     {
       "id": "me-080-2026",
@@ -3419,7 +3673,8 @@
       "order": 243,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "feff58a532bbfd00"
     },
     {
       "id": "me-081-2026",
@@ -3433,7 +3688,8 @@
       "order": 244,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "568b8737207cea85"
     },
     {
       "id": "me-082-2026",
@@ -3447,7 +3703,8 @@
       "order": 245,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3c73f5cbb3ff87ec"
     },
     {
       "id": "me-083-2026",
@@ -3461,7 +3718,8 @@
       "order": 246,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "c897411426c747e8"
     },
     {
       "id": "me-084-2026",
@@ -3475,7 +3733,8 @@
       "order": 247,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "732ebf9a39204837"
     },
     {
       "id": "me-085-2026",
@@ -3489,7 +3748,8 @@
       "order": 248,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "f36261b4f8ee695d"
     },
     {
       "id": "me-086-2026",
@@ -3503,7 +3763,8 @@
       "order": 249,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5d0b0d7a30747f6e"
     },
     {
       "id": "me-087-2026",
@@ -3517,7 +3778,8 @@
       "order": 250,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3c6760e21c50ffef"
     },
     {
       "id": "me-088-2026",
@@ -3531,7 +3793,8 @@
       "order": 251,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "4c423a83d1dedade"
     },
     {
       "id": "me-089-2026",
@@ -3545,7 +3808,8 @@
       "order": 252,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "09369eb4b39a5650"
     },
     {
       "id": "me-090-2026",
@@ -3559,7 +3823,8 @@
       "order": 253,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "23279b5b1ecd38f2"
     },
     {
       "id": "me-091-2026",
@@ -3573,7 +3838,8 @@
       "order": 254,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e5aa9dfca4e894da"
     },
     {
       "id": "me-092-2026",
@@ -3587,7 +3853,8 @@
       "order": 255,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e2752d889f6ee1f6"
     },
     {
       "id": "me-093-2026",
@@ -3601,7 +3868,8 @@
       "order": 256,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "aa61bd33c8b77671"
     },
     {
       "id": "me-094-2026",
@@ -3615,7 +3883,8 @@
       "order": 257,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e5294ef4b84aecbf"
     },
     {
       "id": "me-095-2026",
@@ -3629,7 +3898,8 @@
       "order": 258,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "9b78abc5218d9312"
     },
     {
       "id": "me-096-2026",
@@ -3643,7 +3913,8 @@
       "order": 259,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "a109b6410730bd02"
     },
     {
       "id": "me-097-2026",
@@ -3657,7 +3928,8 @@
       "order": 260,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7420a62f52bc79ce"
     },
     {
       "id": "me-098-2026",
@@ -3671,7 +3943,8 @@
       "order": 261,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "11c0477400e43494"
     },
     {
       "id": "me-099-2026",
@@ -3685,7 +3958,8 @@
       "order": 262,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7ea0175dc506a6cd"
     },
     {
       "id": "me-100-2026",
@@ -3699,7 +3973,8 @@
       "order": 263,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b7f2277acd8d6619"
     },
     {
       "id": "me-101-2026",
@@ -3713,7 +3988,8 @@
       "order": 264,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "fe523448f666a026"
     },
     {
       "id": "me-102-2026",
@@ -3727,7 +4003,8 @@
       "order": 265,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b72a1ac3e588687f"
     },
     {
       "id": "me-103-2026",
@@ -3741,7 +4018,8 @@
       "order": 266,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "0175b48368714e94"
     },
     {
       "id": "me-104-2026",
@@ -3755,7 +4033,8 @@
       "order": 267,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "ad879b81f6ee6e2f"
     },
     {
       "id": "me-105-2026",
@@ -3769,7 +4048,8 @@
       "order": 268,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "37f85fd1bff641f5"
     },
     {
       "id": "me-106-2026",
@@ -3785,7 +4065,8 @@
       "width": 1080,
       "height": 810,
       "restricted": true,
-      "_restrictedNote": "A guest wears a cap carrying institutional emblems. Held back from automatic placement because showing it prominently would imply an endorsement the organisation has not evidenced. Stays in the full gallery; release it once the relationship is confirmed."
+      "_restrictedNote": "A guest wears a cap carrying institutional emblems. Held back from automatic placement because showing it prominently would imply an endorsement the organisation has not evidenced. Stays in the full gallery; release it once the relationship is confirmed.",
+      "sha": "a376f4bab3536f00"
     },
     {
       "id": "me-107-2026",
@@ -3799,7 +4080,8 @@
       "order": 270,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "119fd1418c15bfeb"
     },
     {
       "id": "me-108-2026",
@@ -3813,7 +4095,8 @@
       "order": 271,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "41c84dc0f16356d3"
     },
     {
       "id": "me-109-2026",
@@ -3827,7 +4110,8 @@
       "order": 272,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "911c8bdee50aca3a"
     },
     {
       "id": "me-110-2026",
@@ -3841,7 +4125,8 @@
       "order": 273,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "822b82556bed495a"
     },
     {
       "id": "me-111-2026",
@@ -3855,7 +4140,8 @@
       "order": 274,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "cd3bfaa9480c5937"
     },
     {
       "id": "me-112-2026",
@@ -3869,7 +4155,10 @@
       "order": 275,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "4f1b8ad0b815cee1",
+      "duplicateOf": "me-001-2026",
+      "_duplicateNote": "Byte-identical to me-001-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-113-2026",
@@ -3883,7 +4172,8 @@
       "order": 276,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5ee2b6f887e9ac84"
     },
     {
       "id": "me-114-2026",
@@ -3897,7 +4187,10 @@
       "order": 277,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "6f3c9772a06085eb",
+      "duplicateOf": "me-002-2026",
+      "_duplicateNote": "Byte-identical to me-002-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-115-2026",
@@ -3911,7 +4204,10 @@
       "order": 278,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3616e7a7addcf20a",
+      "duplicateOf": "me-003-2026",
+      "_duplicateNote": "Byte-identical to me-003-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-116-2026",
@@ -3925,7 +4221,10 @@
       "order": 279,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "fd66be4b4649a460",
+      "duplicateOf": "me-004-2026",
+      "_duplicateNote": "Byte-identical to me-004-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-117-2026",
@@ -3939,7 +4238,10 @@
       "order": 280,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5820b296bc696c4f",
+      "duplicateOf": "me-005-2026",
+      "_duplicateNote": "Byte-identical to me-005-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-118-2026",
@@ -3953,7 +4255,8 @@
       "order": 281,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "89abfc3971551b57"
     },
     {
       "id": "me-119-2026",
@@ -3967,7 +4270,8 @@
       "order": 282,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "69ed0593289e3170"
     },
     {
       "id": "me-120-2026",
@@ -3981,7 +4285,10 @@
       "order": 283,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7ea618b2986ed87c",
+      "duplicateOf": "me-008-2026",
+      "_duplicateNote": "Byte-identical to me-008-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-121-2026",
@@ -3995,7 +4302,10 @@
       "order": 284,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "a9a7d536a3497d22",
+      "duplicateOf": "me-009-2026",
+      "_duplicateNote": "Byte-identical to me-009-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-122-2026",
@@ -4009,7 +4319,10 @@
       "order": 285,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "ac5d95b01da063aa",
+      "duplicateOf": "me-010-2026",
+      "_duplicateNote": "Byte-identical to me-010-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-123-2026",
@@ -4025,7 +4338,10 @@
       "width": 1080,
       "height": 810,
       "restricted": true,
-      "_restrictedNote": "A guest wears a cap carrying institutional emblems. Held back from automatic placement because showing it prominently would imply an endorsement the organisation has not evidenced. Stays in the full gallery; release it once the relationship is confirmed."
+      "_restrictedNote": "A guest wears a cap carrying institutional emblems. Held back from automatic placement because showing it prominently would imply an endorsement the organisation has not evidenced. Stays in the full gallery; release it once the relationship is confirmed.",
+      "sha": "9027cf56c720cb4a",
+      "duplicateOf": "me-011-2026",
+      "_duplicateNote": "Byte-identical to me-011-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-124-2026",
@@ -4039,7 +4355,10 @@
       "order": 287,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b0f074b14b6cd1cf",
+      "duplicateOf": "me-012-2026",
+      "_duplicateNote": "Byte-identical to me-012-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-125-2026",
@@ -4053,7 +4372,10 @@
       "order": 288,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "85caf46f6c052d31",
+      "duplicateOf": "me-013-2026",
+      "_duplicateNote": "Byte-identical to me-013-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-126-2026",
@@ -4067,7 +4389,10 @@
       "order": 289,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3cb5fb7dc8f89fe5",
+      "duplicateOf": "me-014-2026",
+      "_duplicateNote": "Byte-identical to me-014-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-127-2026",
@@ -4081,7 +4406,10 @@
       "order": 290,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "83348fe7c47257e2",
+      "duplicateOf": "me-015-2026",
+      "_duplicateNote": "Byte-identical to me-015-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-128-2026",
@@ -4095,7 +4423,10 @@
       "order": 291,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b7a955955bfd7512",
+      "duplicateOf": "me-016-2026",
+      "_duplicateNote": "Byte-identical to me-016-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-129-2026",
@@ -4109,7 +4440,10 @@
       "order": 292,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "31fa3a8a9783d48a",
+      "duplicateOf": "me-017-2026",
+      "_duplicateNote": "Byte-identical to me-017-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-130-2026",
@@ -4123,7 +4457,10 @@
       "order": 293,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "9561cfc8085d6906",
+      "duplicateOf": "me-018-2026",
+      "_duplicateNote": "Byte-identical to me-018-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-131-2026",
@@ -4137,7 +4474,8 @@
       "order": 294,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "cb07ad19515061b0"
     },
     {
       "id": "me-132-2026",
@@ -4151,7 +4489,10 @@
       "order": 295,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3902639b2b996712",
+      "duplicateOf": "me-020-2026",
+      "_duplicateNote": "Byte-identical to me-020-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-133-2026",
@@ -4165,7 +4506,10 @@
       "order": 296,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5606f2cd0ff19657",
+      "duplicateOf": "me-021-2026",
+      "_duplicateNote": "Byte-identical to me-021-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-134-2026",
@@ -4179,7 +4523,10 @@
       "order": 297,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "435901977ee34af0",
+      "duplicateOf": "me-022-2026",
+      "_duplicateNote": "Byte-identical to me-022-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-135-2026",
@@ -4193,7 +4540,10 @@
       "order": 298,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7c15b7c7f945efc0",
+      "duplicateOf": "me-023-2026",
+      "_duplicateNote": "Byte-identical to me-023-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-136-2026",
@@ -4207,7 +4557,10 @@
       "order": 299,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b7de11b8e7fe8769",
+      "duplicateOf": "me-024-2026",
+      "_duplicateNote": "Byte-identical to me-024-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-137-2026",
@@ -4221,7 +4574,10 @@
       "order": 300,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "91f9401929628701",
+      "duplicateOf": "me-025-2026",
+      "_duplicateNote": "Byte-identical to me-025-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-138-2026",
@@ -4235,7 +4591,10 @@
       "order": 301,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "fc929b07465a4973",
+      "duplicateOf": "me-026-2026",
+      "_duplicateNote": "Byte-identical to me-026-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-139-2026",
@@ -4249,7 +4608,10 @@
       "order": 302,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "d5fe569781e94dc9",
+      "duplicateOf": "me-027-2026",
+      "_duplicateNote": "Byte-identical to me-027-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-140-2026",
@@ -4263,7 +4625,10 @@
       "order": 303,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e9b503d03fb4be6d",
+      "duplicateOf": "me-028-2026",
+      "_duplicateNote": "Byte-identical to me-028-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-141-2026",
@@ -4277,7 +4642,10 @@
       "order": 304,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3d3be1e47dcace6e",
+      "duplicateOf": "me-029-2026",
+      "_duplicateNote": "Byte-identical to me-029-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-142-2026",
@@ -4291,7 +4659,10 @@
       "order": 305,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b7dd2d2179a915ec",
+      "duplicateOf": "me-030-2026",
+      "_duplicateNote": "Byte-identical to me-030-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-143-2026",
@@ -4305,7 +4676,10 @@
       "order": 306,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "bbd363aeea32d44f",
+      "duplicateOf": "me-031-2026",
+      "_duplicateNote": "Byte-identical to me-031-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-144-2026",
@@ -4319,7 +4693,10 @@
       "order": 307,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "f0fa51e4dea5c3d1",
+      "duplicateOf": "me-032-2026",
+      "_duplicateNote": "Byte-identical to me-032-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-145-2026",
@@ -4333,7 +4710,10 @@
       "order": 308,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "231d509d8c093c43",
+      "duplicateOf": "me-033-2026",
+      "_duplicateNote": "Byte-identical to me-033-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-146-2026",
@@ -4347,7 +4727,10 @@
       "order": 309,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7a002928c1558f7f",
+      "duplicateOf": "me-034-2026",
+      "_duplicateNote": "Byte-identical to me-034-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-147-2026",
@@ -4361,7 +4744,10 @@
       "order": 310,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "29ed6c5ec3974fb3",
+      "duplicateOf": "me-035-2026",
+      "_duplicateNote": "Byte-identical to me-035-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-148-2026",
@@ -4375,7 +4761,10 @@
       "order": 311,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "1094006285d9d54a",
+      "duplicateOf": "me-036-2026",
+      "_duplicateNote": "Byte-identical to me-036-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-149-2026",
@@ -4389,7 +4778,10 @@
       "order": 312,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "1ea0d4d520a330cb",
+      "duplicateOf": "me-037-2026",
+      "_duplicateNote": "Byte-identical to me-037-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-150-2026",
@@ -4403,7 +4795,10 @@
       "order": 313,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e49042a8669b3cc4",
+      "duplicateOf": "me-038-2026",
+      "_duplicateNote": "Byte-identical to me-038-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-151-2026",
@@ -4417,7 +4812,10 @@
       "order": 314,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "38602497beda8de1",
+      "duplicateOf": "me-039-2026",
+      "_duplicateNote": "Byte-identical to me-039-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-152-2026",
@@ -4431,7 +4829,8 @@
       "order": 315,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "cc822bdb685e1bcf"
     },
     {
       "id": "me-153-2026",
@@ -4445,7 +4844,10 @@
       "order": 316,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "e8876e918d5e70f6",
+      "duplicateOf": "me-041-2026",
+      "_duplicateNote": "Byte-identical to me-041-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-154-2026",
@@ -4459,7 +4861,10 @@
       "order": 317,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "309ec77934fe74bf",
+      "duplicateOf": "me-042-2026",
+      "_duplicateNote": "Byte-identical to me-042-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-155-2026",
@@ -4475,7 +4880,10 @@
       "width": 1080,
       "height": 810,
       "restricted": true,
-      "_restrictedNote": "A guest wears a cap carrying institutional emblems. Held back from automatic placement because showing it prominently would imply an endorsement the organisation has not evidenced. Stays in the full gallery; release it once the relationship is confirmed."
+      "_restrictedNote": "A guest wears a cap carrying institutional emblems. Held back from automatic placement because showing it prominently would imply an endorsement the organisation has not evidenced. Stays in the full gallery; release it once the relationship is confirmed.",
+      "sha": "bda3bebb83fb7995",
+      "duplicateOf": "me-043-2026",
+      "_duplicateNote": "Byte-identical to me-043-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-156-2026",
@@ -4489,7 +4897,10 @@
       "order": 319,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "71611c2f4a0df8a4",
+      "duplicateOf": "me-044-2026",
+      "_duplicateNote": "Byte-identical to me-044-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-157-2026",
@@ -4503,7 +4914,10 @@
       "order": 320,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "4705dc83b9fe139b",
+      "duplicateOf": "me-045-2026",
+      "_duplicateNote": "Byte-identical to me-045-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-158-2026",
@@ -4517,7 +4931,10 @@
       "order": 321,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "676b0b8687b5f3fb",
+      "duplicateOf": "me-046-2026",
+      "_duplicateNote": "Byte-identical to me-046-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-159-2026",
@@ -4531,7 +4948,10 @@
       "order": 322,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "0c469e2817b4e064",
+      "duplicateOf": "me-047-2026",
+      "_duplicateNote": "Byte-identical to me-047-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-160-2026",
@@ -4545,7 +4965,10 @@
       "order": 323,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "548aea2f3921c887",
+      "duplicateOf": "me-048-2026",
+      "_duplicateNote": "Byte-identical to me-048-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-161-2026",
@@ -4559,7 +4982,10 @@
       "order": 324,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "776f6b79e2fefc98",
+      "duplicateOf": "me-049-2026",
+      "_duplicateNote": "Byte-identical to me-049-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-162-2026",
@@ -4573,7 +4999,8 @@
       "order": 325,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "069a62256c561c99"
     },
     {
       "id": "me-163-2026",
@@ -4587,7 +5014,10 @@
       "order": 326,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "16ec1f690024e3b3",
+      "duplicateOf": "me-051-2026",
+      "_duplicateNote": "Byte-identical to me-051-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-164-2026",
@@ -4601,7 +5031,10 @@
       "order": 327,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "09d8a62ffffefb71",
+      "duplicateOf": "me-052-2026",
+      "_duplicateNote": "Byte-identical to me-052-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-165-2026",
@@ -4615,7 +5048,10 @@
       "order": 328,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "c607025ef439d04b",
+      "duplicateOf": "me-053-2026",
+      "_duplicateNote": "Byte-identical to me-053-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-166-2026",
@@ -4629,7 +5065,10 @@
       "order": 329,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "48be20634b5fc7ce",
+      "duplicateOf": "me-054-2026",
+      "_duplicateNote": "Byte-identical to me-054-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-167-2026",
@@ -4643,7 +5082,10 @@
       "order": 330,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "b3d39c98f45b7017",
+      "duplicateOf": "me-055-2026",
+      "_duplicateNote": "Byte-identical to me-055-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-168-2026",
@@ -4657,7 +5099,10 @@
       "order": 331,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "441c2a957788f8d4",
+      "duplicateOf": "me-056-2026",
+      "_duplicateNote": "Byte-identical to me-056-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-169-2026",
@@ -4671,7 +5116,10 @@
       "order": 332,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "16b30da6b297f124",
+      "duplicateOf": "me-057-2026",
+      "_duplicateNote": "Byte-identical to me-057-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-170-2026",
@@ -4685,7 +5133,10 @@
       "order": 333,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3199500b1e4bceea",
+      "duplicateOf": "me-058-2026",
+      "_duplicateNote": "Byte-identical to me-058-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-171-2026",
@@ -4699,7 +5150,10 @@
       "order": 334,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "12fcd0eff8ece6a3",
+      "duplicateOf": "me-059-2026",
+      "_duplicateNote": "Byte-identical to me-059-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-172-2026",
@@ -4713,7 +5167,10 @@
       "order": 335,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "613079c0b2b8a83c",
+      "duplicateOf": "me-060-2026",
+      "_duplicateNote": "Byte-identical to me-060-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-173-2026",
@@ -4727,7 +5184,10 @@
       "order": 336,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "de9a2dd2e1a2ade1",
+      "duplicateOf": "me-061-2026",
+      "_duplicateNote": "Byte-identical to me-061-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-174-2026",
@@ -4741,7 +5201,10 @@
       "order": 337,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "a1e149b0d118f9fd",
+      "duplicateOf": "me-062-2026",
+      "_duplicateNote": "Byte-identical to me-062-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-175-2026",
@@ -4755,7 +5218,10 @@
       "order": 338,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "2748c11500cb566d",
+      "duplicateOf": "me-063-2026",
+      "_duplicateNote": "Byte-identical to me-063-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-176-2026",
@@ -4769,7 +5235,10 @@
       "order": 339,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5e872eed33f0763e",
+      "duplicateOf": "me-064-2026",
+      "_duplicateNote": "Byte-identical to me-064-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-177-2026",
@@ -4783,7 +5252,10 @@
       "order": 340,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "9c661a40895cc46f",
+      "duplicateOf": "me-065-2026",
+      "_duplicateNote": "Byte-identical to me-065-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-178-2026",
@@ -4797,7 +5269,10 @@
       "order": 341,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "195feaf16f118c8f",
+      "duplicateOf": "me-066-2026",
+      "_duplicateNote": "Byte-identical to me-066-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-179-2026",
@@ -4811,7 +5286,10 @@
       "order": 342,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3a9fe7874a715310",
+      "duplicateOf": "me-067-2026",
+      "_duplicateNote": "Byte-identical to me-067-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-180-2026",
@@ -4825,7 +5303,10 @@
       "order": 343,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "47dc6ad656c7cac1",
+      "duplicateOf": "me-068-2026",
+      "_duplicateNote": "Byte-identical to me-068-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-181-2026",
@@ -4839,7 +5320,10 @@
       "order": 344,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "1ced307e96604357",
+      "duplicateOf": "me-069-2026",
+      "_duplicateNote": "Byte-identical to me-069-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-182-2026",
@@ -4853,7 +5337,10 @@
       "order": 345,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "30f4f6813352c4bf",
+      "duplicateOf": "me-070-2026",
+      "_duplicateNote": "Byte-identical to me-070-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-183-2026",
@@ -4867,7 +5354,10 @@
       "order": 346,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7d48d6062d720297",
+      "duplicateOf": "me-071-2026",
+      "_duplicateNote": "Byte-identical to me-071-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-184-2026",
@@ -4881,7 +5371,10 @@
       "order": 347,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "172ccce5c12cc560",
+      "duplicateOf": "me-072-2026",
+      "_duplicateNote": "Byte-identical to me-072-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-185-2026",
@@ -4895,7 +5388,10 @@
       "order": 348,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "d7e81ea7f5546926",
+      "duplicateOf": "me-073-2026",
+      "_duplicateNote": "Byte-identical to me-073-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-186-2026",
@@ -4909,7 +5405,10 @@
       "order": 349,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5b5bde457f891777",
+      "duplicateOf": "me-074-2026",
+      "_duplicateNote": "Byte-identical to me-074-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-187-2026",
@@ -4923,7 +5422,10 @@
       "order": 350,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "7c6561d71c0e17a4",
+      "duplicateOf": "me-075-2026",
+      "_duplicateNote": "Byte-identical to me-075-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-188-2026",
@@ -4937,7 +5439,10 @@
       "order": 351,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "22979f684590b007",
+      "duplicateOf": "me-076-2026",
+      "_duplicateNote": "Byte-identical to me-076-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-189-2026",
@@ -4951,7 +5456,10 @@
       "order": 352,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5cd011f892e8d643",
+      "duplicateOf": "me-077-2026",
+      "_duplicateNote": "Byte-identical to me-077-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-190-2026",
@@ -4965,7 +5473,10 @@
       "order": 353,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "fd7ac219670fe2b0",
+      "duplicateOf": "me-078-2026",
+      "_duplicateNote": "Byte-identical to me-078-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-191-2026",
@@ -4979,7 +5490,10 @@
       "order": 354,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "d8ae2db4b8d711bc",
+      "duplicateOf": "me-079-2026",
+      "_duplicateNote": "Byte-identical to me-079-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-192-2026",
@@ -4993,7 +5507,10 @@
       "order": 355,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "feff58a532bbfd00",
+      "duplicateOf": "me-080-2026",
+      "_duplicateNote": "Byte-identical to me-080-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-193-2026",
@@ -5007,7 +5524,10 @@
       "order": 356,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "568b8737207cea85",
+      "duplicateOf": "me-081-2026",
+      "_duplicateNote": "Byte-identical to me-081-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-194-2026",
@@ -5021,7 +5541,10 @@
       "order": 357,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3c73f5cbb3ff87ec",
+      "duplicateOf": "me-082-2026",
+      "_duplicateNote": "Byte-identical to me-082-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-195-2026",
@@ -5035,7 +5558,10 @@
       "order": 358,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "c897411426c747e8",
+      "duplicateOf": "me-083-2026",
+      "_duplicateNote": "Byte-identical to me-083-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-196-2026",
@@ -5049,7 +5575,10 @@
       "order": 359,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "732ebf9a39204837",
+      "duplicateOf": "me-084-2026",
+      "_duplicateNote": "Byte-identical to me-084-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-197-2026",
@@ -5063,7 +5592,10 @@
       "order": 360,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "f36261b4f8ee695d",
+      "duplicateOf": "me-085-2026",
+      "_duplicateNote": "Byte-identical to me-085-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-198-2026",
@@ -5077,7 +5609,10 @@
       "order": 361,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "5d0b0d7a30747f6e",
+      "duplicateOf": "me-086-2026",
+      "_duplicateNote": "Byte-identical to me-086-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-199-2026",
@@ -5091,7 +5626,10 @@
       "order": 362,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "3c6760e21c50ffef",
+      "duplicateOf": "me-087-2026",
+      "_duplicateNote": "Byte-identical to me-087-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "me-200-2026",
@@ -5105,7 +5643,10 @@
       "order": 363,
       "needsCaption": true,
       "width": 810,
-      "height": 1080
+      "height": 1080,
+      "sha": "4c423a83d1dedade",
+      "duplicateOf": "me-088-2026",
+      "_duplicateNote": "Byte-identical to me-088-2026. The client's zips overlapped, so the same photograph arrived more than once. Kept on disk and in this file; hidden from the gallery so it is not shown twice."
     },
     {
       "id": "mega-experience-01-2026",
@@ -5120,7 +5661,8 @@
       "needsCaption": true,
       "poster": "mega-experience-01-poster.jpg",
       "width": 1920,
-      "height": 1080
+      "height": 1080,
+      "sha": "b2386dad21ffaceb"
     }
   ],
   "_videoNote": "Nine further clips from the second edition sit in public/media/editions/2025-04-tradefair-2/ as clip-01.mp4 to clip-09.mp4. They are promotional content-day footage rather than event coverage, are heavy for a GitHub Pages host, and are not listed above until they have been compressed and captioned.",
