@@ -2045,9 +2045,9 @@
       "featured": false,
       "order": 145,
       "poster": "film-02-poster.jpg",
-      "width": 1080,
-      "height": 1920,
-      "sha": "67a7ad267e4ae561"
+      "width": 720,
+      "height": 1280,
+      "sha": "8641a4bc745a69b5"
     },
     {
       "id": "film-03-2025",
@@ -2077,7 +2077,7 @@
       "poster": "film-04-poster.jpg",
       "width": 1080,
       "height": 1920,
-      "sha": "472bbd2e5b64d52c"
+      "sha": "e1dbbdab74d7cc3e"
     },
     {
       "id": "film-05-2025",
@@ -2165,9 +2165,9 @@
       "featured": false,
       "order": 153,
       "poster": "film-10-poster.jpg",
-      "width": 1080,
-      "height": 1920,
-      "sha": "b2a00c3c48704f48"
+      "width": 720,
+      "height": 1280,
+      "sha": "5eefe9468769c9e5"
     },
     {
       "id": "film-11-2025",
@@ -2182,7 +2182,7 @@
       "poster": "film-11-poster.jpg",
       "width": 1080,
       "height": 1920,
-      "sha": "dad5913a87e671c7"
+      "sha": "25b6ff17dd05cca0"
     },
     {
       "id": "film-12-2025",
@@ -5310,9 +5310,9 @@
       "featured": false,
       "order": 364,
       "poster": "mega-experience-01-poster.jpg",
-      "width": 1920,
-      "height": 1080,
-      "sha": "b2386dad21ffaceb"
+      "width": 1280,
+      "height": 720,
+      "sha": "63802c70fc543790"
     },
     {
       "id": "me-201-2026",
@@ -5441,7 +5441,7 @@
       "poster": "mega-experience-04-poster.jpg",
       "width": 1920,
       "height": 1080,
-      "sha": "5375d85de6f257fa"
+      "sha": "cf2f8073e6fe8df2"
     },
     {
       "id": "mega-experience-05-2026",
@@ -5454,9 +5454,9 @@
       "featured": false,
       "order": 374,
       "poster": "mega-experience-05-poster.jpg",
-      "width": 1920,
-      "height": 1080,
-      "sha": "97500940af2b9124"
+      "width": 1280,
+      "height": 720,
+      "sha": "573d36e285f1726a"
     }
   ],
   "_videoNote": "Nine further clips from the second edition sit in public/media/editions/2025-04-tradefair-2/ as clip-01.mp4 to clip-09.mp4. They are promotional content-day footage rather than event coverage, are heavy for a GitHub Pages host, and are not listed above until they have been compressed and captioned.",
