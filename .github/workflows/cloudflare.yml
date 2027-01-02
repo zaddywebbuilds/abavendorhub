@@ -13,7 +13,9 @@ name: Deploy to Cloudflare
 # Dormant until the repository variables are set (Settings, Secrets and
 # variables, Actions):
 #   variable CLOUDFLARE_PROJECT_NAME  the Worker name, e.g. aba-vendors-hub
-#   variable SITE_URL                 the origin this copy is served from
+#   variable SITE_URL                 optional; the origin this copy is served
+#                                     from. Unset, the workers.dev hostname is
+#                                     read from the account and used.
 #   secret   CLOUDFLARE_API_TOKEN     token with Account > Workers Scripts > Edit
 #   secret   CLOUDFLARE_ACCOUNT_ID    the account id
 # Unset, the job is skipped and GitHub Pages carries on alone.
@@ -41,22 +43,42 @@ jobs:
 
       - run: npm ci
 
-      - name: Require an explicit site URL
-        if: vars.SITE_URL == ''
+      - name: Work out the origin this copy is served from
+        id: origin
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          echo "::error::Set the repository variable SITE_URL to the origin this"
-          echo "::error::copy is served from, e.g. https://<worker>.<subdomain>.workers.dev"
-          echo "::error::or the custom domain once it is live. Canonical URLs, the"
-          echo "::error::sitemap, robots.txt and the share card are built from it, so"
-          echo "::error::guessing it would publish wrong links."
-          exit 1
+          # Canonical URLs, the sitemap, robots.txt and the share card are all
+          # built from this, so it has to be the real origin rather than a
+          # guess. The variable SITE_URL wins, which is how a custom domain
+          # gets used once one exists. Without it, ask Cloudflare for the
+          # account's workers.dev subdomain and derive the default hostname
+          # the Worker is about to be published at.
+          if [ -n "${{ vars.SITE_URL }}" ]; then
+            url="${{ vars.SITE_URL }}"
+            echo "SITE_URL is set: $url"
+          else
+            sub=$(curl -sf \
+              -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+              "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" \
+              | python3 -c 'import json,sys; print(json.load(sys.stdin)["result"]["subdomain"])')
+            if [ -z "$sub" ]; then
+              echo "::error::Could not read the account's workers.dev subdomain."
+              echo "::error::Set the repository variable SITE_URL by hand instead."
+              exit 1
+            fi
+            url="https://${{ vars.CLOUDFLARE_PROJECT_NAME }}.$sub.workers.dev"
+            echo "Derived from the account subdomain: $url"
+          fi
+          echo "url=$url" >> "$GITHUB_OUTPUT"
 
       - name: Build static export
         env:
           # Cloudflare serves this from the root of its own hostname, so
           # unlike the GitHub Pages build there is no base path.
           NEXT_PUBLIC_BASE_PATH: ""
-          NEXT_PUBLIC_SITE_URL: ${{ vars.SITE_URL }}
+          NEXT_PUBLIC_SITE_URL: ${{ steps.origin.outputs.url }}
         run: npm run build
 
       - name: Check nothing exceeds the 25 MiB per-file limit
@@ -81,3 +103,4 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           npx --yes wrangler@4 deploy --name "${{ vars.CLOUDFLARE_PROJECT_NAME }}"
+          echo "Published at ${{ steps.origin.outputs.url }}" >> "$GITHUB_STEP_SUMMARY"
