@@ -1,0 +1,22 @@
+{
+  // Aba Vendors Hub is a static export with no server code, so this is an
+  // assets-only Worker: the `main` key is deliberately absent.
+  //
+  // Cloudflare no longer offers classic Pages projects in the dashboard for
+  // new accounts, so the site deploys to Workers static assets instead. The
+  // 25 MiB per-file limit is the same on both, which is why the films were
+  // re-encoded.
+  "name": "aba-vendors-hub",
+  "compatibility_date": "2027-01-02",
+  "assets": {
+    "directory": "./out",
+    // Next.js exports with trailingSlash: true, so every route is a folder
+    // holding index.html. "auto-trailing-slash" serves folder indexes with a
+    // trailing slash and plain files without one, which matches that exactly.
+    "html_handling": "auto-trailing-slash",
+    // The export writes a real 404.html. Serve it, with a 404 status, rather
+    // than the single-page-application behaviour of returning index.html
+    // and a 200 for paths that do not exist.
+    "not_found_handling": "404-page"
+  }
+}
