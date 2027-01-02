@@ -94,7 +94,23 @@ export interface Sponsor {
 
 /* -------------------------------------------------------------- accessors */
 
-export const organisation = organisationJson as unknown as Organisation;
+const organisationContent = organisationJson as unknown as Organisation;
+
+/**
+ * The site is served from more than one origin: a GitHub Pages project site
+ * today, and whatever host the real domain ends up on. Canonical URLs, the
+ * sitemap, robots.txt and the share card all have to name the origin they are
+ * actually served from, so NEXT_PUBLIC_SITE_URL overrides the value in
+ * content/organisation.json at build time. Unset, the file's value stands.
+ */
+const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL || organisationContent.seo.siteUrl
+).replace(/\/$/, "");
+
+export const organisation: Organisation = {
+  ...organisationContent,
+  seo: { ...organisationContent.seo, siteUrl },
+};
 
 /** Published editions, newest first. */
 export const editions: Edition[] = (
